@@ -88,7 +88,7 @@ This takes about 75s for 750 frames. The timeline is in `template.html` (`T`):
 - 16.2s: winner reveal (green title, WINNER stamp, "B wins by $N" counts up)
 - 18.2–25s: per-year / total / worst-drop stats, source footer, then a hold.
 
-Sound: whooshes, card pops, a yearly tick, then stamp + chime + cash on the reveal. No music and no voice unless asked.
+Sound: exactly two effects, one whoosh on the intro and one ding (chime) on the winner reveal. No music and no voice unless asked.
 
 ## 5. QC (required)
 

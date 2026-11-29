@@ -29,9 +29,8 @@ const FPS = 30, SFX = path.resolve(__dirname, '../video/public/sfx');
   await b.close();
 
   // sound design: [file, time, volume]
-  const cues = [['whoosh',0.2,.5],['whoosh',0.8,.5],['pop',0.6,.6],['card',1.4,.5],['card',2.0,.5],['card',2.5,.5],['whoosh-soft',T.race0,.4]];
-  for (let i = 1; i <= 10; i++) cues.push(['tick', T.race0 + (T.race1-T.race0)*i/10, .35]);
-  cues.push(['stamp',T.reveal,.8],['chime',T.reveal+.05,.6],['cash',T.reveal+1.6,.7],['pop',T.stats,.5],['pop',T.stats+.45,.5]);
+  // one switch (whoosh) on the intro, one ding on the winner reveal
+  const cues = [['whoosh',0.2,.6],['chime',T.reveal,.7]];
   const args = ['-y','-loglevel','error','-i',silent,'-f','lavfi','-t',String(T.end),'-i','anullsrc=r=48000:cl=stereo'];
   cues.forEach(([f]) => args.push('-i', `${SFX}/${f}.wav`));
   const fl = cues.map(([,t,v],i) => `[${i+2}:a]aformat=sample_rates=48000:channel_layouts=stereo,volume=${v},adelay=${Math.round(t*1000)}|${Math.round(t*1000)}[a${i}]`);

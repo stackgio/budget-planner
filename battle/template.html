@@ -12,8 +12,7 @@
 html,body{background:#1b1b1b}
 body{display:flex;justify-content:center;font-family:Inter,system-ui,sans-serif;color:var(--ink)}
 .stage{width:1080px;height:1920px;background:var(--bg);padding:130px 72px 0;position:relative;overflow:hidden;transform-origin:top center;flex:none}
-.top{display:flex;justify-content:space-between;align-items:center}
-.pill{background:var(--winSoft);color:var(--win);font-weight:800;font-size:34px;padding:12px 28px;border-radius:999px}
+.top{display:flex;justify-content:flex-end;align-items:center;min-height:62px}
 .brand{font-weight:800;letter-spacing:.14em;font-size:28px;color:var(--muted)}
 h1{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:180px;line-height:1;margin:26px 0 28px;letter-spacing:.5px;white-space:nowrap}
 h1 span{display:inline-block}
@@ -43,7 +42,7 @@ svg text{font-family:Inter,sans-serif}
 </head>
 <body>
 <div class="stage" id="stage">
-  <div class="top" id="top"><span class="pill">/battle</span><span class="brand">STACK WITH GIO</span></div>
+  <div class="top" id="top"><span class="brand">STACK WITH GIO</span></div>
   <h1 id="title"></h1>
   <div class="box hero" id="hero">
     <div class="kicker" id="kicker"></div>
