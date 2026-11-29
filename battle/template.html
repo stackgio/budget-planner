@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ETF Battle</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F3F1EA;--card:#FFFFFF;--ink:#0E0F12;--body:#2B2F36;--muted:#6B7280;--track:#E4E6DE;--line:#ECEAE3;--win:#1F7A3F;--winSoft:#DDEFE2;--lose:#0E0F12;}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#1b1b1b}
+body{display:flex;justify-content:center;font-family:Inter,system-ui,sans-serif;color:var(--ink)}
+.stage{width:1080px;height:1920px;background:var(--bg);padding:130px 72px 0;position:relative;overflow:hidden;transform-origin:top center}
+.top{display:flex;justify-content:space-between;align-items:center}
+.pill{background:var(--winSoft);color:var(--win);font-weight:800;font-size:34px;padding:12px 28px;border-radius:999px}
+.brand{font-weight:800;letter-spacing:.14em;font-size:28px;color:var(--muted)}
+h1{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:180px;line-height:1;margin:26px 0 28px;letter-spacing:.5px}
+h1 .vs{font-size:120px;color:var(--muted);margin:0 18px;vertical-align:14px}
+.box{background:var(--card);border-radius:36px;box-shadow:0 2px 0 rgba(0,0,0,.04),0 20px 50px -30px rgba(0,0,0,.25)}
+.hero{padding:40px 48px}
+.kicker{font-weight:800;letter-spacing:.08em;font-size:28px;color:var(--muted)}
+.headline{font-weight:900;font-size:80px;letter-spacing:-1.5px;margin-top:8px;line-height:1.05}
+.headline .w{color:var(--win)}
+.fights{margin-top:24px;padding:40px 48px 10px}
+.row{margin-bottom:34px}
+.rowtop{display:flex;align-items:baseline;justify-content:space-between}
+.tick{font-family:Anton,Impact,sans-serif;font-size:84px;line-height:1}
+.tag{font-weight:700;font-size:26px;color:var(--muted);margin-left:16px}
+.crown{font-size:26px;font-weight:900;color:#fff;background:var(--win);border-radius:10px;padding:4px 12px;margin-left:14px;vertical-align:14px;opacity:0;transition:opacity .4s}
+.val{font-weight:900;font-size:78px;letter-spacing:-1.5px;font-variant-numeric:tabular-nums}
+.track{height:46px;background:var(--track);border-radius:14px;margin:16px 0 14px;overflow:hidden}
+.bar{height:100%;width:0;border-radius:14px;background:var(--lose)}
+.win .bar{background:var(--win)} .win .val{color:var(--win)}
+.stats{font-weight:600;font-size:29px;color:var(--body)}
+.stats b{font-weight:800;color:var(--ink)}
+.chart{margin-top:24px;padding:32px 36px 20px}
+.chart h3{font-weight:800;font-size:28px;letter-spacing:.06em;color:var(--muted);margin-bottom:6px}
+svg text{font-family:Inter,sans-serif}
+.foot{margin-top:26px;padding:0 20px;text-align:center;font-weight:600;font-size:22px;color:var(--muted);line-height:1.5}
+</style>
+</head>
+<body>
+<div class="stage" id="stage">
+  <div class="top"><span class="pill">/battle</span><span class="brand">STACK WITH GIO</span></div>
+  <h1 id="title"></h1>
+  <div class="box hero">
+    <div class="kicker" id="kicker"></div>
+    <div class="headline" id="headline"></div>
+  </div>
+  <div class="box fights" id="fights"></div>
+  <div class="box chart"><h3>GROWTH OF $10,000</h3><svg id="chart" width="864" height="380"></svg></div>
+  <div class="foot" id="foot"></div>
+</div>
+<script>
+const D = /*DATA*/null;
+const fmt = n => '$' + Math.round(n).toLocaleString('en-US');
+const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const sd = new Date(D.start+'T12:00:00'), ed = new Date(D.end+'T12:00:00');
+const yrs = (ed - sd) / (365.25*864e5);
+const F = D.funds.map(f => {
+  const mult = f.e / f.s;
+  return {...f, final: D.amount*mult, cagr: (Math.pow(mult,1/yrs)-1)*100,
+          series: f.m.map(p => D.amount*p/f.s)};
+});
+const winIdx = F[0].final >= F[1].final ? 0 : 1;
+const W = F[winIdx], L = F[1-winIdx];
+const maxV = W.final;
+
+document.getElementById('title').innerHTML =
+  F.map((f,i)=>`<span style="color:${i===winIdx?'var(--win)':'var(--ink)'}">${f.t}</span>`).join('<span class="vs">VS</span>');
+document.getElementById('kicker').textContent =
+  `${fmt(D.amount)} INVESTED IN ${MONTHS[sd.getMonth()].toUpperCase()} ${sd.getFullYear()}`;
+document.getElementById('headline').innerHTML =
+  `<span class="w">${W.t}</span> wins by <span class="w" id="gap">${fmt(0)}</span>`;
+document.getElementById('fights').innerHTML = F.map((f,i)=>`
+  <div class="row ${i===winIdx?'win':''}">
+    <div class="rowtop"><div><span class="tick">${f.t}</span><span class="tag">ETF · USD</span>${i===winIdx?'<span class="crown" id="crown">WINNER</span>':''}</div>
+    <div class="val" id="v${i}">${fmt(D.amount)}</div></div>
+    <div class="track"><div class="bar" id="b${i}"></div></div>
+    <div class="stats"><b>${f.cagr.toFixed(1)}%</b> a year · <b>+${Math.round((f.final/D.amount-1)*100)}%</b> total · worst drop <b>−${f.dd.toFixed(1)}%</b></div>
+  </div>`).join('');
+document.getElementById('foot').innerHTML =
+  `Dividends reinvested. Buy at close ${sd.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})}, valued at close ${ed.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})}.<br>Source: ${D.source}. Not financial advice.`;
+
+// chart
+const svg = document.getElementById('chart'), CW=864, CH=380, pl=78, pr=110, pt=20, pb=44;
+const n = F[0].series.length, yMax = Math.max(...F.flatMap(f=>f.series))*1.08;
+const x = i => pl + i/(n-1)*(CW-pl-pr), y = v => pt + (1-v/yMax)*(CH-pt-pb);
+let g = '';
+const step = yMax > 60000 ? 20000 : 10000;
+for (let v=0; v<=yMax; v+=step) g += `<line x1="${pl}" x2="${CW-pr}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)" stroke-width="2"/><text x="${pl-12}" y="${y(v)+8}" font-size="22" fill="#9CA3AF" font-weight="600" text-anchor="end">${v? '$'+v/1000+'K':'$0'}</text>`;
+for (let i=0;i<n;i+=24){ const d=new Date(sd); d.setMonth(d.getMonth()+i); g+=`<text x="${x(i)}" y="${CH-8}" font-size="22" fill="#9CA3AF" font-weight="600" text-anchor="${i?'middle':'start'}">${d.getFullYear()}</text>`; }
+const paths = F.map((f,k)=>{
+  const d = f.series.map((v,i)=>`${i?'L':'M'}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join('');
+  const col = k===winIdx?'var(--win)':'var(--lose)';
+  return `<path id="p${k}" d="${d}" fill="none" stroke="${col}" stroke-width="${k===winIdx?6:4.5}" stroke-linejoin="round" stroke-linecap="round"/>`;
+}).join('');
+const labels = F.map((f,k)=>{
+  const ly = y(f.series[n-1]), col = k===winIdx?'var(--win)':'var(--lose)';
+  return `<g class="endlab" opacity="0"><circle cx="${x(n-1)}" cy="${ly}" r="9" fill="${col}"/><text x="${x(n-1)+18}" y="${ly + 10}" font-size="30" font-weight="900" fill="${col}">${f.t}</text></g>`;
+}).join('');
+svg.innerHTML = g + paths + labels;
+
+// animation (add ?static to jump to the final frame)
+const STATIC = location.search.includes('static');
+const ease = t => 1 - Math.pow(1-t, 3);
+const DUR = 2600;
+const lens = F.map((_,k)=>document.getElementById('p'+k).getTotalLength());
+function frame(t){
+  const p = ease(Math.min(1, t));
+  F.forEach((f,k)=>{
+    const v = D.amount + (f.final-D.amount)*p;
+    document.getElementById('v'+k).textContent = fmt(v);
+    document.getElementById('b'+k).style.width = (v/maxV*100)+'%';
+    const path = document.getElementById('p'+k);
+    path.style.strokeDasharray = lens[k]; path.style.strokeDashoffset = lens[k]*(1-p);
+  });
+  document.getElementById('gap').textContent = fmt((W.final-L.final)*p);
+  if (t>=1){ document.getElementById('crown').style.opacity=1; document.querySelectorAll('.endlab').forEach(e=>e.setAttribute('opacity',1)); }
+}
+function fit(){ const s=Math.min(1, innerWidth/1080); const st=document.getElementById('stage'); st.style.transform=`scale(${s})`; document.body.style.height=(1920*s)+'px'; }
+fit(); addEventListener('resize', fit);
+if (STATIC) frame(1);
+else { frame(0); let t0=null; setTimeout(()=>requestAnimationFrame(function tick(ts){ t0??=ts; const t=(ts-t0)/DUR; frame(t); if(t<1) requestAnimationFrame(tick); }), 500); }
+</script>
+</body>
+</html>
