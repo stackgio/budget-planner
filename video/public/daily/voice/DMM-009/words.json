@@ -1,0 +1,203 @@
+{
+ "cache_key": "781c097b24875021789f",
+ "voice_id": "xwJCF4OpyrvnHPQlIyZD",
+ "model_id": "eleven_multilingual_v2",
+ "text": "Miss ten days and lose more than half. Two people invest ten thousand for twenty years. One stays in and gets eighty thousand. One misses the ten best days and gets thirty-six thousand. Stay in and follow for more.",
+ "words": [
+  {
+   "text": "Miss",
+   "start": 0.046,
+   "end": 0.209
+  },
+  {
+   "text": "ten",
+   "start": 0.255,
+   "end": 0.406
+  },
+  {
+   "text": "days",
+   "start": 0.453,
+   "end": 0.685
+  },
+  {
+   "text": "and",
+   "start": 0.731,
+   "end": 0.848
+  },
+  {
+   "text": "lose",
+   "start": 0.906,
+   "end": 1.103
+  },
+  {
+   "text": "more",
+   "start": 1.149,
+   "end": 1.312
+  },
+  {
+   "text": "than",
+   "start": 1.347,
+   "end": 1.474
+  },
+  {
+   "text": "half.",
+   "start": 1.544,
+   "end": 1.962
+  },
+  {
+   "text": "Two",
+   "start": 2.171,
+   "end": 2.334
+  },
+  {
+   "text": "people",
+   "start": 2.38,
+   "end": 2.601
+  },
+  {
+   "text": "invest",
+   "start": 2.635,
+   "end": 2.902
+  },
+  {
+   "text": "ten",
+   "start": 2.937,
+   "end": 3.065
+  },
+  {
+   "text": "thousand",
+   "start": 3.1,
+   "end": 3.39
+  },
+  {
+   "text": "for",
+   "start": 3.437,
+   "end": 3.529
+  },
+  {
+   "text": "twenty",
+   "start": 3.564,
+   "end": 3.808
+  },
+  {
+   "text": "years.",
+   "start": 3.855,
+   "end": 4.238
+  },
+  {
+   "text": "One",
+   "start": 4.331,
+   "end": 4.528
+  },
+  {
+   "text": "stays",
+   "start": 4.563,
+   "end": 4.807
+  },
+  {
+   "text": "in",
+   "start": 4.853,
+   "end": 4.923
+  },
+  {
+   "text": "and",
+   "start": 4.957,
+   "end": 5.027
+  },
+  {
+   "text": "gets",
+   "start": 5.074,
+   "end": 5.236
+  },
+  {
+   "text": "eighty",
+   "start": 5.306,
+   "end": 5.526
+  },
+  {
+   "text": "thousand.",
+   "start": 5.573,
+   "end": 5.991
+  },
+  {
+   "text": "One",
+   "start": 6.142,
+   "end": 6.316
+  },
+  {
+   "text": "misses",
+   "start": 6.351,
+   "end": 6.629
+  },
+  {
+   "text": "the",
+   "start": 6.676,
+   "end": 6.745
+  },
+  {
+   "text": "ten",
+   "start": 6.78,
+   "end": 6.92
+  },
+  {
+   "text": "best",
+   "start": 6.978,
+   "end": 7.152
+  },
+  {
+   "text": "days",
+   "start": 7.198,
+   "end": 7.419
+  },
+  {
+   "text": "and",
+   "start": 7.465,
+   "end": 7.558
+  },
+  {
+   "text": "gets",
+   "start": 7.605,
+   "end": 7.755
+  },
+  {
+   "text": "thirty-six",
+   "start": 7.802,
+   "end": 8.266
+  },
+  {
+   "text": "thousand.",
+   "start": 8.313,
+   "end": 8.777
+  },
+  {
+   "text": "Stay",
+   "start": 9.021,
+   "end": 9.265
+  },
+  {
+   "text": "in",
+   "start": 9.323,
+   "end": 9.392
+  },
+  {
+   "text": "and",
+   "start": 9.451,
+   "end": 9.52
+  },
+  {
+   "text": "follow",
+   "start": 9.59,
+   "end": 9.857
+  },
+  {
+   "text": "for",
+   "start": 9.915,
+   "end": 10.031
+  },
+  {
+   "text": "more.",
+   "start": 10.089,
+   "end": 10.461
+  }
+ ]
+}

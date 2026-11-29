@@ -1,0 +1,41 @@
+{
+  "episode": "DMM-009",
+  "date": "2026-11-29",
+  "composition": "DMM009",
+  "pillar": "investing-encouragement",
+  "engine": "B-narrated",
+  "reference_ids": [],
+  "hook": "MISS JUST 10 DAYS?",
+  "hook_pattern": "loss-aversion number + two people + verified institutional data",
+  "layout": "two-hot-air-balloons-altitude",
+  "metaphor": "two hot-air balloons labelled A (stayed in) and B (missed 10 best days) rise over 20 years; storms (worst days) push both down, 10 golden gusts (best days) lift only A; altitude = dollars",
+  "final_render": "video/renders/daily/DMM-009/DMM-009_v03.mp4",
+  "cover": "daily-money-motion/episodes/DMM-009/cover.png",
+  "narration": {
+    "voice_name": "Stack voice ",
+    "voice_id": "xwJCF4OpyrvnHPQlIyZD",
+    "model_id": "eleven_multilingual_v2",
+    "cache_key": "781c097b24875021789f",
+    "file": "video/public/daily/voice/DMM-009/voice.mp3",
+    "duration_sec": 10.46,
+    "offset_sec": 0.2,
+    "script": "Miss ten days and lose more than half. Two people invest ten thousand for twenty years. One stays in and gets eighty thousand. One misses the ten best days and gets thirty-six thousand. Stay in and follow for more."
+  },
+  "cta": {
+    "spoken": "Stay in and follow for more.",
+    "on_screen": "FOLLOW STACK WITH GIO · SAVE THIS FOR THE NEXT SCARY DAY"
+  },
+  "sources": [
+    "J.P. Morgan Asset Management, Guide to Retirement 2026, 'Impact of being out of the market': hypothetical $10,000 in the S&P 500 Total Return Index, 20 years to Dec 31 2025, dividends reinvested: fully invested $80,619 (11.0%/yr), missed 10 best days $35,866"
+  ],
+  "disclosures": [
+    "Source footnote 0-15 s",
+    "Hypothetical, index, dividends reinvested, gross of fees",
+    "Flight path between start and end is an illustration",
+    "Past results don't guarantee future ones",
+    "Not advice"
+  ],
+  "audio": "voice + subtle SFX, no music (creator adds music per platform)",
+  "sfx_track": "public/daily/audio/dmm009-sfx-v01.wav",
+  "publishing": "OFF"
+}

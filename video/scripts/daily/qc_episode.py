@@ -177,8 +177,13 @@ if STT:
             # "four hundred dollar" is often transcribed "$400": drop a currency word that follows a
             # number on BOTH sides so the two forms compare equal (DMM-007 v01 false WARN)
             return [t for k, t in enumerate(out) if not (t in ("dollar", "dollars") and k > 0 and (out[k - 1].isdigit() or out[k - 1] in U))]
-        a = collapse([norm(w["text"]) for w in words])
-        b = collapse([norm(w["text"].replace(",", "").replace("$", "")) for w in heard])  # same normalisation both sides
+        # split hyphenated words first ("thirty-six" -> "thirty", "six"; DMM-009 v01 false WARN)
+        # and mark sentence ends so a number never runs on into the next sentence
+        # ("eighty thousand. One" must not become 80001; DMM-009 v01)
+        split = lambda ws_: [t for w in ws_ for t in [norm(p) for p in w.replace("-", " ").split()] + (["zzsent"] if re.search(r"[.!?]$", w.strip()) else [])]
+        unsent = lambda ts: [t for t in ts if t != "zzsent"]
+        a = unsent(collapse(split([w["text"] for w in words])))
+        b = unsent(collapse(split([w["text"].replace(",", "").replace("$", "") for w in heard])))  # same normalisation both sides
         m = sum(x.size for x in difflib.SequenceMatcher(None, a, b).get_matching_blocks())
         rec("speech", "intelligibility (STT)", "PASS" if m == len(a) else "WARN", f"{m}/{len(a)} words recognised in the final mix", m / len(a))
         json.dump(heard, open(os.path.join(OUT, "stt_words.json"), "w"))
@@ -186,7 +191,11 @@ if STT:
         # counts can differ; aligning the equal tokens still measures every other word)
         a0, b0 = [norm(w["text"]) for w in words], [norm(w["text"]) for w in heard]
         pairs = [(words[blk.a + k], heard[blk.b + k]) for blk in difflib.SequenceMatcher(None, a0, b0, autojunk=False).get_matching_blocks() for k in range(blk.size)]
-        d = [abs(h["start"] - (w["start"] + nar["offset_sec"])) for w, h in pairs] if len(pairs) >= 0.8 * len(words) else []
+        # number words come back as digits, so they can't align exactly: require 80% of the NON-number
+        # words to align (DMM-009 v01: 9 of 39 words were numbers → false "too few aligned")
+        isnum = lambda t: all(p in U or p in ("hundred", "thousand", "million") for p in t.split("-") if p) or t.isdigit()
+        nonnum = [w for w in words if not isnum(re.sub(r"[^a-z0-9'-]", "", w["text"].lower()))]
+        d = [abs(h["start"] - (w["start"] + nar["offset_sec"])) for w, h in pairs] if len(pairs) >= 0.8 * len(nonnum) else []
         rec("speech", "sync vs plan", ("PASS" if max(d) <= TH["sync_max_sec"] else "WARN") if d else "WARN",
             f"max |error| {max(d):.3f} s over {len(d)} aligned words" if d else "too few aligned words; per-word sync not computed", max(d) if d else None)
         ev = [w["text"] for w in r["words"] if w.get("type") == "audio_event"]
@@ -207,7 +216,7 @@ try:
     # Keep the whole contraction first ("doesn't" is in the dictionary, its stem "doesn" is not);
     # a word is unknown only if both the full token and its suffix-stripped stem are unknown.
     strip = lambda t: re.sub(r"('s|'re|'t|'ll|'ve|'d|'m)$", "", t)
-    toks = {re.sub(r"[^\w'$%]", "", w).lower().strip("'") for w in script_words}
+    toks = {re.sub(r"[^\w'$%]", "", p).lower().strip("'") for w in script_words for p in w.split("-")}  # "thirty-six" → thirty, six
     toks = {t for t in toks if t and not re.match(r"^[$\d%,.]+$", t) and t not in extra and strip(t) not in extra}
     unk = sorted(t for t in toks if spc.unknown([t]) and spc.unknown([strip(t)]))
     rec("captions", "spelling", "PASS" if not unk else "FAIL", f"unknown: {unk}" if unk else f"{len(toks)} distinct words OK")

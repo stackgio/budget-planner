@@ -401,6 +401,40 @@
       "final_render": "video/renders/daily/DMM-008/DMM-008_v04.mp4",
       "qc_score": 9.04,
       "clarity_score": 9.5
+    },
+    {
+      "id": "DMM-009",
+      "date": "2026-11-29",
+      "composition": "DMM009",
+      "pillar": "investing-encouragement",
+      "topic": "Two people, same $10,000 in the S&P 500 for 20 years; one missed just the 10 best days (J.P. Morgan)",
+      "status": "READY_FOR_REVIEW",
+      "history": [
+        {
+          "at": "2026-11-29T09:49:48.845Z",
+          "status": "RESEARCHING"
+        },
+        {
+          "at": "2026-11-29T10:06:41.834Z",
+          "status": "READY_FOR_REVIEW",
+          "note": "auto-QC 0 FAIL (0 WARN), score 9, clarity 9"
+        }
+      ],
+      "published": [],
+      "hook": "MISS JUST 10 DAYS?",
+      "layout": "two-hot-air-balloons-altitude",
+      "metaphor": "two hot-air balloons labelled A (stayed in) and B (missed 10 best days) rise over 20 years; storms push both down, 10 golden gusts lift only A; altitude = dollars",
+      "visual_tags": [
+        "hot-air-balloon",
+        "gusts",
+        "storm-clouds",
+        "two-people",
+        "altitude-counter"
+      ],
+      "engine": "B-narrated",
+      "final_render": "video/renders/daily/DMM-009/DMM-009_v03.mp4",
+      "qc_score": 9,
+      "clarity_score": 9
     }
   ]
 }

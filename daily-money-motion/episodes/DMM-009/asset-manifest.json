@@ -1,0 +1,12 @@
+{
+  "episode": "DMM-009",
+  "assets": [
+    {"asset": "video/public/daily/voice/DMM-009/voice.mp3", "type": "narration", "source": "ElevenLabs TTS (eleven_multilingual_v2), the creator's own saved voice 'Stack voice ' (xwJCF4OpyrvnHPQlIyZD), generated 2026-11-29; cache key 781c097b24875021789f. No voice was created or cloned.", "license": "Governed by the creator's ElevenLabs plan. CONFIRM the plan allows commercial use before posting.", "verified": false},
+    {"asset": "video/public/daily/audio/dmm009-sfx-v01.wav", "type": "sfx only (no music)", "source": "Synthesized by video/scripts/daily/make_dmm009_sfx.py from the episode timing", "license": "Original work owned by Stack With Gio", "verified": true},
+    {"asset": "@fontsource/inter", "type": "font", "license": "SIL Open Font License 1.1", "verified": true},
+    {"asset": "Balloons, clouds, gusts, bracket, captions", "type": "vector/motion", "source": "Drawn in code (video/src/daily/episodes/dmm009/Episode.tsx)", "license": "Original", "verified": true},
+    {"asset": "Statistic: $10,000 → $80,619 fully invested vs $35,866 missing the 10 best days", "type": "data", "source": "J.P. Morgan Asset Management, Guide to Retirement 2026, https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/retirement-insights/guide-to-retirement-us.pdf (data as of Dec 31, 2025)", "license": "Cited on screen as a source; numbers only", "verified": true}
+  ],
+  "music": "none (creator adds music per platform)",
+  "third_party_footage": "none"
+}

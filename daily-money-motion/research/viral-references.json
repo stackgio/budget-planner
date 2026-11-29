@@ -434,6 +434,20 @@
         "DMM-005"
       ],
       "our_post_performance": null
+    },
+    {
+      "id": "REF-0014",
+      "creator": "@jonerlichman",
+      "url": "https://www.instagram.com/reel/DfgFWHbuwkB/",
+      "title": "The worst days are often near the best days",
+      "evidence": {
+        "VERIFIED_COUNTS": "influencers-club via Firecrawl, 2026-11-29: 34,541 plays, 177 likes, 8 comments; duration 20.0 s.",
+        "VERIFIED_FRAME": "none",
+        "AI_DESCRIPTION": "none"
+      },
+      "used_in": [
+        "DMM-009 (topic demand only; not adapted)"
+      ]
     }
   ],
   "screened_not_selected": [
