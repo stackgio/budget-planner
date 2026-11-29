@@ -50,7 +50,7 @@ svg text{font-family:Inter,sans-serif}
     <div class="headline" id="headline"></div>
   </div>
   <div class="box fights" id="fights"></div>
-  <div class="box chart" id="chartbox"><h3>GROWTH OF $10,000</h3><div class="date" id="date"></div><svg id="chart" width="864" height="380"></svg></div>
+  <div class="box chart" id="chartbox"><h3 id="ctitle"></h3><div class="date" id="date"></div><svg id="chart" width="864" height="380"></svg></div>
   <div class="foot" id="foot"></div>
 </div>
 <script>
@@ -87,18 +87,24 @@ $('foot').innerHTML = `${D.dividends===false?'Price only.':'Dividends reinvested
 
 // chart scaffold
 const CW=864, CH=380, pl=78, pr=110, pt=20, pb=44;
-const yMax = Math.max(...F.flatMap(f=>f.series))*1.08;
-const x = i => pl + i/(n-1)*(CW-pl-pr), y = v => pt + (1-v/yMax)*(CH-pt-pb);
-const niceStep = m => { const raw=m/4, p=Math.pow(10,Math.floor(Math.log10(raw))); return [1,2,2.5,5,10].map(k=>k*p).find(s=>s>=raw); };
-const step = niceStep(yMax);
+const allV = F.flatMap(f=>f.series), dMax = Math.max(...allV), dMin = Math.min(...allV);
+const niceStep = m => { const raw=m/5, p=Math.pow(10,Math.floor(Math.log10(raw))); return [1,2,2.5,5,10].map(k=>k*p).find(s=>s>=raw); };
+// start the axis at $0 unless the data sits high above it (close races), then zoom in
+let yMin = 0, step = niceStep(dMax*1.08);
+if (dMin > dMax*0.3) { step = niceStep((dMax-dMin)*1.3); yMin = Math.max(0, Math.floor((dMin - (dMax-dMin)*0.12)/step)*step); }
+const yMax = dMax + (dMax-yMin)*0.08;
+const x = i => pl + i/(n-1)*(CW-pl-pr), y = v => pt + (1-(v-yMin)/(yMax-yMin))*(CH-pt-pb);
 let g = '';
-for (let v=0; v<=yMax; v+=step) g += `<line x1="${pl}" x2="${CW-pr}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)" stroke-width="2"/><text x="${pl-12}" y="${y(v)+8}" font-size="22" fill="#9CA3AF" font-weight="600" text-anchor="end">${v>=1000?'$'+(v/1000)+'K':'$'+v}</text>`;
-const yStep = n > 100 ? 24 : 12;
-for (let i=0;i<n;i+=yStep){ const d=new Date(sd); d.setMonth(d.getMonth()+i); g+=`<text x="${x(i)}" y="${CH-8}" font-size="22" fill="#9CA3AF" font-weight="600" text-anchor="${i?'middle':'start'}">${d.getFullYear()}</text>`; }
+for (let v=yMin; v<=yMax+1e-6; v+=step) g += `<line x1="${pl}" x2="${CW-pr}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)" stroke-width="2"/><text x="${pl-12}" y="${y(v)+8}" font-size="22" fill="#9CA3AF" font-weight="600" text-anchor="end">${v>=1000?'$'+(+(v/1000).toFixed(1))+'K':'$'+v}</text>`;
+const yStep = n > 150 ? 48 : n > 100 ? 24 : n > 40 ? 12 : n > 20 ? 6 : 3;
+for (let i=0;i<n;i+=yStep){ const d=new Date(sd); d.setMonth(d.getMonth()+Math.max(0,i-1)); const lab = yStep>=12 ? d.getFullYear() : MONTHS[d.getMonth()]+' ’'+String(d.getFullYear()).slice(2); g+=`<text x="${x(i)}" y="${CH-8}" font-size="22" fill="#9CA3AF" font-weight="600" text-anchor="${i?'middle':'start'}">${lab}</text>`; }
 g += `<line x1="${pl}" x2="${CW-pr}" y1="${y(D.amount)}" y2="${y(D.amount)}" stroke="#C9CCC3" stroke-width="2" stroke-dasharray="6 8"/>`;
 g += F.map((f,k)=>`<path id="p${k}" fill="none" stroke="${col(k)}" stroke-width="${k===winIdx?6:4.5}" stroke-linejoin="round" stroke-linecap="round"/>`).join('');
 g += F.map((f,k)=>`<g id="h${k}"><circle r="9" fill="${col(k)}"/><text x="18" y="10" font-size="30" font-weight="900" fill="${col(k)}">${f.t}</text></g>`).join('');
 $('chart').innerHTML = g;
+$('ctitle').textContent = `GROWTH OF ${fmt(D.amount)}`;
+
+
 
 // ---------- timeline ----------
 const T = {intro:0, race0:3.6, race1:15.6, reveal:16.2, stats:18.2, end:25};
@@ -159,9 +165,17 @@ window.render = render; window.T = T;
 function fit(){ const s=Math.min(1, innerWidth/1080); $('stage').style.transform=`scale(${s})`; document.body.style.height=(1920*s)+'px'; }
 fit(); addEventListener('resize', fit);
 const q = new URLSearchParams(location.search);
+document.fonts.ready.then(() => {
+// shrink big text to fit the 936px column (long tickers, big dollar gaps)
+function fitWidth(el, max){ let fs=parseFloat(getComputedStyle(el).fontSize); while(el.scrollWidth>max && fs>20){ fs-=2; el.style.fontSize=fs+'px'; } }
+fitWidth($('title'), 936);
+$('headline').innerHTML = `<span class="w">${W.t}</span> wins by <span class="w">${fmt(W.final-L.final)}</span>`; fitWidth($('headline'), 840);
+document.querySelectorAll('.rowtop').forEach(r=>{ const v=r.querySelector('.val'); v.textContent=fmt(Math.max(...F.map(f=>Math.max(...f.series)))); let fs=78; while(r.scrollWidth>840 && fs>40){ fs-=2; v.style.fontSize=fs+'px'; } });
+window.ready = true;
 if (q.has('static')) render(T.end);
 else if (q.has('frames')) render(0);
 else { let t0=null; requestAnimationFrame(function tick(ts){ t0??=ts; const t=(ts-t0)/1000; render(t); if(t<T.end) requestAnimationFrame(tick); }); }
+});
 </script>
 </body>
 </html>

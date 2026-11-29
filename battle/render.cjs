@@ -10,7 +10,7 @@ const FPS = 30, SFX = path.resolve(__dirname, '../video/public/sfx');
   const b = await chromium.launch();
   const p = await b.newPage({viewport:{width:1080,height:1920}, deviceScaleFactor:1});
   await p.goto('file://' + path.resolve(page_) + '?frames');
-  await p.evaluate(() => document.fonts.ready);
+  await p.waitForFunction(() => window.ready === true);
   await p.waitForTimeout(800);
   const T = await p.evaluate(() => window.T);
   const frames = Math.round(T.end * FPS);
