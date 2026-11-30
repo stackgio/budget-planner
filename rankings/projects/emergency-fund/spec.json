@@ -1,0 +1,43 @@
+{
+  "title": "Ranking where to keep your emergency fund",
+  "voice": {"id": "xwJCF4OpyrvnHPQlIyZD", "model": "eleven_multilingual_v2", "speed": 1.05},
+  "intro": "Ranking where to keep your emergency fund. Number one is not where most people keep it.",
+  "items": [
+    {"name": "Big bank savings", "short": "Big bank", "icon": "🏦", "tier": "F",
+     "stat": "0.01% APY", "sub": "Chase Savings · $1 a year on $10K",
+     "say": "Your big bank savings account. F tier. Chase pays zero point zero one percent. On ten thousand dollars, that's one dollar a year. One."},
+    {"name": "The stock market", "short": "Stocks", "icon": "📈", "tier": "D",
+     "stat": "−34% in 5 weeks", "sub": "S&P 500 · Feb 19 → Mar 23, 2020",
+     "say": "The stock market. D tier. In 2020, stocks fell thirty-four percent in five weeks, right when millions were losing their jobs. That's exactly when you'd need the money."},
+    {"name": "Crypto", "short": "Crypto", "icon": "🪙", "tier": "F",
+     "stat": "Can halve in months", "sub": "Bitcoin · Nov 2021 → Jun 2022",
+     "say": "Crypto. F tier. An emergency fund that can get cut in half in a few months isn't an emergency fund. It's a second emergency."},
+    {"name": "Cash at home", "short": "Cash", "icon": "💵", "tier": "C",
+     "stat": "0% interest", "sub": "Keep a few hundred, not the whole fund",
+     "say": "Cash at home. C tier. Hear me out. When the power's out, a card doesn't work. Keep a few hundred, not the whole fund."},
+    {"name": "I bonds", "short": "I bonds", "icon": "📜", "tier": "C",
+     "stat": "Locked 12 months", "sub": "Lose 3 months' interest before year 5",
+     "say": "I bonds. C tier. You can't touch them for twelve months, and cashing out before five years costs you three months of interest."},
+    {"name": "CDs", "short": "CDs", "icon": "🔒", "tier": "B",
+     "stat": "Early-exit penalty", "sub": "Good rate, but break it and pay",
+     "say": "CDs. B tier. Solid rates, but break one early and the penalty eats your interest."},
+    {"name": "Treasury bills", "short": "T-bills", "icon": "🇺🇸", "tier": "A",
+     "stat": "≈4.3% yield", "sub": "3-month T-bill · no state income tax",
+     "say": "Treasury bills. A tier. Around four point three percent, and the interest is free from state income tax. Just takes a day or two to cash out."},
+    {"name": "High-yield savings", "short": "HYSA", "icon": "💰", "tier": "S",
+     "stat": "Up to 4.7% APY", "sub": "FDIC insured to $250K · $470 a year on $10K",
+     "say": "High-yield savings account. S tier. Up to four point seven percent, FDIC insured, and you can pull it out any time with no penalty. That's four hundred seventy dollars a year instead of one."}
+  ],
+  "outro": "Which one would you move? Tell me in the comments.",
+  "cta": "Which one would you move?",
+  "footer": "Rates as of Nov 2026: Chase 0.01% (Bankrate) · top HYSA 4.70% (Fortune, Nov 25) · 3-mo T-bill 4.36% (FRED). Not financial advice.",
+  "facts": [
+    {"claim": "Chase Savings pays 0.01% APY", "source": "Bankrate / Investopedia, Nov 2026"},
+    {"claim": "$10,000 x 0.01% = $1/yr; x 4.7% = $470/yr", "source": "computed"},
+    {"claim": "S&P 500 fell ~34% Feb 19 - Mar 23, 2020", "source": "S&P Dow Jones Indices (33.9% close-to-close)"},
+    {"claim": "Bitcoin fell more than half Nov 2021 -> Jun 2022 (~$69K -> ~$19K)", "source": "historical prices"},
+    {"claim": "I bonds: 12-month minimum hold; 3-month interest penalty before 5 years", "source": "31 CFR 359 / TreasuryDirect"},
+    {"claim": "3-month T-bill ~4.3% (4.36% on Nov 24, 2026); T-bill interest exempt from state/local income tax", "source": "FRED DGS3MO; TreasuryDirect"},
+    {"claim": "Top HYSA up to 4.70% APY (Nov 25, 2026); FDIC insured to $250K", "source": "Fortune; FDIC"}
+  ]
+}
