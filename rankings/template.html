@@ -19,36 +19,36 @@ body{display:flex;justify-content:center;font-family:Inter,system-ui,sans-serif;
 .pill{background:var(--ink);color:#fff;border-radius:26px;padding:22px 38px 24px;text-align:center;font-family:Anton,Impact,sans-serif;font-size:64px;line-height:1.08;letter-spacing:.5px;text-transform:uppercase;max-width:960px}
 .pill .tl{color:#7CE0A3}
 /* spotlight */
-.spot{position:absolute;top:400px;left:60px;right:60px;height:520px;background:var(--card);border-radius:40px;box-shadow:0 2px 0 rgba(0,0,0,.04),0 24px 60px -34px rgba(0,0,0,.35);overflow:hidden}
+.spot{position:absolute;top:350px;left:110px;right:110px;height:380px;background:var(--card);border-radius:40px;box-shadow:0 2px 0 rgba(0,0,0,.04),0 24px 60px -34px rgba(0,0,0,.35);overflow:hidden}
 .item{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 40px;opacity:0}
-.item .ic{font-size:170px;margin-bottom:10px}
-.item .nm{font-family:Anton,Impact,sans-serif;font-size:96px;line-height:1.02;text-align:center;text-transform:uppercase;white-space:nowrap}
-.item .st{margin-top:20px;font-weight:900;font-size:46px;letter-spacing:-.5px;padding:10px 26px;border-radius:18px;background:var(--ink);color:#fff;opacity:0;white-space:nowrap}
-.item .sb{margin-top:14px;font-weight:600;font-size:30px;color:var(--muted);opacity:0;text-align:center}
-.stamp{position:absolute;top:26px;right:30px;width:150px;height:150px;border-radius:30px;display:flex;align-items:center;justify-content:center;font-family:Anton,Impact,sans-serif;font-size:118px;color:var(--ink);opacity:0;box-shadow:0 14px 30px -14px rgba(0,0,0,.5)}
+.item .ic{font-size:104px;margin-bottom:4px}
+.item .nm{font-family:Anton,Impact,sans-serif;font-size:76px;line-height:1.02;text-align:center;text-transform:uppercase;white-space:nowrap}
+.item .st{margin-top:12px;font-weight:900;font-size:38px;letter-spacing:-.5px;padding:10px 26px;border-radius:18px;background:var(--ink);color:#fff;opacity:0;white-space:nowrap}
+.item .sb{margin-top:8px;font-weight:600;font-size:26px;color:var(--muted);opacity:0;text-align:center}
+.stamp{position:absolute;top:20px;right:22px;width:112px;height:112px;border-radius:24px;display:flex;align-items:center;justify-content:center;font-family:Anton,Impact,sans-serif;font-size:88px;color:var(--ink);opacity:0;box-shadow:0 14px 30px -14px rgba(0,0,0,.5)}
 .hook{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0}
-.hook .q{font-family:Anton,Impact,sans-serif;font-size:300px;line-height:1;color:var(--ink)}
+.hook .q{font-family:Anton,Impact,sans-serif;font-size:200px;line-height:1;color:var(--ink)}
 .hook .t{font-weight:900;font-size:50px;letter-spacing:-.5px;text-align:center;margin-top:8px}
 .hook .t b{color:var(--win)}
 /* captions */
-.cap{position:absolute;top:948px;left:40px;right:40px;height:110px;display:flex;align-items:center;justify-content:center;gap:18px;font-weight:900;font-size:68px;letter-spacing:-1px;text-transform:uppercase;white-space:nowrap}
+.cap{position:absolute;top:742px;left:40px;right:40px;height:110px;display:flex;align-items:center;justify-content:center;gap:18px;font-weight:900;font-size:68px;letter-spacing:-1px;text-transform:uppercase;white-space:nowrap}
 .cap span{color:var(--ink)}
 .cap span.on{color:var(--win)}
 .cap span.tier{color:#fff;border-radius:14px;padding:0 16px}
 /* board */
-.board{position:absolute;top:1082px;left:60px;right:60px;height:690px;background:var(--board);border-radius:30px}
+.board{position:absolute;top:870px;left:40px;right:40px;height:900px;background:var(--board);border-radius:30px}
 .row:first-child .lab{border-top-left-radius:30px}.row:nth-child(6) .lab{border-bottom-left-radius:30px}.row:first-child .flash{border-top-right-radius:30px}.row:nth-child(6) .flash{border-bottom-right-radius:30px}
-.row{position:absolute;left:0;right:0;height:115px;border-bottom:3px solid var(--rowline)}
+.row{position:absolute;left:0;right:0;height:150px;border-bottom:3px solid var(--rowline)}
 .row:nth-child(6){border-bottom:0}
-.lab{position:absolute;left:0;top:0;bottom:0;width:132px;display:flex;align-items:center;justify-content:center;font-family:Anton,Impact,sans-serif;font-size:72px;color:var(--ink)}
-.flash{position:absolute;left:132px;right:0;top:0;bottom:0;opacity:0}
-.mystery{position:absolute;left:160px;top:16px;height:83px;width:83px;border-radius:18px;border:4px dashed #4B5160;color:#7B8191;display:flex;align-items:center;justify-content:center;font-family:Anton,Impact,sans-serif;font-size:54px}
-.chip{position:absolute;height:85px;border-radius:18px;background:#fff;display:flex;align-items:center;gap:10px;padding:0 20px 0 14px;font-weight:800;font-size:31px;white-space:nowrap;opacity:0;box-shadow:0 8px 18px -10px rgba(0,0,0,.6);transform-origin:center center}
-.chip .emo{font-size:48px}
-.foot{position:absolute;bottom:62px;left:70px;right:70px;text-align:center;font-weight:600;font-size:21px;line-height:1.45;color:var(--muted)}
-.cta{position:absolute;top:400px;left:60px;right:60px;height:520px;border-radius:40px;background:var(--ink);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0}
-.cta .emo{font-size:150px}
-.cta .t{font-family:Anton,Impact,sans-serif;font-size:96px;text-transform:uppercase;text-align:center;line-height:1.04;margin-top:18px;padding:0 40px}
+.lab{position:absolute;left:0;top:0;bottom:0;width:150px;display:flex;align-items:center;justify-content:center;font-family:Anton,Impact,sans-serif;font-size:96px;color:var(--ink)}
+.flash{position:absolute;left:150px;right:0;top:0;bottom:0;opacity:0}
+.mystery{position:absolute;left:176px;top:20px;height:110px;width:110px;border-radius:18px;border:4px dashed #4B5160;color:#7B8191;display:flex;align-items:center;justify-content:center;font-family:Anton,Impact,sans-serif;font-size:54px}
+.chip{position:absolute;height:112px;border-radius:22px;background:#fff;display:flex;align-items:center;gap:12px;padding:0 26px 0 18px;font-weight:900;font-size:42px;white-space:nowrap;opacity:0;box-shadow:0 8px 18px -10px rgba(0,0,0,.6);transform-origin:center center}
+.chip .emo{font-size:66px}
+.foot{position:absolute;bottom:68px;left:70px;right:70px;text-align:center;font-weight:600;font-size:21px;line-height:1.45;color:var(--muted)}
+.cta{position:absolute;top:350px;left:110px;right:110px;height:380px;border-radius:40px;background:var(--ink);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0}
+.cta .emo{font-size:96px}
+.cta .t{font-family:Anton,Impact,sans-serif;font-size:72px;text-transform:uppercase;text-align:center;line-height:1.04;margin-top:18px;padding:0 40px}
 .cta .s{font-weight:800;font-size:36px;color:#7CE0A3;margin-top:16px;letter-spacing:.04em}
 </style>
 </head>
@@ -67,7 +67,7 @@ const D = /*DATA*/null;
 const S = D.spec, TL = D.tl;
 const $ = id => document.getElementById(id);
 const TIERS = ['S','A','B','C','D','F'];
-const ROWH = 115;
+const ROWH = 150;
 const clamp = v => Math.max(0, Math.min(1, v));
 const seg = (t,a,b) => clamp((t-a)/(b-a));
 const eOut = p => 1-Math.pow(1-p,3);
@@ -141,12 +141,12 @@ function layoutSlots(){
   TIERS.forEach((t,r) => {
     const list = rowFill[t]; if (!list.length) return;
     const el = list.map(it => $('c'+it.i));
-    const avail = 960 - 132 - 28 - 14;
+    const avail = 1000 - 150 - 26 - 14;
     let w = el.map(e => e.offsetWidth), gap = 14;
     let total = w.reduce((a,b)=>a+b,0) + gap*(w.length-1);
     const sc = total > avail ? avail/total : 1;
-    let x = 132 + 20;
-    list.forEach((it,k) => { slots[it.i] = {x: x + w[k]*(1-sc)/2*0, y: r*ROWH + (ROWH-85)/2, sc, w: w[k]}; x += (w[k]+gap)*sc; });
+    let x = 150 + 20;
+    list.forEach((it,k) => { slots[it.i] = {x: x + w[k]*(1-sc)/2*0, y: r*ROWH + (ROWH-112)/2, sc, w: w[k]}; x += (w[k]+gap)*sc; });
   });
 }
 
@@ -206,12 +206,12 @@ function render(t){
     if (p <= 0) { c.style.opacity = 0; return; }
     c.style.opacity = 1;
     // start: centre of spotlight card in board coordinates (card centre y≈660 page → board top 1082)
-    const sx = 480 - sl.w/2, sy = 640 - 1082;
+    const sx = 500 - sl.w/2, sy = 480 - 870;
     const e = eInOut(p);
     const x = sx + (sl.x - sx)*e, y = sy + (sl.y - sy)*e - Math.sin(Math.PI*e)*120;
     const settle = seg(t, it.land+0.45, it.land+0.7);
     const sq = settle>0 && settle<1 ? 1 + 0.08*Math.sin(Math.PI*settle) : 1;
-    const sc = (1.8 + (sl.sc - 1.8)*e) * sq;
+    const sc = (1.3 + (sl.sc - 1.3)*e) * sq;
     c.style.left = '0px'; c.style.top = '0px';
     c.style.transformOrigin = 'left top';
     c.style.transform = `translate(${x}px,${y}px) scale(${sc})`;
@@ -246,7 +246,7 @@ fit(); addEventListener('resize', fit);
 const q = new URLSearchParams(location.search);
 document.fonts.ready.then(() => {
   // fit long item names inside the card
-  items.forEach(it => { const n = $('it'+it.i).querySelector('.nm'); let fs=96; n.style.fontSize=fs+'px'; while(n.scrollWidth>880 && fs>48){fs-=4;n.style.fontSize=fs+'px';} });
+  items.forEach(it => { const n = $('it'+it.i).querySelector('.nm'); let fs=96; n.style.fontSize=fs+'px'; while(n.scrollWidth>780 && fs>48){fs-=4;n.style.fontSize=fs+'px';} });
   let fs = 64; const pill=$('pill'); while (pill.offsetHeight > 170 && fs > 40) { fs -= 2; pill.style.fontSize = fs+'px'; }
   items.forEach(it => { $('c'+it.i).style.opacity = 0; });
   layoutSlots();
