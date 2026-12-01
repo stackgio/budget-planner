@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0b0c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="$2,500 Stack">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<title>THE $2,500 STACK</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday money challenge, payday ritual
+   IDEA a stack of cash slots you fill in, like a savings envelope board
+   PICTURE the 70-tile grid itself, under a big running total and progress bar
+   COLOUR matte black ground, charcoal tiles, one bright green, white ink
+   TYPE Archivo 900 display + Inter text
+   LAYOUT total + bar + goal cards on top, grid fills the width; phone: 5 columns */
+:root{color-scheme:dark;--bg:#0b0b0c;--panel:#151617;--tile:#1e1f21;--tile2:#26282a;--line:#2e3033;--ink:#fff;--mute:#9a9ea3;--green:#22e36b;--green-d:#0f7a38;--green-ink:#04140a}
+*{box-sizing:border-box;min-width:0}
+html,body{background:var(--bg)}
+body{color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+.wrap{max-width:980px;margin:0 auto;padding-top:calc(env(safe-area-inset-top,0px) + clamp(20px,4vw,48px));padding-bottom:calc(env(safe-area-inset-bottom,0px) + 56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{font:900 clamp(22px,4vw,30px)/1 Archivo,sans-serif;letter-spacing:-.01em}
+.brand b{color:var(--green)}
+.by{color:var(--mute);font-size:13px;font-weight:600}
+.btn{font:600 14px Inter,sans-serif;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 14px;min-height:44px;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.btn:hover{border-color:var(--green)}
+.btn:focus-visible,.tile:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.total{margin-top:28px;font:900 clamp(44px,11vw,92px)/1 Archivo,sans-serif;letter-spacing:-.03em;white-space:nowrap}
+.total .of{color:var(--mute);font-size:.42em;letter-spacing:-.01em}
+.total .sv{display:block;font:600 15px Inter,sans-serif;color:var(--mute);letter-spacing:0;margin-top:8px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:22px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.stat .k{color:var(--mute);font-size:13px;font-weight:500}
+.stat .v{font:800 clamp(20px,4.5vw,28px)/1.15 Archivo,sans-serif;white-space:nowrap;font-variant-numeric:tabular-nums}
+.stat .v.g{color:var(--green)}
+.bar{position:relative;margin-top:22px;padding-bottom:34px}
+.track{height:18px;background:var(--tile);border:1px solid var(--line);border-radius:99px;overflow:hidden}
+.fill{height:100%;width:0;background:var(--green);border-radius:99px;transition:width .45s cubic-bezier(.2,.8,.2,1);box-shadow:0 0 18px rgba(34,227,107,.35)}
+.ms{position:absolute;top:0;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:6px;pointer-events:none}
+.ms i{display:block;width:3px;height:18px;background:var(--bg);border-radius:2px}
+.ms span{font:700 12px Inter,sans-serif;color:var(--mute);white-space:nowrap}
+.ms.hit span{color:var(--green)}
+.ms:last-child{transform:translateX(-100%);align-items:flex-end}
+.ms:last-child i{visibility:hidden}
+.goals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.goal{display:flex;align-items:center;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.goal svg{flex:none;width:36px;height:36px;color:var(--green)}
+.goal b{display:block;font:800 17px/1.2 Archivo,sans-serif}
+.goal small{color:var(--mute);font-size:13px}
+.shared{color:var(--mute);font-size:13px;margin:10px 0 0}
+.gh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin:34px 0 12px}
+.gh h2{font:900 24px/1.1 Archivo,sans-serif;margin:0;letter-spacing:-.01em}
+.gh p{margin:0;color:var(--mute);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+@media(min-width:560px){.grid{grid-template-columns:repeat(7,minmax(0,1fr))}}
+@media(min-width:820px){.grid{grid-template-columns:repeat(10,minmax(0,1fr))}}
+.tile{position:relative;aspect-ratio:1;min-height:56px;border:1px solid var(--line);border-radius:12px;background:var(--tile);color:var(--ink);font:800 clamp(17px,4.6vw,22px)/1 Archivo,sans-serif;font-variant-numeric:tabular-nums;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0;-webkit-tap-highlight-color:transparent;transition:background .15s,transform .1s,border-color .15s;touch-action:manipulation}
+@media(min-width:820px){.tile{font-size:20px}}
+.tile:hover{border-color:#4a4d51;background:var(--tile2)}
+.tile:active{transform:scale(.94)}
+.tile .ck{position:absolute;top:5px;right:5px;width:16px;height:16px;border-radius:50%;background:var(--green-ink);display:none;align-items:center;justify-content:center}
+.tile .ck svg{width:10px;height:10px}
+.tile.on{background:var(--green);border-color:var(--green);color:var(--green-ink)}
+.tile.on .ck{display:flex}
+.tile.big{border:2px solid var(--green);box-shadow:inset 0 0 0 1px rgba(34,227,107,.25)}
+.tile.big:not(.on){color:var(--green)}
+.tile.pop{animation:pop .28s ease-out}
+@keyframes pop{50%{transform:scale(1.1)}}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:22px;color:var(--mute);font-size:13px}
+.confirm{display:inline-flex;gap:8px;align-items:center;flex-wrap:wrap}
+.btn.danger{border-color:#7a2a2a;color:#ff8a8a}
+.cele{position:fixed;inset:0;z-index:20;display:flex;align-items:center;justify-content:center;background:rgba(5,5,6,.88);overflow:hidden;padding:24px}
+.cele h3{position:relative;z-index:2;margin:0;text-align:center;font:900 clamp(48px,13vw,120px)/.95 Archivo,sans-serif;letter-spacing:-.03em;color:var(--green);text-shadow:0 0 40px rgba(34,227,107,.45);animation:zoom .5s cubic-bezier(.2,1.4,.4,1)}
+.cele h3 small{display:block;color:#fff;font:600 16px Inter,sans-serif;letter-spacing:0;margin-top:16px;text-shadow:none}
+.bill{position:absolute;top:-30px;width:14px;height:24px;border-radius:2px;background:var(--green);animation:fall linear forwards}
+@keyframes zoom{from{transform:scale(.6);opacity:0}}
+@keyframes fall{to{transform:translateY(110vh) rotate(540deg)}}
+@media(prefers-reduced-motion:reduce){.bill{display:none}.fill,.tile{transition:none}.cele h3,.tile.pop{animation:none}}
+.sheet{display:none}
+body.printing .app{display:none}
+body.printing .sheet{display:block}
+.sheet{background:#fff;color:#000;min-height:100vh;padding:28px max(5vw,16px)}
+.sheet h1{font:900 30px/1.1 Archivo,sans-serif;margin:0}
+.sheet .sub{margin:6px 0 4px;font-size:14px}
+.sheet .gl{display:flex;gap:22px;flex-wrap:wrap;font-size:15px;font-weight:600;margin:10px 0 16px}
+.sheet .gl span::before{content:"";display:inline-block;width:13px;height:13px;border:1.5px solid #000;border-radius:3px;margin-right:7px;vertical-align:-2px}
+.sheet ol{list-style:none;margin:0;padding:0;columns:5 110px;column-gap:18px}
+.sheet li{break-inside:avoid;display:flex;align-items:center;gap:8px;padding:4px 0;border-bottom:1px solid #ddd;font:600 14px Inter,sans-serif;font-variant-numeric:tabular-nums}
+.sheet li i{width:14px;height:14px;border:1.5px solid #000;border-radius:3px;flex:none;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:11px}
+.sheet li.big{font-weight:800}
+.sheet .tot{margin-top:14px;font:800 16px Archivo,sans-serif}
+.sheet .bar2{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.sheet .hint{font-size:13px;color:#444;margin:0 0 14px}
+@media print{.sheet .bar2,.sheet .hint{display:none}.sheet{padding:0;min-height:0}body,html{background:#fff}}
+.sheet .btn{background:#111;color:#fff;border-color:#111}
+</style>
+</head>
+<body>
+
+<div class="app">
+<div class="wrap">
+  <div class="top">
+    <div>
+      <div class="brand">THE <b>$2,500</b> STACK</div>
+      <div class="by">Stack With Gio · 70-tile savings challenge</div>
+    </div>
+    <button class="btn" id="printBtn" type="button">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9V3h12v6M6 18H4a1 1 0 0 1-1-1v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6a1 1 0 0 1-1 1h-2"/><rect x="6" y="14" width="12" height="7" rx="1"/></svg>
+      Print tracker
+    </button>
+  </div>
+
+  <div class="total" aria-live="polite"><span id="saved">$0</span> <span class="of">/ $2,500</span><span class="sv">saved</span></div>
+
+  <div class="bar">
+    <div class="track"><div class="fill" id="fill"></div></div>
+    <div id="marks"></div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="k">Saved</div><div class="v g" id="pct">0%</div></div>
+    <div class="stat"><div class="k">Left to stack</div><div class="v" id="left">$2,500</div></div>
+    <div class="stat"><div class="k">Tiles done</div><div class="v" id="count">0 / 70</div></div>
+  </div>
+
+  <div class="goals" style="margin-top:14px">
+    <div class="goal">
+      <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><rect x="7" y="8" width="22" height="15" rx="2"/><path d="M3 27h30l-2 3H5z"/></svg>
+      <div><b>MacBook</b><small>Goal 1</small></div>
+    </div>
+    <div class="goal">
+      <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="18" cy="18" r="14"/><circle cx="18" cy="18" r="8.5"/><circle cx="18" cy="18" r="3" fill="currentColor"/></svg>
+      <div><b>New Gun</b><small>Goal 2</small></div>
+    </div>
+  </div>
+  <p class="shared">One shared stack funds both goals.</p>
+
+  <div class="gh">
+    <h2>Tap what you saved</h2>
+    <p>$1 to $69, plus the $85 finisher. Tap again to undo.</p>
+  </div>
+  <div class="grid" id="grid"></div>
+
+  <div class="foot">
+    <span id="store">Progress saves on this device.</span>
+    <span class="confirm" id="resetWrap"><button class="btn" id="resetBtn" type="button">Reset</button></span>
+  </div>
+</div>
+</div>
+
+<div class="sheet" id="sheet">
+  <div class="bar2">
+    <button class="btn" id="doPrint" type="button">Print</button>
+    <button class="btn" id="closeSheet" type="button">Back to tracker</button>
+  </div>
+  <p class="hint">If the Print button does nothing here, open your browser's Share or menu and choose Print.</p>
+  <h1>THE $2,500 STACK</h1>
+  <p class="sub">70 tiles. Check one off every time you save that amount.</p>
+  <div class="gl"><span>MacBook</span><span>New Gun</span></div>
+  <ol id="list"></ol>
+  <div class="tot" id="sheetTot"></div>
+</div>
+
+<script>
+{
+const GOAL=2500, KEY='stack2500-v1';
+const amounts=[...Array(69)].map((_,i)=>i+1).concat(85);
+const MS=[625,1250,1875,2500];
+const fmt=n=>'$'+n.toLocaleString('en-US');
+const check='<svg viewBox="0 0 12 12" fill="none" stroke="#22e36b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.3l2.3 2.3 4.7-5"/></svg>';
+let done=new Set(), storeOk=true;
+try{const raw=localStorage.getItem(KEY);if(raw)JSON.parse(raw).forEach(a=>{if(amounts.includes(a))done.add(a)})}catch(e){storeOk=false}
+const $=id=>document.getElementById(id);
+const grid=$('grid');
+grid.innerHTML=amounts.map(a=>`<button type="button" class="tile${a===85?' big':''}" data-a="${a}" aria-pressed="false" aria-label="$${a}"><span class="ck">${check}</span>$${a}</button>`).join('');
+$('marks').innerHTML=MS.map(m=>`<div class="ms" data-m="${m}" style="left:${m/GOAL*100}%"><i></i><span>${fmt(m)}</span></div>`).join('');
+function save(){try{localStorage.setItem(KEY,JSON.stringify([...done]))}catch(e){storeOk=false}
+  $('store').textContent=storeOk?'Progress saves on this device.':'Browser storage is off, so progress resets when you leave.'}
+function total(){let t=0;done.forEach(a=>t+=a);return t}
+function render(){
+  const t=total(), p=t/GOAL*100;
+  $('saved').textContent=fmt(t);
+  $('left').textContent=fmt(GOAL-t);
+  $('pct').textContent=(p>=100||p===0?Math.round(p):p.toFixed(1))+'%';
+  $('count').textContent=done.size+' / 70';
+  $('fill').style.width=p+'%';
+  document.querySelectorAll('.ms').forEach(el=>el.classList.toggle('hit',t>=+el.dataset.m));
+  grid.querySelectorAll('.tile').forEach(b=>{const on=done.has(+b.dataset.a);b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});
+}
+function celebrate(){
+  const c=document.createElement('div');c.className='cele';
+  let bills='';
+  for(let i=0;i<46;i++){bills+=`<span class="bill" style="left:${Math.random()*100}%;animation-duration:${1.6+Math.random()*1.8}s;animation-delay:${Math.random()*.8}s;opacity:${.5+Math.random()*.5}"></span>`}
+  c.innerHTML=bills+'<h3>$2,500<br>STACKED<small>MacBook + New Gun fully funded. Tap to close.</small></h3>';
+  c.addEventListener('click',()=>c.remove());
+  document.body.appendChild(c);
+  setTimeout(()=>c.isConnected&&c.remove(),5000);
+}
+grid.addEventListener('click',e=>{
+  const b=e.target.closest('.tile');if(!b)return;
+  const a=+b.dataset.a, before=total();
+  done.has(a)?done.delete(a):done.add(a);
+  b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop');
+  save();render();
+  if(before<GOAL&&total()>=GOAL)celebrate();
+});
+const wrap=$('resetWrap');
+function resetIdle(){wrap.innerHTML='<button class="btn" id="resetBtn" type="button">Reset</button>';$('resetBtn').onclick=askReset}
+function askReset(){
+  if(!done.size)return;
+  wrap.innerHTML='<span>Clear all '+done.size+' tiles?</span><button class="btn danger" id="yes" type="button">Clear</button><button class="btn" id="no" type="button">Keep</button>';
+  $('yes').onclick=()=>{done.clear();save();render();resetIdle()};
+  $('no').onclick=resetIdle;
+}
+$('resetBtn').onclick=askReset;
+function openSheet(){
+  $('list').innerHTML=amounts.map(a=>`<li class="${a===85?'big':''}"><i>${done.has(a)?'✓':''}</i>$${a}</li>`).join('');
+  $('sheetTot').textContent='Saved so far: '+fmt(total())+' of $2,500';
+  document.body.classList.add('printing');window.scrollTo(0,0);
+  setTimeout(()=>{try{window.print()}catch(e){}},150);
+}
+$('printBtn').onclick=openSheet;
+$('doPrint').onclick=()=>{try{window.print()}catch(e){}};
+$('closeSheet').onclick=()=>document.body.classList.remove('printing');
+render();
+}
+</script>
+</body>
+</html>
