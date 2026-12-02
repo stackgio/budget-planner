@@ -85,7 +85,7 @@ const dfmt = d => d.toLocaleDateString('en-US',{month:'short',day:'numeric',year
 $('foot').innerHTML = `${D.dividends===false?'Price only.':'Dividends reinvested.'} Buy at close ${dfmt(sd)}, valued at close ${dfmt(ed)}.<br>Source: ${D.source}. Not financial advice.`;
 
 // chart scaffold
-const CW=864, CH=380, pl=78, pr=110, pt=20, pb=44;
+const CW=864, CH=380, pl=96, pr=110, pt=20, pb=44;
 const allV = F.flatMap(f=>f.series), dMax = Math.max(...allV), dMin = Math.min(...allV);
 const niceStep = m => { const raw=m/5, p=Math.pow(10,Math.floor(Math.log10(raw))); return [1,2,2.5,5,10].map(k=>k*p).find(s=>s>=raw); };
 // start the axis at $0 unless the data sits high above it (close races), then zoom in
@@ -96,7 +96,7 @@ const x = i => pl + i/(n-1)*(CW-pl-pr), y = v => pt + (1-(v-yMin)/(yMax-yMin))*(
 let g = '';
 for (let v=yMin; v<=yMax+1e-6; v+=step) g += `<line x1="${pl}" x2="${CW-pr}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)" stroke-width="2"/><text x="${pl-12}" y="${y(v)+8}" font-size="22" fill="#9CA3AF" font-weight="600" text-anchor="end">${v>=1000?'$'+(+(v/1000).toFixed(1))+'K':'$'+v}</text>`;
 const yStep = n > 150 ? 48 : n > 100 ? 24 : n > 40 ? 12 : n > 20 ? 6 : 3;
-for (let i=0;i<n;i+=yStep){ const d=new Date(sd); d.setMonth(d.getMonth()+Math.max(0,i-1)); const lab = yStep>=12 ? d.getFullYear() : MONTHS[d.getMonth()]+' ’'+String(d.getFullYear()).slice(2); g+=`<text x="${x(i)}" y="${CH-8}" font-size="22" fill="#9CA3AF" font-weight="600" text-anchor="${i?'middle':'start'}">${lab}</text>`; }
+for (let i=0;i<n;i+=yStep){ const d=new Date(sd); d.setMonth(d.getMonth()+(yStep>=12 ? i : Math.max(0,i-1))); const lab = yStep>=12 ? d.getFullYear() : MONTHS[d.getMonth()]+' ’'+String(d.getFullYear()).slice(2); g+=`<text x="${x(i)}" y="${CH-8}" font-size="22" fill="#9CA3AF" font-weight="600" text-anchor="${i?'middle':'start'}">${lab}</text>`; }
 g += `<line x1="${pl}" x2="${CW-pr}" y1="${y(D.amount)}" y2="${y(D.amount)}" stroke="#C9CCC3" stroke-width="2" stroke-dasharray="6 8"/>`;
 g += F.map((f,k)=>`<path id="p${k}" fill="none" stroke="${col(k)}" stroke-width="${k===winIdx?6:4.5}" stroke-linejoin="round" stroke-linecap="round"/>`).join('');
 g += F.map((f,k)=>`<g id="h${k}"><circle r="9" fill="${col(k)}"/><text x="18" y="10" font-size="30" font-weight="900" fill="${col(k)}">${f.t}</text></g>`).join('');
