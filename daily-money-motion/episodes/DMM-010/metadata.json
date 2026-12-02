@@ -1,0 +1,40 @@
+{
+  "episode": "DMM-010",
+  "date": "2026-12-02",
+  "composition": "DMM010",
+  "pillar": "money-discipline",
+  "engine": "B-narrated",
+  "reference_ids": [],
+  "hook": "THESE GIFTS COULD TAKE ALMOST 6 YEARS TO PAY OFF.",
+  "hook_pattern": "seasonal + loss/time shock + two people + verified Fed rate",
+  "layout": "two-gift-boxes-tear-off-calendar",
+  "metaphor": "two wrapped gift boxes (A pays in full, B pays the minimum) with price tags; a tear-off calendar sheds months; A's tag is stamped PAID in month 1 while B's tag keeps climbing for 71 months",
+  "final_render": "video/renders/daily/DMM-010/DMM-010_v01.mp4",
+  "cover": "daily-money-motion/episodes/DMM-010/cover.png",
+  "narration": {
+    "voice_name": "Stack voice ",
+    "voice_id": "xwJCF4OpyrvnHPQlIyZD",
+    "model_id": "eleven_multilingual_v2",
+    "cache_key": "b290f69ea034e86c5d0e",
+    "file": "video/public/daily/voice/DMM-010/voice.mp3",
+    "duration_sec": 10.15,
+    "offset_sec": 0.2,
+    "script": "These gifts could take almost six years to pay off. Two people put a thousand dollars on a card. One pays it all off and is done. One pays the minimum and pays almost eighteen hundred. Pay in full and follow for more."
+  },
+  "cta": {
+    "spoken": "Pay in full and follow for more.",
+    "on_screen": "FOLLOW STACK WITH GIO · SAVE THIS BEFORE YOU SHOP"
+  },
+  "sources": [
+    "Federal Reserve G.19 Consumer Credit (Nov 6, 2026): commercial bank credit card plans, accounts assessed interest, 2026 Q3 (p) = 22.36% APR"
+  ],
+  "disclosures": [
+    "APR source footnote 0-15 s",
+    "EXAMPLE $1,000; minimum = 1% + interest (at least $25); no new charges; APR constant",
+    "Your card may differ",
+    "Not advice"
+  ],
+  "audio": "voice + subtle SFX, no music (creator adds music per platform)",
+  "sfx_track": "public/daily/audio/dmm010-sfx-v01.wav",
+  "publishing": "OFF"
+}

@@ -435,6 +435,40 @@
       "final_render": "video/renders/daily/DMM-009/DMM-009_v03.mp4",
       "qc_score": 9,
       "clarity_score": 9
+    },
+    {
+      "id": "DMM-010",
+      "date": "2026-12-02",
+      "composition": "DMM010",
+      "pillar": "money-discipline",
+      "topic": "Holiday gifts on a credit card: pay in full vs minimum payments at the Fed's 22.36% APR (EXAMPLE $1,000)",
+      "status": "READY_FOR_REVIEW",
+      "history": [
+        {
+          "at": "2026-12-02T09:49:04.025Z",
+          "status": "RESEARCHING"
+        },
+        {
+          "at": "2026-12-02T09:56:07.932Z",
+          "status": "READY_FOR_REVIEW",
+          "note": "auto-QC 0 FAIL (0 WARN), score 9.04, clarity 9.5"
+        }
+      ],
+      "published": [],
+      "hook": "THESE GIFTS COULD TAKE ALMOST 6 YEARS TO PAY OFF.",
+      "layout": "two-gift-boxes-tear-off-calendar",
+      "metaphor": "two wrapped gift boxes (A pays in full, B pays the minimum) with price tags; a tear-off calendar sheds months; A's tag is stamped PAID in month 1 while B's tag keeps climbing for 71 months",
+      "visual_tags": [
+        "gift-boxes",
+        "price-tags",
+        "tear-off-calendar",
+        "two-people",
+        "paid-stamp"
+      ],
+      "engine": "B-narrated",
+      "final_render": "video/renders/daily/DMM-010/DMM-010_v01.mp4",
+      "qc_score": 9.04,
+      "clarity_score": 9.5
     }
   ]
 }
