@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tier Ranking</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F3F1EA;--card:#FFFFFF;--ink:#0E0F12;--body:#2B2F36;--muted:#6B7280;--win:#1F7A3F;--winSoft:#DDEFE2;--board:#15171C;--rowline:#23262D;
+ --S:#2FBF71;--A:#9BD93C;--B:#F2D43D;--C:#F5A33B;--D:#EF7A3A;--F:#E5484D;}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#1b1b1b}
+body{display:flex;justify-content:center;font-family:Inter,system-ui,sans-serif;color:var(--ink)}
+.stage{width:1080px;height:1920px;background:var(--bg);position:relative;overflow:hidden;transform-origin:top center;flex:none}
+.emo{font-family:"Noto Color Emoji","Apple Color Emoji",sans-serif;line-height:1}
+.brand{position:absolute;top:92px;left:0;right:0;text-align:center;font-weight:800;letter-spacing:.18em;font-size:26px;color:var(--muted)}
+.title{position:absolute;top:142px;left:60px;right:60px;display:flex;justify-content:center}
+.pill{background:var(--ink);color:#fff;border-radius:26px;padding:22px 38px 24px;text-align:center;font-family:Anton,Impact,sans-serif;font-size:64px;line-height:1.08;letter-spacing:.5px;text-transform:uppercase;max-width:960px}
+.pill .tl{color:#7CE0A3}
+/* spotlight */
+.spot{position:absolute;top:350px;left:110px;right:110px;height:380px;background:var(--card);border-radius:40px;box-shadow:0 2px 0 rgba(0,0,0,.04),0 24px 60px -34px rgba(0,0,0,.35);overflow:hidden}
+.item{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 40px;opacity:0}
+.item .ic{font-size:104px;margin-bottom:4px}
+.item .nm{font-family:Anton,Impact,sans-serif;font-size:76px;line-height:1.02;text-align:center;text-transform:uppercase;white-space:nowrap}
+.item .st{margin-top:12px;font-weight:900;font-size:38px;letter-spacing:-.5px;padding:10px 26px;border-radius:18px;background:var(--ink);color:#fff;opacity:0;white-space:nowrap}
+.item .sb{margin-top:8px;font-weight:600;font-size:26px;color:var(--muted);opacity:0;text-align:center}
+.stamp{position:absolute;top:20px;right:22px;width:112px;height:112px;border-radius:24px;display:flex;align-items:center;justify-content:center;font-family:Anton,Impact,sans-serif;font-size:88px;color:var(--ink);opacity:0;box-shadow:0 14px 30px -14px rgba(0,0,0,.5)}
+.hook{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0}
+.hook .q{font-family:Anton,Impact,sans-serif;font-size:200px;line-height:1;color:var(--ink)}
+.hook .t{font-weight:900;font-size:50px;letter-spacing:-.5px;text-align:center;margin-top:8px}
+.hook .t b{color:var(--win)}
+/* captions */
+.cap{position:absolute;top:742px;left:40px;right:40px;height:110px;display:flex;align-items:center;justify-content:center;gap:18px;font-weight:900;font-size:68px;letter-spacing:-1px;text-transform:uppercase;white-space:nowrap}
+.cap span{color:var(--ink)}
+.cap span.on{color:var(--win)}
+.cap span.tier{color:#fff;border-radius:14px;padding:0 16px}
+/* board */
+.board{position:absolute;top:870px;left:40px;right:40px;height:900px;background:var(--board);border-radius:30px}
+.row:first-child .lab{border-top-left-radius:30px}.row:nth-child(6) .lab{border-bottom-left-radius:30px}.row:first-child .flash{border-top-right-radius:30px}.row:nth-child(6) .flash{border-bottom-right-radius:30px}
+.row{position:absolute;left:0;right:0;height:150px;border-bottom:3px solid var(--rowline)}
+.row:nth-child(6){border-bottom:0}
+.lab{position:absolute;left:0;top:0;bottom:0;width:150px;display:flex;align-items:center;justify-content:center;font-family:Anton,Impact,sans-serif;font-size:96px;color:var(--ink)}
+.flash{position:absolute;left:150px;right:0;top:0;bottom:0;opacity:0}
+.mystery{position:absolute;left:176px;top:20px;height:110px;width:110px;border-radius:18px;border:4px dashed #4B5160;color:#7B8191;display:flex;align-items:center;justify-content:center;font-family:Anton,Impact,sans-serif;font-size:54px}
+.chip{position:absolute;height:112px;border-radius:22px;background:#fff;display:flex;align-items:center;gap:12px;padding:0 26px 0 18px;font-weight:900;font-size:42px;white-space:nowrap;opacity:0;box-shadow:0 8px 18px -10px rgba(0,0,0,.6);transform-origin:center center}
+.chip .emo{font-size:66px}
+.foot{position:absolute;bottom:68px;white-space:pre-line;left:70px;right:70px;text-align:center;font-weight:600;font-size:21px;line-height:1.45;color:var(--muted)}
+.cta{position:absolute;top:350px;left:110px;right:110px;height:380px;border-radius:40px;background:var(--ink);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0}
+.cta .emo{font-size:96px}
+.cta .t{font-family:Anton,Impact,sans-serif;font-size:72px;text-transform:uppercase;text-align:center;line-height:1.04;margin-top:18px;padding:0 40px}
+.cta .s{font-weight:800;font-size:36px;color:#7CE0A3;margin-top:16px;letter-spacing:.04em}
+</style>
+</head>
+<body>
+<div class="stage" id="stage">
+  <div class="brand" id="brand">STACK WITH GIO</div>
+  <div class="title" id="title"><div class="pill" id="pill"></div></div>
+  <div class="spot" id="spot"><div class="hook" id="hook"><div class="q">?</div><div class="t" id="hookt"></div></div><div class="stamp" id="stamp"></div></div>
+  <div class="cta" id="cta"><div class="emo">💬</div><div class="t" id="ctat"></div><div class="s">COMMENT BELOW</div></div>
+  <div class="cap" id="cap"></div>
+  <div class="board" id="board"></div>
+  <div class="foot" id="foot"></div>
+</div>
+<script>
+const D = {"spec":{"title":"Ranking where to keep your emergency fund","voice":{"id":"xwJCF4OpyrvnHPQlIyZD","model":"eleven_multilingual_v2","source":"creator take (ElevenLabs Stack voice, 2026-12-04)"},"intro":"Your emergency fund might be sitting in F-tier without you even realizing it. Let's rank the most common places you can put it, from worst to best.","hook":"Where does <b>yours</b> rank?","items":[{"name":"Crypto","short":"Crypto","icon":"🪙","tier":"F","stat":"Can halve in months","sub":"Bitcoin · ~$69K (Nov 2021) → <$20K (Jun 2022)","say":"Crypto, F-tier. An emergency fund that can get cut in half in a few months isn't an emergency fund, it's a second emergency."},{"name":"Big bank savings","short":"Big bank","icon":"🏦","tier":"F","stat":"0.01% APY","sub":"Chase Savings · $1 a year on $10K","say":"Big bank savings, F-tier. Chase's basic savings account pays 0.01%. On 10,000 dollars, that's 1 dollar a year. Literally a dollar."},{"name":"The stock market","short":"Stocks","icon":"📈","tier":"D","stat":"−34% in 5 weeks","sub":"S&P 500 · Feb 19 → Mar 23, 2020","say":"The stock market, D-tier. In 2020, stocks fell 34% in five weeks, right when millions were losing their jobs. That's the exact moment you'd need the cash."},{"name":"Cash at home","short":"Cash","icon":"💵","tier":"C","stat":"0% interest","sub":"Keep a few hundred, not the whole fund","say":"Cash at home, C-tier. Hear me out. When the power's out, a card might not work. Keep a few hundred bucks in a safe, just not the whole fund."},{"name":"I bonds","short":"I bonds","icon":"📜","tier":"C","stat":"Locked 12 months","sub":"Lose 3 months' interest before year 5","say":"I Bonds, C-tier. You're locked out for 12 months, and cashing out before five years costs you three months of interest. Too restrictive for an actual emergency."},{"name":"CDs","short":"CDs","icon":"🔒","tier":"B","stat":"Early-exit penalty","sub":"Can cut into interest and principal","say":"CDs, B-tier. Solid rates, sure, but break one early for an emergency and the penalty can eat your interest, and sometimes part of your deposit."},{"name":"Treasury bills","short":"T-bills","icon":"🇺🇸","tier":"A","stat":"≈4.3% yield","sub":"3-month T-bill · no state/local income tax","say":"Treasury bills, A-tier. Around 4.3%, and you don't pay state or local income tax on the interest. The only catch? To cash out early, you have to sell through a brokerage, and that takes a day or two."},{"name":"High-yield savings","short":"HYSA","icon":"💰","tier":"S","stat":"Up to 4.7% APY","sub":"FDIC insured to $250K · $470/yr on $10K","say":"High-yield savings, S-tier. Up to 4.7% right now, FDIC insured, and you can pull your money out anytime with zero penalty. That's 470 dollars a year on 10 grand instead of 1."}],"outro":"Comment which tier your money is in right now, and send this to a friend still using a regular savings account.","cta":"Which tier are you in?","footer":"Rates as of Dec 3, 2026 · Chase 0.01% · top HYSA 4.70% · 3-mo T-bill 4.27%\nWe are not financial advisors. Always do your own research.","facts":[{"claim":"Chase Savings pays 0.01% APY","source":"Arca Savings, verified Dec 2, 2026; Investopedia 'Chase Savings Account Interest Rates: December 2026'; Forbes Advisor"},{"claim":"$10,000 x 0.01% = $1/yr; x 4.7% = $470/yr","source":"computed"},{"claim":"Top HYSA up to 4.70% APY","source":"Fortune, 'Today's top high-yield savings rates: Up to 4.70% on Dec. 3, 2026'"},{"claim":"3-month T-bill ~4.3% (4.272%)","source":"Barron's Market Data, Dec 2026"},{"claim":"T-bill interest: no state or local tax","source":"TreasuryDirect, Treasury Bills page"},{"claim":"Selling a T-bill before maturity requires a bank/broker/dealer (TreasuryDirect holdings must be transferred, 45-day hold)","source":"TreasuryDirect, 'Selling a Treasury Marketable Security'"},{"claim":"CD early-withdrawal penalty can exceed interest earned and reduce principal","source":"U.S. Bank, 'CD early withdrawal penalty'; Chase education page"},{"claim":"S&P 500 fell ~34% Feb 19 - Mar 23, 2020","source":"S&P Dow Jones Indices (33.9% close-to-close)"},{"claim":"Bitcoin fell more than half Nov 2021 -> Jun 2022 (~$69K -> under $20K)","source":"historical prices"},{"claim":"I bonds: 12-month minimum hold; 3-month interest penalty before 5 years","source":"TreasuryDirect / 31 CFR 359"},{"claim":"FDIC insurance to $250K per depositor, per bank, per ownership category","source":"FDIC"}]},"tl":{"sig":"5cd95ad625e1f267","duration":97.802,"words":[{"w":"Your","s":0.12,"e":0.22},{"w":"emergency","s":0.26,"e":0.74},{"w":"fund","s":0.84,"e":1.04},{"w":"might","s":1.2,"e":1.38},{"w":"be","s":1.42,"e":1.54},{"w":"sitting","s":1.58,"e":1.8},{"w":"in","s":1.82,"e":1.96},{"w":"F-tier","s":2.06,"e":2.48},{"w":"without","s":2.54,"e":2.84},{"w":"you","s":2.88,"e":2.96},{"w":"even","s":3.04,"e":3.26},{"w":"realizing","s":3.38,"e":3.86},{"w":"it.","s":3.92,"e":4.019},{"w":"Let's","s":4.38,"e":4.56},{"w":"rank","s":4.6,"e":4.76},{"w":"the","s":4.8,"e":4.84},{"w":"most","s":4.9,"e":5.08},{"w":"common","s":5.18,"e":5.46},{"w":"places","s":5.52,"e":5.88},{"w":"you","s":5.92,"e":5.98},{"w":"can","s":6.0,"e":6.12},{"w":"put","s":6.18,"e":6.3},{"w":"it,","s":6.34,"e":6.4},{"w":"from","s":6.72,"e":6.88},{"w":"worst","s":6.94,"e":7.4},{"w":"to","s":7.44,"e":7.54},{"w":"best.","s":7.58,"e":7.92},{"w":"Crypto,","s":8.5,"e":8.9},{"w":"F-tier.","s":9.48,"e":9.9},{"w":"An","s":10.36,"e":10.42},{"w":"emergency","s":10.46,"e":10.9},{"w":"fund","s":11.02,"e":11.18},{"w":"that","s":11.22,"e":11.28},{"w":"can","s":11.32,"e":11.42},{"w":"get","s":11.44,"e":11.6},{"w":"cut","s":11.66,"e":11.8},{"w":"in","s":11.84,"e":11.94},{"w":"half","s":12.02,"e":12.28},{"w":"in","s":12.3,"e":12.36},{"w":"a","s":12.38,"e":12.46},{"w":"few","s":12.52,"e":12.68},{"w":"months","s":12.74,"e":13.02},{"w":"isn't","s":13.28,"e":13.54},{"w":"an","s":13.58,"e":13.64},{"w":"emergency","s":13.68,"e":14.2},{"w":"fund,","s":14.3,"e":14.5},{"w":"it's","s":14.86,"e":14.96},{"w":"a","s":15.0,"e":15.1},{"w":"second","s":15.22,"e":15.5},{"w":"emergency.","s":15.54,"e":16.079},{"w":"Big","s":16.74,"e":16.9},{"w":"bank","s":17.0,"e":17.18},{"w":"savings,","s":17.28,"e":17.74},{"w":"F-tier.","s":18.32,"e":18.7},{"w":"Chase's","s":19.2,"e":19.56},{"w":"basic","s":19.66,"e":19.94},{"w":"savings","s":20.02,"e":20.3},{"w":"account","s":20.36,"e":20.64},{"w":"pays","s":20.74,"e":20.98},{"w":"0.01%.","s":21.06,"e":22.76},{"w":"On","s":23.18,"e":23.3},{"w":"10,000","s":23.36,"e":23.84},{"w":"dollars,","s":23.9,"e":24.3},{"w":"that's","s":24.54,"e":24.82},{"w":"1","s":24.9,"e":25.06},{"w":"dollar","s":25.14,"e":25.4},{"w":"a","s":25.44,"e":25.5},{"w":"year.","s":25.58,"e":25.82},{"w":"Literally","s":26.34,"e":26.86},{"w":"a","s":26.92,"e":26.98},{"w":"dollar.","s":27.14,"e":27.52},{"w":"The","s":28.16,"e":28.24},{"w":"stock","s":28.3,"e":28.52},{"w":"market,","s":28.58,"e":28.86},{"w":"D-tier.","s":29.38,"e":29.8},{"w":"In","s":30.32,"e":30.4},{"w":"2020,","s":30.56,"e":31.0},{"w":"stocks","s":31.26,"e":31.56},{"w":"fell","s":31.6,"e":31.86},{"w":"34%","s":31.92,"e":32.9},{"w":"in","s":32.96,"e":33.12},{"w":"five","s":33.2,"e":33.44},{"w":"weeks,","s":33.52,"e":33.82},{"w":"right","s":34.14,"e":34.32},{"w":"when","s":34.36,"e":34.48},{"w":"millions","s":34.64,"e":35.04},{"w":"were","s":35.08,"e":35.18},{"w":"losing","s":35.2,"e":35.42},{"w":"their","s":35.46,"e":35.58},{"w":"jobs.","s":35.64,"e":35.98},{"w":"That's","s":36.36,"e":36.54},{"w":"the","s":36.58,"e":36.66},{"w":"exact","s":36.72,"e":37.26},{"w":"moment","s":37.32,"e":37.58},{"w":"you'd","s":37.64,"e":37.74},{"w":"need","s":37.78,"e":37.9},{"w":"the","s":37.92,"e":38.0},{"w":"cash.","s":38.04,"e":38.4},{"w":"Cash","s":39.16,"e":39.36},{"w":"at","s":39.4,"e":39.48},{"w":"home,","s":39.52,"e":39.74},{"w":"C-tier.","s":40.32,"e":40.76},{"w":"Hear","s":41.22,"e":41.32},{"w":"me","s":41.36,"e":41.44},{"w":"out.","s":41.52,"e":41.64},{"w":"When","s":41.96,"e":42.04},{"w":"the","s":42.08,"e":42.14},{"w":"power's","s":42.2,"e":42.52},{"w":"out,","s":42.58,"e":42.7},{"w":"a","s":42.96,"e":43.02},{"w":"card","s":43.1,"e":43.36},{"w":"might","s":43.4,"e":43.52},{"w":"not","s":43.56,"e":43.74},{"w":"work.","s":43.78,"e":44.04},{"w":"Keep","s":44.38,"e":44.52},{"w":"a","s":44.56,"e":44.6},{"w":"few","s":44.66,"e":44.78},{"w":"hundred","s":44.8,"e":44.98},{"w":"bucks","s":45.06,"e":45.24},{"w":"in","s":45.28,"e":45.32},{"w":"a","s":45.36,"e":45.42},{"w":"safe,","s":45.48,"e":45.78},{"w":"just","s":46.06,"e":46.34},{"w":"not","s":46.42,"e":46.56},{"w":"the","s":46.58,"e":46.64},{"w":"whole","s":46.68,"e":46.78},{"w":"fund.","s":46.9,"e":47.18},{"w":"I","s":47.9,"e":48.0},{"w":"Bonds,","s":48.04,"e":48.38},{"w":"C-tier.","s":48.88,"e":49.32},{"w":"You're","s":49.76,"e":49.88},{"w":"locked","s":49.92,"e":50.14},{"w":"out","s":50.2,"e":50.32},{"w":"for","s":50.36,"e":50.46},{"w":"12","s":50.52,"e":50.82},{"w":"months,","s":50.9,"e":51.18},{"w":"and","s":51.36,"e":51.44},{"w":"cashing","s":51.52,"e":51.82},{"w":"out","s":51.88,"e":51.98},{"w":"before","s":52.0,"e":52.32},{"w":"five","s":52.4,"e":52.62},{"w":"years","s":52.7,"e":52.96},{"w":"costs","s":53.04,"e":53.3},{"w":"you","s":53.34,"e":53.48},{"w":"three","s":53.56,"e":53.78},{"w":"months","s":53.86,"e":54.04},{"w":"of","s":54.08,"e":54.14},{"w":"interest.","s":54.18,"e":54.58},{"w":"Too","s":54.92,"e":55.06},{"w":"restrictive","s":55.1,"e":55.66},{"w":"for","s":55.7,"e":55.78},{"w":"an","s":55.8,"e":55.92},{"w":"actual","s":56.04,"e":56.32},{"w":"emergency.","s":56.36,"e":56.9},{"w":"CDs,","s":57.62,"e":58.16},{"w":"B-tier.","s":58.64,"e":59.04},{"w":"Solid","s":59.54,"e":59.8},{"w":"rates,","s":59.86,"e":60.14},{"w":"sure,","s":60.4,"e":60.64},{"w":"but","s":60.96,"e":61.1},{"w":"break","s":61.14,"e":61.36},{"w":"one","s":61.42,"e":61.58},{"w":"early","s":61.64,"e":61.9},{"w":"for","s":61.94,"e":62.02},{"w":"an","s":62.04,"e":62.1},{"w":"emergency","s":62.12,"e":62.7},{"w":"and","s":62.84,"e":62.92},{"w":"the","s":62.94,"e":63.04},{"w":"penalty","s":63.1,"e":63.44},{"w":"can","s":63.52,"e":63.74},{"w":"eat","s":63.8,"e":63.94},{"w":"your","s":63.98,"e":64.08},{"w":"interest,","s":64.14,"e":64.54},{"w":"and","s":64.76,"e":64.879},{"w":"sometimes","s":64.94,"e":65.459},{"w":"part","s":65.6,"e":65.74},{"w":"of","s":65.76,"e":65.82},{"w":"your","s":65.86,"e":65.92},{"w":"deposit.","s":65.96,"e":66.44},{"w":"Treasury","s":67.08,"e":67.4},{"w":"bills,","s":67.48,"e":67.78},{"w":"A-tier.","s":68.28,"e":68.68},{"w":"Around","s":69.1,"e":69.38},{"w":"4.3%,","s":69.6,"e":70.5},{"w":"and","s":70.74,"e":70.82},{"w":"you","s":70.84,"e":70.96},{"w":"don't","s":71.0,"e":71.18},{"w":"pay","s":71.24,"e":71.36},{"w":"state","s":71.54,"e":71.82},{"w":"or","s":71.9,"e":72.02},{"w":"local","s":72.08,"e":72.32},{"w":"income","s":72.36,"e":72.62},{"w":"tax","s":72.68,"e":72.9},{"w":"on","s":72.92,"e":72.98},{"w":"the","s":73.02,"e":73.08},{"w":"interest.","s":73.12,"e":73.52},{"w":"The","s":73.86,"e":73.92},{"w":"only","s":73.96,"e":74.12},{"w":"catch?","s":74.18,"e":74.44},{"w":"To","s":74.86,"e":74.94},{"w":"cash","s":75.0,"e":75.22},{"w":"out","s":75.28,"e":75.42},{"w":"early,","s":75.46,"e":75.74},{"w":"you","s":75.96,"e":76.08},{"w":"have","s":76.16,"e":76.34},{"w":"to","s":76.38,"e":76.48},{"w":"sell","s":76.52,"e":76.68},{"w":"through","s":76.72,"e":76.86},{"w":"a","s":76.9,"e":76.96},{"w":"brokerage,","s":77.0,"e":77.46},{"w":"and","s":77.72,"e":77.8},{"w":"that","s":77.82,"e":77.94},{"w":"takes","s":77.98,"e":78.14},{"w":"a","s":78.18,"e":78.22},{"w":"day","s":78.26,"e":78.36},{"w":"or","s":78.4,"e":78.48},{"w":"two.","s":78.54,"e":78.7},{"w":"High-yield","s":79.38,"e":79.82},{"w":"savings,","s":79.92,"e":80.36},{"w":"S-tier.","s":80.84,"e":81.26},{"w":"Up","s":81.7,"e":81.78},{"w":"to","s":81.82,"e":81.94},{"w":"4.7%","s":82.16,"e":83.12},{"w":"right","s":83.16,"e":83.3},{"w":"now,","s":83.34,"e":83.5},{"w":"FDIC","s":83.96,"e":84.46},{"w":"insured,","s":84.48,"e":84.96},{"w":"and","s":85.18,"e":85.26},{"w":"you","s":85.3,"e":85.34},{"w":"can","s":85.36,"e":85.5},{"w":"pull","s":85.56,"e":85.7},{"w":"your","s":85.74,"e":85.82},{"w":"money","s":85.86,"e":86.04},{"w":"out","s":86.1,"e":86.34},{"w":"anytime","s":86.42,"e":86.96},{"w":"with","s":87.02,"e":87.18},{"w":"zero","s":87.28,"e":87.54},{"w":"penalty.","s":87.64,"e":88.04},{"w":"That's","s":88.44,"e":88.68},{"w":"470","s":88.74,"e":89.58},{"w":"dollars","s":89.62,"e":89.9},{"w":"a","s":89.92,"e":90.0},{"w":"year","s":90.08,"e":90.3},{"w":"on","s":90.36,"e":90.52},{"w":"10","s":90.6,"e":90.82},{"w":"grand","s":90.92,"e":91.28},{"w":"instead","s":91.34,"e":91.6},{"w":"of","s":91.64,"e":91.76},{"w":"1.","s":91.76,"e":91.76},{"w":"Comment","s":92.5,"e":92.8},{"w":"which","s":92.84,"e":93.02},{"w":"tier","s":93.08,"e":93.24},{"w":"your","s":93.28,"e":93.38},{"w":"money","s":93.42,"e":93.6},{"w":"is","s":93.64,"e":93.74},{"w":"in","s":93.78,"e":93.96},{"w":"right","s":94.04,"e":94.22},{"w":"now,","s":94.28,"e":94.48},{"w":"and","s":94.76,"e":94.84},{"w":"send","s":94.92,"e":95.04},{"w":"this","s":95.08,"e":95.18},{"w":"to","s":95.22,"e":95.3},{"w":"a","s":95.34,"e":95.42},{"w":"friend","s":95.46,"e":95.72},{"w":"still","s":95.84,"e":96.04},{"w":"using","s":96.12,"e":96.32},{"w":"a","s":96.38,"e":96.46},{"w":"regular","s":96.5,"e":96.8},{"w":"savings","s":96.9,"e":97.18},{"w":"account.","s":97.22,"e":97.56}],"segments":[{"kind":"intro","i":-1,"s":0.12,"e":7.92},{"kind":"item","i":0,"s":8.5,"e":16.079},{"kind":"item","i":1,"s":16.74,"e":27.52},{"kind":"item","i":2,"s":28.16,"e":38.4},{"kind":"item","i":3,"s":39.16,"e":47.18},{"kind":"item","i":4,"s":47.9,"e":56.9},{"kind":"item","i":5,"s":57.62,"e":66.44},{"kind":"item","i":6,"s":67.08,"e":78.7},{"kind":"item","i":7,"s":79.38,"e":91.76},{"kind":"outro","i":-1,"s":92.5,"e":97.56}],"lands":[9.48,18.32,29.38,40.32,48.88,58.64,68.28,80.84],"voice":"own"}};
+const S = D.spec, TL = D.tl;
+const $ = id => document.getElementById(id);
+const TIERS = ['S','A','B','C','D','F'];
+const ROWH = 150;
+const clamp = v => Math.max(0, Math.min(1, v));
+const seg = (t,a,b) => clamp((t-a)/(b-a));
+const eOut = p => 1-Math.pow(1-p,3);
+const eInOut = p => p<.5 ? 4*p*p*p : 1-Math.pow(-2*p+2,3)/2;
+const eBack = p => { const c=1.7; return 1+(c+1)*Math.pow(p-1,3)+c*Math.pow(p-1,2); };
+const esc = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+
+const items = S.items.map((it,i) => {
+  const sg = TL.segments.find(s => s.kind==='item' && s.i===i);
+  return {...it, i, tier: it.tier.toUpperCase(), s: sg.s, e: sg.e, land: TL.lands[i]};
+});
+const outro = TL.segments.find(s => s.kind==='outro');
+const lastLand = Math.max(...items.map(it=>it.land));
+const T = {end: Math.max(TL.duration, (outro?outro.e:lastLand)) + 1.8, outro: outro ? outro.s : lastLand + 2};
+
+// ---------- static markup ----------
+$('pill').innerHTML = esc(S.title) + ' <span class="tl">· TIER LIST</span>';
+$('hookt').innerHTML = S.hook || 'Where does <b>yours</b> rank?';
+$('ctat').textContent = S.cta || 'Which one would you move?';
+$('foot').textContent = S.footer || '';
+let bh = '';
+TIERS.forEach((t,r) => {
+  bh += `<div class="row" style="top:${r*ROWH}px"><div class="flash" id="fl${t}" style="background:var(--${t})"></div><div class="lab" style="background:var(--${t})">${t}</div>${t==='S'?'<div class="mystery" id="mys">?</div>':''}</div>`;
+});
+items.forEach(it => { bh += `<div class="chip" id="c${it.i}"><span class="emo">${it.icon||''}</span>${esc(it.short||it.name)}</div>`; });
+$('board').innerHTML = bh;
+items.forEach(it => {
+  const el = document.createElement('div'); el.className='item'; el.id='it'+it.i;
+  el.innerHTML = `<div class="ic emo">${it.icon||''}</div><div class="nm">${esc(it.name)}</div>${it.stat?`<div class="st" id="st${it.i}">${esc(it.stat)}</div>`:''}${it.sub?`<div class="sb" id="sb${it.i}">${esc(it.sub)}</div>`:''}`;
+  $('spot').insertBefore(el, $('stamp'));
+});
+
+// ---------- captions: 1–3 word chunks, break on punctuation or pauses ----------
+const W = TL.words.map(w => ({...w}));
+const chunks = []; let cur = [];
+W.forEach((w,k) => {
+  cur.push(w);
+  const nx = W[k+1];
+  const brk = !nx || /[.,!?;:]$/.test(w.w) || cur.length >= 3 || (nx.s - w.e) > 0.3 || /^[SABCDF]$/i.test(nx.w) && /tier/i.test((W[k+2]||{}).w||'');
+  if (brk) { chunks.push(cur); cur = []; }
+});
+chunks.forEach((c,k) => { c.s = c[0].s; c.e = Math.min(c[c.length-1].e + 0.35, (chunks[k+1]||[{s:1e9}])[0].s); });
+const clean = w => w.replace(/[.,!?;:"]+$/,'').replace(/^"/,'');
+let lastChunk = -1;
+function caption(t){
+  let k = -1;
+  for (let j=0;j<chunks.length;j++){ if (t >= chunks[j].s - 0.05) k = j; else break; }
+  const box = $('cap');
+  if (k < 0 || t > chunks[k].e + 0.6) { box.innerHTML=''; lastChunk=-1; return; }
+  const c = chunks[k];
+  if (k !== lastChunk) {
+    box.innerHTML = c.map((w,j) => {
+      const tierW = /^[SABCDF]$/i.test(clean(w.w)) && /tier/i.test((c[j+1]||{}).w||'');
+      return `<span class="${tierW?'tier':''}" ${tierW?`style="background:var(--${clean(w.w).toUpperCase()})"`:''}>${esc(clean(w.w))}</span>`;
+    }).join('');
+    lastChunk = k;
+    // shrink long chunks to fit
+    let fs = 68; box.style.fontSize = fs+'px';
+    while (box.scrollWidth > 1000 && fs > 36) { fs -= 4; box.style.fontSize = fs+'px'; }
+  }
+  const p = seg(t, c.s-0.05, c.s+0.12);
+  box.style.transform = `scale(${0.86+0.14*eBack(p)})`;
+  [...box.children].forEach((el,j) => el.classList.toggle('on', !el.classList.contains('tier') && t >= c[j].s - 0.02 && t < c[j].e + 0.05));
+}
+
+// ---------- chip slots (set after fonts load, widths needed) ----------
+const slots = {};
+function layoutSlots(){
+  const rowFill = {}; TIERS.forEach(t => rowFill[t] = []);
+  [...items].sort((a,b)=>a.land-b.land).forEach(it => rowFill[it.tier].push(it));
+  TIERS.forEach((t,r) => {
+    const list = rowFill[t]; if (!list.length) return;
+    const el = list.map(it => $('c'+it.i));
+    const avail = 1000 - 150 - 26 - 14;
+    let w = el.map(e => e.offsetWidth), gap = 14;
+    let total = w.reduce((a,b)=>a+b,0) + gap*(w.length-1);
+    const sc = total > avail ? avail/total : 1;
+    let x = 150 + 20;
+    list.forEach((it,k) => { slots[it.i] = {x: x + w[k]*(1-sc)/2*0, y: r*ROWH + (ROWH-112)/2, sc, w: w[k]}; x += (w[k]+gap)*sc; });
+  });
+}
+
+function render(t){
+  // header
+  // frame 0 must already read: title, hook card and board are on screen, they just settle in
+  $('brand').style.opacity = 1;
+  const tp = seg(t,0,.35); $('pill').style.transform = `scale(${0.9+0.1*eBack(tp)})`;
+  const bp = seg(t,0,.5); $('board').style.transform = `translateY(${(1-eOut(bp))*24}px)`;
+  const sp = seg(t,0,.4); $('spot').style.transform = `scale(${0.94+0.06*eOut(sp)})`; $('spot').style.opacity = 1;
+  $('foot').style.opacity = seg(t,1,1.6)*0.9;
+
+  // hook card before the first item
+  const first = items.length ? Math.min(...items.map(i=>i.s)) : 1e9;
+  const hk = $('hook');
+  hk.style.opacity = t < first ? 1 : clamp(1-seg(t,first-0.1,first+0.15));
+  hk.querySelector('.q').style.transform = `rotate(${Math.sin(t*3)*6}deg) scale(${1+0.04*Math.sin(t*5)})`;
+
+  // current item card
+  let active = null;
+  items.forEach(it => {
+    const el = $('it'+it.i);
+    const next = items.find(o => o.s > it.s);
+    const endT = next ? next.s : T.outro;
+    const vis = t >= it.s - 0.12 && t < endT;
+    if (!vis) { el.style.opacity = 0; return; }
+    active = it;
+    const inP = seg(t, it.s-0.12, it.s+0.28), outP = seg(t, endT-0.22, endT);
+    el.style.opacity = clamp(inP*1.6) * (1-outP);
+    el.style.transform = `translateX(${(1-eOut(inP))*120 - eOut(outP)*120}px)`;
+    const ic = el.querySelector('.ic');
+    // icon flies out of the card on the land beat
+    const fly = seg(t, it.land, it.land+0.42);
+    ic.style.transform = `scale(${fly>0 ? 1-0.25*eOut(fly) : 0.6+0.4*eBack(inP)})`;
+    ic.style.opacity = fly>0 ? 0.35 + 0.65*(1-fly) : 1;
+    const st = $('st'+it.i), sb = $('sb'+it.i);
+    const sP = seg(t, it.land+0.35, it.land+0.7);
+    if (st) { st.style.opacity = sP; st.style.transform = `scale(${sP?0.7+0.3*eBack(sP):0.7})`; st.style.background = `var(--${it.tier==='S'?'S':'ink'})`; st.style.color = it.tier==='S' ? 'var(--ink)' : '#fff'; }
+    if (sb) { const p2 = seg(t, it.land+0.6, it.land+1.0); sb.style.opacity = p2; sb.style.transform = `translateY(${(1-eOut(p2))*16}px)`; }
+  });
+
+  // tier stamp on the card
+  const stamp = $('stamp');
+  if (active && t >= active.land) {
+    const p = seg(t, active.land, active.land+0.3);
+    const next = items.find(o => o.s > active.s); const endT = next ? next.s : T.outro;
+    stamp.style.opacity = (1 - seg(t, endT-0.22, endT));
+    stamp.style.background = `var(--${active.tier})`;
+    stamp.textContent = active.tier;
+    stamp.style.transform = `scale(${2.2 - 1.2*eOut(p)}) rotate(${(1-eOut(p))*-18 + 6}deg)`;
+  } else stamp.style.opacity = 0;
+
+  // chips fly from the card into their row
+  items.forEach(it => {
+    const c = $('c'+it.i), sl = slots[it.i]; if (!sl) return;
+    const p = seg(t, it.land, it.land+0.45);
+    if (p <= 0) { c.style.opacity = 0; return; }
+    c.style.opacity = 1;
+    // start: centre of spotlight card in board coordinates (card centre y≈660 page → board top 1082)
+    const sx = 500 - sl.w/2, sy = 480 - 870;
+    const e = eInOut(p);
+    const x = sx + (sl.x - sx)*e, y = sy + (sl.y - sy)*e - Math.sin(Math.PI*e)*120;
+    const settle = seg(t, it.land+0.45, it.land+0.7);
+    const sq = settle>0 && settle<1 ? 1 + 0.08*Math.sin(Math.PI*settle) : 1;
+    const sc = (1.3 + (sl.sc - 1.3)*e) * sq;
+    c.style.left = '0px'; c.style.top = '0px';
+    c.style.transformOrigin = 'left top';
+    c.style.transform = `translate(${x}px,${y}px) scale(${sc})`;
+    c.style.zIndex = p<1 ? 5 : 2;
+  });
+  // row flash on landing
+  TIERS.forEach(tr => {
+    let f = 0;
+    items.filter(it=>it.tier===tr).forEach(it => { const p = seg(t, it.land+0.42, it.land+0.9); if (p>0 && p<1) f = Math.max(f, (1-p)*0.55); });
+    $('fl'+tr).style.opacity = f;
+  });
+  // S row mystery stays until the S item lands
+  const sItem = items.find(it=>it.tier==='S');
+  const mys = $('mys');
+  if (mys) { const gone = sItem ? seg(t, sItem.land+0.2, sItem.land+0.45) : 1;
+    mys.style.opacity = (t>1 ? 1 : seg(t,.6,1)) * (1-gone);
+    mys.style.transform = `scale(${1+0.06*Math.sin(t*4)})`; }
+
+  // outro CTA
+  const cp = seg(t, T.outro-0.1, T.outro+0.35);
+  $('cta').style.opacity = cp; $('cta').style.transform = `scale(${cp?0.85+0.15*eBack(cp):0.85})`;
+  if (cp>0) $('spot').style.opacity = 1-cp;
+  const bb = seg(t, T.outro, T.outro+0.5);
+  if (bb>0 && bb<1) $('board').style.transform = `translateY(0) scale(${1+0.025*Math.sin(Math.PI*bb)})`;
+
+  caption(t);
+}
+window.render = render; window.T = T;
+
+function fit(){ const s=Math.min(1, innerWidth/1080); $('stage').style.transform=`scale(${s})`; document.body.style.height=(1920*s)+'px'; }
+fit(); addEventListener('resize', fit);
+const q = new URLSearchParams(location.search);
+document.fonts.ready.then(() => {
+  // fit long item names inside the card
+  items.forEach(it => { const n = $('it'+it.i).querySelector('.nm'); let fs=96; n.style.fontSize=fs+'px'; while(n.scrollWidth>780 && fs>48){fs-=4;n.style.fontSize=fs+'px';} });
+  let fs = 64; const pill=$('pill'); while (pill.offsetHeight > 170 && fs > 40) { fs -= 2; pill.style.fontSize = fs+'px'; }
+  items.forEach(it => { $('c'+it.i).style.opacity = 0; });
+  layoutSlots();
+  window.ready = true;
+  if (q.has('static')) render(T.end);
+  else if (q.has('frames')) render(0);
+  else if (q.has('t')) render(+q.get('t'));
+  else { let t0=null; requestAnimationFrame(function tick(ts){ t0??=ts; const t=(ts-t0)/1000; render(t); if(t<T.end) requestAnimationFrame(tick); }); }
+});
+</script>
+</body>
+</html>
