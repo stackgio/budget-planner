@@ -31,21 +31,21 @@ body{display:flex;justify-content:center;font-family:Inter,system-ui,sans-serif;
 .hook .t{font-weight:900;font-size:50px;letter-spacing:-.5px;text-align:center;margin-top:8px}
 .hook .t b{color:var(--win)}
 /* captions */
-.cap{position:absolute;top:742px;left:40px;right:40px;height:110px;display:flex;align-items:center;justify-content:center;gap:18px;font-weight:900;font-size:68px;letter-spacing:-1px;text-transform:uppercase;white-space:nowrap}
+.cap{position:absolute;top:738px;left:40px;right:40px;height:110px;display:flex;align-items:center;justify-content:center;gap:18px;font-weight:900;font-size:68px;letter-spacing:-1px;text-transform:uppercase;white-space:nowrap}
 .cap span{color:var(--ink)}
 .cap span.on{color:var(--win)}
 .cap span.tier{color:#fff;border-radius:14px;padding:0 16px}
 /* board */
-.board{position:absolute;top:870px;left:40px;right:40px;height:900px;background:var(--board);border-radius:30px}
+.board{position:absolute;top:858px;left:28px;right:28px;height:936px;background:var(--board);border-radius:30px}
 .row:first-child .lab{border-top-left-radius:30px}.row:nth-child(6) .lab{border-bottom-left-radius:30px}.row:first-child .flash{border-top-right-radius:30px}.row:nth-child(6) .flash{border-bottom-right-radius:30px}
-.row{position:absolute;left:0;right:0;height:150px;border-bottom:3px solid var(--rowline)}
+.row{position:absolute;left:0;right:0;height:156px;border-bottom:3px solid var(--rowline)}
 .row:nth-child(6){border-bottom:0}
-.lab{position:absolute;left:0;top:0;bottom:0;width:150px;display:flex;align-items:center;justify-content:center;font-family:Anton,Impact,sans-serif;font-size:96px;color:var(--ink)}
-.flash{position:absolute;left:150px;right:0;top:0;bottom:0;opacity:0}
+.lab{position:absolute;left:0;top:0;bottom:0;width:156px;display:flex;align-items:center;justify-content:center;font-family:Anton,Impact,sans-serif;font-size:96px;color:var(--ink)}
+.flash{position:absolute;left:156px;right:0;top:0;bottom:0;opacity:0}
 .mystery{position:absolute;left:176px;top:20px;height:110px;width:110px;border-radius:18px;border:4px dashed #4B5160;color:#7B8191;display:flex;align-items:center;justify-content:center;font-family:Anton,Impact,sans-serif;font-size:54px}
-.chip{position:absolute;height:112px;border-radius:22px;background:#fff;display:flex;align-items:center;gap:12px;padding:0 26px 0 18px;font-weight:900;font-size:42px;white-space:nowrap;opacity:0;box-shadow:0 8px 18px -10px rgba(0,0,0,.6);transform-origin:center center}
-.chip .emo{font-size:66px}
-.foot{position:absolute;bottom:68px;white-space:pre-line;left:70px;right:70px;text-align:center;font-weight:600;font-size:21px;line-height:1.45;color:var(--muted)}
+.chip{position:absolute;height:118px;border-radius:22px;background:#fff;display:flex;align-items:center;gap:12px;padding:0 26px 0 18px;font-weight:900;font-size:45px;white-space:nowrap;opacity:0;box-shadow:0 8px 18px -10px rgba(0,0,0,.6);transform-origin:center center}
+.chip .emo{font-size:70px}
+.foot{position:absolute;bottom:50px;white-space:pre-line;left:70px;right:70px;text-align:center;font-weight:600;font-size:21px;line-height:1.45;color:var(--muted)}
 .cta{position:absolute;top:350px;left:110px;right:110px;height:380px;border-radius:40px;background:var(--ink);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0}
 .cta .emo{font-size:96px}
 .cta .t{font-family:Anton,Impact,sans-serif;font-size:72px;text-transform:uppercase;text-align:center;line-height:1.04;margin-top:18px;padding:0 40px}
@@ -67,7 +67,7 @@ const D = /*DATA*/null;
 const S = D.spec, TL = D.tl;
 const $ = id => document.getElementById(id);
 const TIERS = ['S','A','B','C','D','F'];
-const ROWH = 150;
+const ROWH = 156;
 const clamp = v => Math.max(0, Math.min(1, v));
 const seg = (t,a,b) => clamp((t-a)/(b-a));
 const eOut = p => 1-Math.pow(1-p,3);
@@ -141,12 +141,12 @@ function layoutSlots(){
   TIERS.forEach((t,r) => {
     const list = rowFill[t]; if (!list.length) return;
     const el = list.map(it => $('c'+it.i));
-    const avail = 1000 - 150 - 26 - 14;
+    const avail = 1024 - 156 - 26 - 14;
     let w = el.map(e => e.offsetWidth), gap = 14;
     let total = w.reduce((a,b)=>a+b,0) + gap*(w.length-1);
     const sc = total > avail ? avail/total : 1;
-    let x = 150 + 20;
-    list.forEach((it,k) => { slots[it.i] = {x: x + w[k]*(1-sc)/2*0, y: r*ROWH + (ROWH-112)/2, sc, w: w[k]}; x += (w[k]+gap)*sc; });
+    let x = 156 + 20;
+    list.forEach((it,k) => { slots[it.i] = {x: x + w[k]*(1-sc)/2*0, y: r*ROWH + (ROWH-118)/2, sc, w: w[k]}; x += (w[k]+gap)*sc; });
   });
 }
 
@@ -206,7 +206,7 @@ function render(t){
     if (p <= 0) { c.style.opacity = 0; return; }
     c.style.opacity = 1;
     // start: centre of spotlight card in board coordinates (card centre y≈660 page → board top 1082)
-    const sx = 500 - sl.w/2, sy = 480 - 870;
+    const sx = 512 - sl.w/2, sy = 480 - 858;
     const e = eInOut(p);
     const x = sx + (sl.x - sx)*e, y = sy + (sl.y - sy)*e - Math.sin(Math.PI*e)*120;
     const settle = seg(t, it.land+0.45, it.land+0.7);
