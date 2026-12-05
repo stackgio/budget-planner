@@ -182,8 +182,21 @@ if STT:
         # ("eighty thousand. One" must not become 80001; DMM-009 v01)
         split = lambda ws_: [t for w in ws_ for t in [norm(p) for p in w.replace("-", " ").split()] + (["zzsent"] if re.search(r"[.!?]$", w.strip()) else [])]
         unsent = lambda ts: [t for t in ts if t != "zzsent"]
-        a = unsent(collapse(split([w["text"] for w in words])))
-        b = unsent(collapse(split([w["text"].replace(",", "").replace("$", "") for w in heard])))  # same normalisation both sides
+        # spoken digit-by-digit numbers ("four oh one k" → "401"), "%" → "percent", and a lone "k"
+        # after a number (STT may tag it as an audio event) are normalised on both sides (DMM-011 v01)
+        DIG = {"zero": "0", "oh": "0", "one": "1", "two": "2", "three": "3", "four": "4", "five": "5", "six": "6", "seven": "7", "eight": "8", "nine": "9"}
+        def digits(ts):
+            out, i = [], 0
+            while i < len(ts):
+                j = i
+                while j < len(ts) and ts[j] in DIG: j += 1
+                if j - i >= 3 and "oh" in ts[i:j]:
+                    out.append("".join(DIG[t] for t in ts[i:j])); i = j
+                else:
+                    out.append(ts[i]); i += 1
+            return [t for k, t in enumerate(out) if not (t == "k" and k > 0 and out[k - 1].isdigit())]
+        a = unsent(collapse(digits(split([w["text"] for w in words]))))
+        b = unsent(collapse(digits(split([w["text"].replace(",", "").replace("$", "").replace("%", " percent") for w in heard]))))  # same normalisation both sides
         m = sum(x.size for x in difflib.SequenceMatcher(None, a, b).get_matching_blocks())
         rec("speech", "intelligibility (STT)", "PASS" if m == len(a) else "WARN", f"{m}/{len(a)} words recognised in the final mix", m / len(a))
         json.dump(heard, open(os.path.join(OUT, "stt_words.json"), "w"))

@@ -1,0 +1,40 @@
+{
+  "episode": "DMM-011",
+  "date": "2026-12-05",
+  "composition": "DMM011",
+  "pillar": "building-wealth",
+  "engine": "B-narrated",
+  "reference_ids": [],
+  "hook": "FREE MONEY YOU'RE SKIPPING?",
+  "hook_pattern": "'you' statement + free money + two coworkers + verified Vanguard formula",
+  "layout": "two-block-stacks-company-hand",
+  "metaphor": "two coworkers stack building blocks: A drops a $3,000 block and the company stacks a gold $1,500 block on top; B's spot stays empty and the gold block hovers UNCLAIMED, then falls away; years 2-10 keep stacking gold for A",
+  "final_render": "video/renders/daily/DMM-011/DMM-011_v02.mp4",
+  "cover": "daily-money-motion/episodes/DMM-011/cover.png",
+  "narration": {
+    "voice_name": "Stack voice ",
+    "voice_id": "xwJCF4OpyrvnHPQlIyZD",
+    "model_id": "eleven_multilingual_v2",
+    "cache_key": "4b3673dc5825bb386f20",
+    "file": "video/public/daily/voice/DMM-011/voice.mp3",
+    "duration_sec": 11.75,
+    "offset_sec": 0.2,
+    "script": "Your job may offer free money you're skipping. Two coworkers earn fifty thousand. One saves six percent in the four oh one k, and the company adds fifteen hundred a year. The other saves nothing and gets nothing. Check your match and follow for more."
+  },
+  "cta": {
+    "spoken": "Check your match and follow for more.",
+    "on_screen": "FOLLOW STACK WITH GIO · CHECK YOUR MATCH THIS WEEK"
+  },
+  "sources": [
+    "Vanguard, How America Saves 2026 (2025 data), Figures 5-6: most common match formula is $0.50 per dollar on the first 6% of pay (12% of plans with a match; single-tier formulas 69% of plans)"
+  ],
+  "disclosures": [
+    "Source footnote 0-15 s",
+    "EXAMPLE $50,000 pay, 10 years, no growth",
+    "Matches may vest over time",
+    "Not advice"
+  ],
+  "audio": "voice + subtle SFX, no music (creator adds music per platform)",
+  "sfx_track": "public/daily/audio/dmm011-sfx-v01.wav",
+  "publishing": "OFF"
+}

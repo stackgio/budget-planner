@@ -469,6 +469,40 @@
       "final_render": "video/renders/daily/DMM-010/DMM-010_v01.mp4",
       "qc_score": 9.04,
       "clarity_score": 9.5
+    },
+    {
+      "id": "DMM-011",
+      "date": "2026-12-05",
+      "composition": "DMM011",
+      "pillar": "building-wealth",
+      "topic": "401(k) match: 6% saved gets the most common match (Vanguard HAS 2026: $0.50 per $1 on first 6%) vs saving nothing (EXAMPLE $50,000)",
+      "status": "READY_FOR_REVIEW",
+      "history": [
+        {
+          "at": "2026-12-05T09:48:55.894Z",
+          "status": "RESEARCHING"
+        },
+        {
+          "at": "2026-12-05T10:01:12.113Z",
+          "status": "READY_FOR_REVIEW",
+          "note": "auto-QC 0 FAIL (0 WARN), score 9, clarity 9.5"
+        }
+      ],
+      "published": [],
+      "hook": "FREE MONEY YOU'RE SKIPPING?",
+      "layout": "two-block-stacks-company-hand",
+      "metaphor": "two coworkers stack building blocks: A drops a $3,000 block and the company's hand stacks a gold $1,500 block on top; B's spot stays empty and the gold block hovers UNCLAIMED, then fades",
+      "visual_tags": [
+        "building-blocks",
+        "company-hand",
+        "gold-block",
+        "two-coworkers",
+        "unclaimed"
+      ],
+      "engine": "B-narrated",
+      "final_render": "video/renders/daily/DMM-011/DMM-011_v02.mp4",
+      "qc_score": 9,
+      "clarity_score": 9.5
     }
   ]
 }

@@ -1,0 +1,233 @@
+{
+ "cache_key": "4b3673dc5825bb386f20",
+ "voice_id": "xwJCF4OpyrvnHPQlIyZD",
+ "model_id": "eleven_multilingual_v2",
+ "text": "Your job may offer free money you're skipping. Two coworkers earn fifty thousand. One saves six percent in the four oh one k, and the company adds fifteen hundred a year. The other saves nothing and gets nothing. Check your match and follow for more.",
+ "words": [
+  {
+   "text": "Your",
+   "start": 0.035,
+   "end": 0.197
+  },
+  {
+   "text": "job",
+   "start": 0.255,
+   "end": 0.476
+  },
+  {
+   "text": "may",
+   "start": 0.534,
+   "end": 0.639
+  },
+  {
+   "text": "offer",
+   "start": 0.685,
+   "end": 0.906
+  },
+  {
+   "text": "free",
+   "start": 0.975,
+   "end": 1.161
+  },
+  {
+   "text": "money",
+   "start": 1.207,
+   "end": 1.393
+  },
+  {
+   "text": "you're",
+   "start": 1.44,
+   "end": 1.614
+  },
+  {
+   "text": "skipping.",
+   "start": 1.637,
+   "end": 2.067
+  },
+  {
+   "text": "Two",
+   "start": 2.136,
+   "end": 2.322
+  },
+  {
+   "text": "coworkers",
+   "start": 2.392,
+   "end": 2.879
+  },
+  {
+   "text": "earn",
+   "start": 2.937,
+   "end": 3.111
+  },
+  {
+   "text": "fifty",
+   "start": 3.17,
+   "end": 3.413
+  },
+  {
+   "text": "thousand.",
+   "start": 3.46,
+   "end": 3.901
+  },
+  {
+   "text": "One",
+   "start": 3.994,
+   "end": 4.226
+  },
+  {
+   "text": "saves",
+   "start": 4.261,
+   "end": 4.493
+  },
+  {
+   "text": "six",
+   "start": 4.528,
+   "end": 4.714
+  },
+  {
+   "text": "percent",
+   "start": 4.772,
+   "end": 5.062
+  },
+  {
+   "text": "in",
+   "start": 5.108,
+   "end": 5.178
+  },
+  {
+   "text": "the",
+   "start": 5.213,
+   "end": 5.283
+  },
+  {
+   "text": "four",
+   "start": 5.341,
+   "end": 5.526
+  },
+  {
+   "text": "oh",
+   "start": 5.619,
+   "end": 5.77
+  },
+  {
+   "text": "one",
+   "start": 5.84,
+   "end": 6.002
+  },
+  {
+   "text": "k,",
+   "start": 6.037,
+   "end": 6.316
+  },
+  {
+   "text": "and",
+   "start": 6.351,
+   "end": 6.467
+  },
+  {
+   "text": "the",
+   "start": 6.502,
+   "end": 6.571
+  },
+  {
+   "text": "company",
+   "start": 6.606,
+   "end": 6.885
+  },
+  {
+   "text": "adds",
+   "start": 6.931,
+   "end": 7.129
+  },
+  {
+   "text": "fifteen",
+   "start": 7.187,
+   "end": 7.558
+  },
+  {
+   "text": "hundred",
+   "start": 7.605,
+   "end": 7.848
+  },
+  {
+   "text": "a",
+   "start": 7.883,
+   "end": 7.918
+  },
+  {
+   "text": "year.",
+   "start": 7.976,
+   "end": 8.278
+  },
+  {
+   "text": "The",
+   "start": 8.313,
+   "end": 8.417
+  },
+  {
+   "text": "other",
+   "start": 8.464,
+   "end": 8.626
+  },
+  {
+   "text": "saves",
+   "start": 8.684,
+   "end": 8.916
+  },
+  {
+   "text": "nothing",
+   "start": 8.975,
+   "end": 9.23
+  },
+  {
+   "text": "and",
+   "start": 9.276,
+   "end": 9.381
+  },
+  {
+   "text": "gets",
+   "start": 9.451,
+   "end": 9.648
+  },
+  {
+   "text": "nothing.",
+   "start": 9.694,
+   "end": 10.054
+  },
+  {
+   "text": "Check",
+   "start": 10.136,
+   "end": 10.356
+  },
+  {
+   "text": "your",
+   "start": 10.403,
+   "end": 10.495
+  },
+  {
+   "text": "match",
+   "start": 10.53,
+   "end": 10.728
+  },
+  {
+   "text": "and",
+   "start": 10.774,
+   "end": 10.89
+  },
+  {
+   "text": "follow",
+   "start": 10.971,
+   "end": 11.227
+  },
+  {
+   "text": "for",
+   "start": 11.285,
+   "end": 11.389
+  },
+  {
+   "text": "more.",
+   "start": 11.447,
+   "end": 11.749
+  }
+ ]
+}
