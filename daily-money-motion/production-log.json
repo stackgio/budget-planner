@@ -503,6 +503,39 @@
       "final_render": "video/renders/daily/DMM-011/DMM-011_v02.mp4",
       "qc_score": 9,
       "clarity_score": 9.5
+    },
+    {
+      "id": "DMM-012",
+      "date": "2026-12-08",
+      "composition": "DMM012",
+      "pillar": "spending-habits",
+      "topic": "Eating out: BLS 2025 avg household $4,142 a year; swap one takeout night a week (EXAMPLE $25 -> $8) = $884 a year",
+      "status": "READY_FOR_REVIEW",
+      "history": [
+        {
+          "at": "2026-12-08T09:48:25.832Z",
+          "status": "RESEARCHING"
+        },
+        {
+          "at": "2026-12-08T09:58:06.255Z",
+          "status": "READY_FOR_REVIEW",
+          "note": "auto-QC 0 FAIL (0 WARN), score 9, clarity 9.5"
+        }
+      ],
+      "published": [],
+      "hook": "$4,142 EATING OUT?",
+      "layout": "takeout-bag-vs-plate-then-plate-ring",
+      "metaphor": "a takeout bag tagged $4,142 a year; one night swaps the $25 bag for an $8 home plate side by side; then a dinner plate fills like a ring, one slice per week, to $884 saved",
+      "visual_tags": [
+        "takeout-bag",
+        "dinner-plate",
+        "plate-ring-progress",
+        "swap-arrow",
+        "weekly-slices"
+      ],
+      "engine": "B-narrated",
+      "clarity_score": 9.5,
+      "qc_score": 9
     }
   ]
 }

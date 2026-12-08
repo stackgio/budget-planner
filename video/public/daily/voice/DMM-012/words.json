@@ -1,0 +1,218 @@
+{
+ "cache_key": "64ec4096d5f4e678036c",
+ "voice_id": "xwJCF4OpyrvnHPQlIyZD",
+ "model_id": "eleven_multilingual_v2",
+ "text": "The average home spent over four thousand dollars eating out. That's about eighty dollars a week. Now swap one takeout night for a home meal. Twenty-five dollars becomes eight. That's almost nine hundred a year. Swap one night and follow for more.",
+ "words": [
+  {
+   "text": "The",
+   "start": 0.058,
+   "end": 0.163
+  },
+  {
+   "text": "average",
+   "start": 0.232,
+   "end": 0.615
+  },
+  {
+   "text": "home",
+   "start": 0.65,
+   "end": 0.882
+  },
+  {
+   "text": "spent",
+   "start": 0.917,
+   "end": 1.149
+  },
+  {
+   "text": "over",
+   "start": 1.196,
+   "end": 1.358
+  },
+  {
+   "text": "four",
+   "start": 1.416,
+   "end": 1.591
+  },
+  {
+   "text": "thousand",
+   "start": 1.649,
+   "end": 1.974
+  },
+  {
+   "text": "dollars",
+   "start": 2.02,
+   "end": 2.334
+  },
+  {
+   "text": "eating",
+   "start": 2.392,
+   "end": 2.624
+  },
+  {
+   "text": "out.",
+   "start": 2.682,
+   "end": 2.891
+  },
+  {
+   "text": "That's",
+   "start": 2.914,
+   "end": 3.135
+  },
+  {
+   "text": "about",
+   "start": 3.158,
+   "end": 3.344
+  },
+  {
+   "text": "eighty",
+   "start": 3.402,
+   "end": 3.634
+  },
+  {
+   "text": "dollars",
+   "start": 3.68,
+   "end": 3.959
+  },
+  {
+   "text": "a",
+   "start": 4.005,
+   "end": 4.029
+  },
+  {
+   "text": "week.",
+   "start": 4.075,
+   "end": 4.342
+  },
+  {
+   "text": "Now",
+   "start": 4.377,
+   "end": 4.528
+  },
+  {
+   "text": "swap",
+   "start": 4.609,
+   "end": 4.865
+  },
+  {
+   "text": "one",
+   "start": 4.981,
+   "end": 5.201
+  },
+  {
+   "text": "takeout",
+   "start": 5.236,
+   "end": 5.561
+  },
+  {
+   "text": "night",
+   "start": 5.608,
+   "end": 5.759
+  },
+  {
+   "text": "for",
+   "start": 5.793,
+   "end": 5.909
+  },
+  {
+   "text": "a",
+   "start": 5.968,
+   "end": 5.991
+  },
+  {
+   "text": "home",
+   "start": 6.049,
+   "end": 6.235
+  },
+  {
+   "text": "meal.",
+   "start": 6.269,
+   "end": 6.536
+  },
+  {
+   "text": "Twenty-five",
+   "start": 6.56,
+   "end": 7.094
+  },
+  {
+   "text": "dollars",
+   "start": 7.129,
+   "end": 7.43
+  },
+  {
+   "text": "becomes",
+   "start": 7.477,
+   "end": 7.79
+  },
+  {
+   "text": "eight.",
+   "start": 7.883,
+   "end": 8.185
+  },
+  {
+   "text": "That's",
+   "start": 8.208,
+   "end": 8.44
+  },
+  {
+   "text": "almost",
+   "start": 8.475,
+   "end": 8.719
+  },
+  {
+   "text": "nine",
+   "start": 8.8,
+   "end": 9.009
+  },
+  {
+   "text": "hundred",
+   "start": 9.056,
+   "end": 9.346
+  },
+  {
+   "text": "a",
+   "start": 9.381,
+   "end": 9.416
+  },
+  {
+   "text": "year.",
+   "start": 9.485,
+   "end": 9.787
+  },
+  {
+   "text": "Swap",
+   "start": 9.845,
+   "end": 10.136
+  },
+  {
+   "text": "one",
+   "start": 10.228,
+   "end": 10.379
+  },
+  {
+   "text": "night",
+   "start": 10.414,
+   "end": 10.612
+  },
+  {
+   "text": "and",
+   "start": 10.67,
+   "end": 10.762
+  },
+  {
+   "text": "follow",
+   "start": 10.832,
+   "end": 11.088
+  },
+  {
+   "text": "for",
+   "start": 11.134,
+   "end": 11.238
+  },
+  {
+   "text": "more.",
+   "start": 11.297,
+   "end": 11.598
+  }
+ ]
+}

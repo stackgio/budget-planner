@@ -1,0 +1,12 @@
+{
+  "episode": "DMM-012",
+  "assets": [
+    {"asset": "video/public/daily/voice/DMM-012/voice.mp3", "type": "narration", "source": "ElevenLabs TTS (eleven_multilingual_v2), the creator's own saved voice 'Stack voice ' (xwJCF4OpyrvnHPQlIyZD), generated 2026-12-08; cache key 64ec4096d5f4e678036c. No voice was created or cloned.", "license": "Governed by the creator's ElevenLabs plan. CONFIRM the plan allows commercial use before posting.", "verified": false},
+    {"asset": "video/public/daily/audio/dmm012-sfx-v01.wav", "type": "sfx only (no music)", "source": "Synthesized by video/scripts/daily/make_dmm012_sfx.py from the episode timing", "license": "Original work owned by Stack With Gio", "verified": true},
+    {"asset": "@fontsource/inter", "type": "font", "license": "SIL Open Font License 1.1", "verified": true},
+    {"asset": "Takeout bag, plate, price tag, plate ring, captions", "type": "vector/motion", "source": "Drawn in code (video/src/daily/episodes/dmm012/Episode.tsx)", "license": "Original", "verified": true},
+    {"asset": "Statistic: avg household food away from home 2025 = $4,142", "type": "data", "source": "BLS Consumer Expenditure Surveys 2025 (cu-all-detail-2025.xlsx); FRED CXUFOODAWAYLB0101M", "license": "U.S. government data, public domain; cited on screen", "verified": true}
+  ],
+  "music": "none (creator adds music per platform)",
+  "third_party_footage": "none"
+}

@@ -1,0 +1,39 @@
+{
+  "episode": "DMM-012",
+  "date": "2026-12-08",
+  "composition": "DMM012",
+  "pillar": "spending-habits",
+  "engine": "B-narrated",
+  "reference_ids": [],
+  "hook": "$4,142 EATING OUT?",
+  "hook_pattern": "big verified average + question + everyday object (takeout bag) on frame 0",
+  "layout": "takeout-bag-vs-plate-then-plate-ring",
+  "metaphor": "a takeout bag tagged $4,142 a year; one night swaps the $25 bag for an $8 home plate side by side; then a dinner plate fills like a ring, one slice per week, to $884 saved",
+  "final_render": "video/renders/daily/DMM-012/DMM-012_v01.mp4",
+  "cover": "daily-money-motion/episodes/DMM-012/cover.png",
+  "narration": {
+    "voice_name": "Stack voice ",
+    "voice_id": "xwJCF4OpyrvnHPQlIyZD",
+    "model_id": "eleven_multilingual_v2",
+    "cache_key": "64ec4096d5f4e678036c",
+    "file": "video/public/daily/voice/DMM-012/voice.mp3",
+    "duration_sec": 11.6,
+    "offset_sec": 0.2,
+    "script": "The average home spent over four thousand dollars eating out. That's about eighty dollars a week. Now swap one takeout night for a home meal. Twenty-five dollars becomes eight. That's almost nine hundred a year. Swap one night and follow for more."
+  },
+  "cta": {
+    "spoken": "Swap one night and follow for more.",
+    "on_screen": "FOLLOW STACK WITH GIO · SAVE THIS FOR YOUR NEXT TAKEOUT NIGHT"
+  },
+  "sources": [
+    "U.S. Bureau of Labor Statistics, Consumer Expenditure Surveys 2025 (all consumer units): food away from home $4,142 average annual expenditure (FRED CXUFOODAWAYLB0101M; BLS table cu-all-detail-2025: food $10,633.35 - food at home $6,491.49 = $4,141.86)"
+  ],
+  "disclosures": [
+    "Source footnote 0-15 s",
+    "EXAMPLE $25 takeout vs $8 home meal, once a week, 52 weeks",
+    "Not advice"
+  ],
+  "audio": "voice + subtle SFX, no music (creator adds music per platform)",
+  "sfx_track": "public/daily/audio/dmm012-sfx-v01.wav",
+  "publishing": "OFF"
+}
