@@ -106,8 +106,10 @@ export const LineChart: React.FC<Props> = ({spec, tl, frame}) => {
 
 	// --- camera: subtle drift + push-in on events
 	let zoom = interpolate(frame, [0, tl.durationInFrames], [1, 1.025]);
-	let focusX = tipX;
-	let focusY = PAD.t + PH / 2;
+	// Slow drift is anchored at the axes' corner so the y-labels and years never drift out of frame.
+	let focusX = PAD.l;
+	let focusY = PAD.t + PH;
+	let zoomEnv = 0;
 	for (const ev of tl.events) {
 		const env =
 			interpolate(frame, [ev.frame - 20, ev.frame, ev.holdEnd, ev.holdEnd + 26], [0, 1, 1, 0], {
@@ -118,12 +120,20 @@ export const LineChart: React.FC<Props> = ({spec, tl, frame}) => {
 		if (env > 0) {
 			const s = spec.series.find((ss) => ss.id === ev.event.seriesId) ?? spec.series[0];
 			zoom *= 1 + (ev.event.zoom - 1) * env;
-			// pull the origin halfway to the nearest edge so axis labels are not cropped
+			// pull the origin halfway to the nearest edge so the point stays in frame;
+			// blend from the resting origin with the envelope so the camera never jumps
 			const px = xs[ev.index];
-			focusX = px < CHART.w / 2 ? px * 0.5 : px + (CHART.w - px) * 0.5;
-			focusY = 0.5 * y(s.values[ev.index]) + 0.5 * (PAD.t + PH);
+			// right-side push-ins also keep the live tip in frame once the line has moved past the event
+			const ref = Math.max(px, tipX);
+			const fx = px < CHART.w / 2 ? px * 0.5 : ref + (CHART.w - ref) * 0.85;
+			const fy = 0.5 * y(s.values[ev.index]) + 0.5 * (PAD.t + PH);
+			focusX = focusX + (fx - focusX) * env;
+			focusY = focusY + (fy - focusY) * env;
+			zoomEnv = Math.max(zoomEnv, env);
 		}
 	}
+	// Axis text would be cropped at the box edges during a push-in: fade it out instead.
+	const axisTextOpacity = interpolate(zoomEnv, [0, 0.35], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
 	const endDim = interpolate(frame, [tl.resultFrame - 4, tl.resultFrame + 12], [1, 0.14], {
 		extrapolateLeft: 'clamp',
 		extrapolateRight: 'clamp',
@@ -201,6 +211,7 @@ export const LineChart: React.FC<Props> = ({spec, tl, frame}) => {
 								fontSize={26}
 								fontWeight={700}
 								fill={theme.charcoal}
+								opacity={axisTextOpacity}
 								style={{fontVariantNumeric: 'tabular-nums'}}
 							>
 								{formatCompact(t.v)}
@@ -225,6 +236,7 @@ export const LineChart: React.FC<Props> = ({spec, tl, frame}) => {
 							fontSize={26}
 							fontWeight={700}
 							fill={yr.x <= tipX ? theme.ink : theme.faint}
+							opacity={axisTextOpacity}
 						>
 							{yr.label}
 						</text>

@@ -1,0 +1,74 @@
+{
+ "durationSec": 25,
+ "background": "white",
+ "colorMode": "gainloss",
+ "dynamicY": true,
+ "yScale": "linear",
+ "hook": {
+  "kicker": "VANGUARD TECH ETF \u00b7 VGT",
+  "lines": [
+   "$10K in 2016",
+   "hit {VGT.peak_value:compact}\u2026",
+   "then this happened"
+  ],
+  "highlight": "{VGT.peak_value:compact}"
+ },
+ "counterLabel": "Your $10,000",
+ "events": [
+  {
+   "date": "2022-10-14",
+   "title": "2022 tech bear market",
+   "subtitle": "Down to {VGT@2022-10-14.value:money}",
+   "tone": "down",
+   "zoom": 1.1,
+   "holdSec": 0.7,
+   "slowdown": 2.5,
+   "windowDays": 40
+  },
+  {
+   "date": "2026-10-06",
+   "title": "All-time high",
+   "subtitle": "Worth {VGT@2026-10-06.value:money}",
+   "tone": "up",
+   "zoom": 1.2,
+   "holdSec": 0.8,
+   "slowdown": 2.5,
+   "windowDays": 30
+  },
+  {
+   "date": "2026-11-20",
+   "title": "Tech sell-off",
+   "subtitle": "Down to {VGT@2026-11-20.value:money}",
+   "tone": "down",
+   "zoom": 1.15,
+   "holdSec": 0.9,
+   "slowdown": 3,
+   "windowDays": 30
+  }
+ ],
+ "result": {
+  "kicker": "TODAY \u00b7 DEC 10, 2026",
+  "headline": "{VGT.multiple:x} your money",
+  "headlineTone": "up",
+  "subline": "$10,000 \u2192 {VGT.final_value:money}",
+  "stats": [
+   {
+    "label": "Total return",
+    "value": "{VGT.total_return_pct:pct}",
+    "tone": "up"
+   },
+   {
+    "label": "Per year",
+    "value": "{VGT.cagr_pct:pct}",
+    "tone": "up"
+   },
+   {
+    "label": "Peak (Oct 2026)",
+    "value": "{VGT.peak_value:money}",
+    "tone": "neutral"
+   }
+  ]
+ },
+ "question": "Would you have sold at the top?",
+ "footnote": "auto"
+}

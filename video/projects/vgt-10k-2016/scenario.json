@@ -1,0 +1,2 @@
+{"mode":"lump_sum","assets":[{"ticker":"VGT","label":"Vanguard Tech ETF","data":"data/VGT.json"}],
+ "amount":10000,"start":"2016-01-01","end":"2026-12-10","dividends":"reinvest"}
