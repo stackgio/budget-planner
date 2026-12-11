@@ -7,12 +7,12 @@
  "slug": "vgt-10k-2016",
  "hook": {
   "lines": [
-   "$10K in 2016",
-   "hit $107.3K\u2026",
-   "then this happened"
+   "You invested",
+   "$10K in VGT",
+   "in 2016"
   ],
-  "highlight": "$107.3K",
-  "kicker": "VANGUARD TECH ETF \u00b7 VGT"
+  "highlight": "$10K in VGT",
+  "kicker": "POV"
  },
  "counterLabel": "Your $10,000",
  "question": "Would you have sold at the top?",
