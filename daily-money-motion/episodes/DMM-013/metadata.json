@@ -1,0 +1,39 @@
+{
+  "episode": "DMM-013",
+  "date": "2026-12-11",
+  "composition": "DMM013",
+  "pillar": "meaningful-messages",
+  "engine": "B-narrated",
+  "reference_ids": [],
+  "hook": "FEEL BEHIND?",
+  "hook_pattern": "'you' question + relatable feeling + three runners on a track on frame 0",
+  "layout": "running-track-three-lanes-then-footprint-steps",
+  "metaphor": "a red running track seen from the side: three runners at the start, one labelled ON TRACK runs ahead, two sit behind the line; one gets up and steps onto the track, each footprint a month of +$50, twelve steps to $600 in a year",
+  "final_render": "video/renders/daily/DMM-013/DMM-013_v02.mp4",
+  "cover": "daily-money-motion/episodes/DMM-013/cover.png",
+  "narration": {
+    "voice_name": "Stack voice ",
+    "voice_id": "xwJCF4OpyrvnHPQlIyZD",
+    "model_id": "eleven_multilingual_v2",
+    "cache_key": "6998213066527b5c553a",
+    "file": "video/public/daily/voice/DMM-013/voice.mp3",
+    "duration_sec": 9.69,
+    "offset_sec": 0.2,
+    "script": "Feel behind on retirement? Only about one in three adults not yet retired feels on track. But behind is not the end. Fifty dollars a month is six hundred a year. Take one step and follow for more."
+  },
+  "cta": {
+    "spoken": "Take one step and follow for more.",
+    "on_screen": "FOLLOW STACK WITH GIO \u00b7 TAKE YOUR FIRST STEP THIS WEEK"
+  },
+  "sources": [
+    "Federal Reserve, Economic Well-Being of U.S. Households in 2025 (SHED, May 2026), executive summary: 'Thirty-five percent of non-retirees thought their retirement savings plan was on track.'"
+  ],
+  "disclosures": [
+    "Source footnote 0-15 s",
+    "EXAMPLE $50 a month for 12 months, no growth",
+    "Not advice"
+  ],
+  "audio": "voice + subtle SFX, no music (creator adds music per platform)",
+  "sfx_track": "public/daily/audio/dmm013-sfx-v01.wav",
+  "publishing": "OFF"
+}

@@ -536,6 +536,39 @@
       "engine": "B-narrated",
       "clarity_score": 9.5,
       "qc_score": 9
+    },
+    {
+      "id": "DMM-013",
+      "date": "2026-12-11",
+      "composition": "DMM013",
+      "pillar": "meaningful-messages",
+      "topic": "Fed SHED 2025: only 35% of non-retirees think their retirement savings are on track; behind is not the end, start with one step (EXAMPLE $50/month = $600 in a year)",
+      "status": "READY_FOR_REVIEW",
+      "history": [
+        {
+          "at": "2026-12-11T09:48:43.998Z",
+          "status": "RESEARCHING"
+        },
+        {
+          "at": "2026-12-11T09:57:41.443Z",
+          "status": "READY_FOR_REVIEW",
+          "note": "auto-QC 0 FAIL (0 WARN), score 9, clarity 9.5"
+        }
+      ],
+      "published": [],
+      "hook": "FEEL BEHIND?",
+      "layout": "running-track-three-lanes-then-footprint-steps",
+      "metaphor": "a red running track seen from the side: three runners at the start, one labelled ON TRACK runs ahead, two sit behind the line; one gets up and steps onto the track, each footprint a month of +$50, twelve steps to $600 in a year",
+      "visual_tags": [
+        "running-track",
+        "three-runners",
+        "footprints",
+        "start-line",
+        "month-steps"
+      ],
+      "engine": "B-narrated",
+      "clarity_score": 9.5,
+      "qc_score": 9
     }
   ]
 }

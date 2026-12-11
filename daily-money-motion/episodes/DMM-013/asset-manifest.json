@@ -1,0 +1,12 @@
+{
+  "episode": "DMM-013",
+  "assets": [
+    {"asset": "video/public/daily/voice/DMM-013/voice.mp3", "type": "narration", "source": "ElevenLabs TTS (eleven_multilingual_v2), the creator's own saved voice 'Stack voice ' (xwJCF4OpyrvnHPQlIyZD), generated 2026-12-11; cache key 6998213066527b5c553a. No voice was created or cloned.", "license": "Governed by the creator's ElevenLabs plan. CONFIRM the plan allows commercial use before posting.", "verified": false},
+    {"asset": "video/public/daily/audio/dmm013-sfx-v01.wav", "type": "sfx only (no music)", "source": "Synthesized by video/scripts/daily/make_dmm013_sfx.py from the episode timing", "license": "Original work owned by Stack With Gio", "verified": true},
+    {"asset": "@fontsource/inter", "type": "font", "license": "SIL Open Font License 1.1", "verified": true},
+    {"asset": "Track, runners, footprints, captions", "type": "vector/motion", "source": "Drawn in code (video/src/daily/episodes/dmm013/Episode.tsx)", "license": "Original", "verified": true},
+    {"asset": "Statistic: 35% of non-retirees think their retirement savings are on track", "type": "data", "source": "Federal Reserve, Economic Well-Being of U.S. Households in 2025, https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-executive-summary.htm", "license": "U.S. government publication; cited on screen", "verified": true}
+  ],
+  "music": "none (creator adds music per platform)",
+  "third_party_footage": "none"
+}
