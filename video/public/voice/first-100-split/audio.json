@@ -1,0 +1,11 @@
+{
+ "durationSec": 48.118,
+ "codec": "mp3",
+ "sampleRate": 44100,
+ "channels": 1,
+ "container": "mp3",
+ "bitRate": "130885",
+ "file": "public/voice/first-100-split/voice.mp3",
+ "source": "/root/.claude/uploads/5c586cf1-485c-54c9-8154-73ba7bd191c4/f53b3647-ElevenLabs_2026-12-13T23_33_53_Stack_voice__gen_s50_sim75_v4.mp3",
+ "sha256": "82c3eccd60f3b71e9d8d206e78c30aca70d70456e4a15862c9f0704462a74a80"
+}

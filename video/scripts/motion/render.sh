@@ -25,7 +25,7 @@ V=$(printf %02d $N); QC="$OUTDIR/qc_v$V"; mkdir -p "$QC"
 
 echo "== timing"
 npx tsx scripts/motion/report.ts "$SLUG" $PROPS > "$QC/report.json"
-read -r COMP SRC DUR <<<"$(node -e 'const r=require(process.argv[1]); console.log((r.meta&&r.meta.compositionId)||"", r.source, r.durationSec)' "$PWD/$QC/report.json")"
+read -r COMP SRC DUR FPS <<<"$(node -e 'const r=require(process.argv[1]); console.log((r.meta&&r.meta.compositionId)||"", r.source, r.durationSec, r.fps||30)' "$PWD/$QC/report.json")"
 COMP="${COMP_OVERRIDE:-$COMP}"; [ -n "$COMP" ] || { echo "META.compositionId missing in script.ts"; exit 1; }
 case "$SRC" in aligned) TAG=final-voice;; audio-scaled) TAG=voice-approx;; *) TAG=temp-timing;; esac
 node -e '
@@ -53,8 +53,8 @@ mv "$TMP" "$OUT"
 echo "== export checks" | tee "$QC/checks.txt"
 ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,width,height,r_frame_rate,pix_fmt,nb_frames -show_entries format=duration -of default=nw=1 "$OUT" | tee "$QC/probe.txt"
 FAIL=0
-grep -q "width=1080" "$QC/probe.txt" && grep -q "height=1920" "$QC/probe.txt" && grep -q "r_frame_rate=30/1" "$QC/probe.txt" \
-  && echo "OK export 1080x1920 30fps h264" | tee -a "$QC/checks.txt" || { echo "FAIL export settings" | tee -a "$QC/checks.txt"; FAIL=1; }
+grep -q "width=1080" "$QC/probe.txt" && grep -q "height=1920" "$QC/probe.txt" && grep -q "r_frame_rate=${FPS}/1" "$QC/probe.txt" \
+  && echo "OK export 1080x1920 ${FPS}fps h264" | tee -a "$QC/checks.txt" || { echo "FAIL export settings" | tee -a "$QC/checks.txt"; FAIL=1; }
 VDUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$OUT")
 ACODEC=$(ffprobe -v error -select_streams a -show_entries stream=codec_name -of csv=p=0 "$OUT" | head -1)
 VOICE=$(node -e 'const p=process.argv[1]?require(require("path").resolve(process.argv[1])):{}; console.log(p.voiceAudio||"")' "$PROPS")
@@ -74,7 +74,7 @@ ffmpeg -v error -i "$OUT" -f null - 2> "$QC/decode_errors.txt" || true
 echo "== QC frames"
 while read -r pair; do
   n="${pair%%=*}"; f="${pair##*=}"
-  T=$(awk "BEGIN{printf \"%.4f\", ($f+0.5)/30}")
+  T=$(awk "BEGIN{printf \"%.4f\", ($f+0.5)/$FPS}")
   ffmpeg -nostdin -v error -y -ss "$T" -i "$OUT" -frames:v 1 "$QC/$n.png"
   # seeking at the very end can return nothing: fall back to the last decodable frame
   [ -s "$QC/$n.png" ] || ffmpeg -nostdin -v error -y -sseof -0.25 -i "$OUT" -update 1 "$QC/$n.png"

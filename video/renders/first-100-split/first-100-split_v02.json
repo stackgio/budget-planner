@@ -1,0 +1,10 @@
+{
+ "file": "renders/first-100-split/first-100-split_v02_final-voice.mp4",
+ "composition": "First100Split",
+ "mode": "education",
+ "title": "How to invest your first $100",
+ "narration": "aligned",
+ "durationSec": 49.333,
+ "props": "public/voice/first-100-split/props.nocaptions.json",
+ "renderedAt": "2026-12-13T23:46:54.687Z"
+}

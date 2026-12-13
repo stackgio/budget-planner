@@ -1,0 +1,5 @@
+{
+ "voiceAudio": "voice/first-100-split/voice.mp3",
+ "alignment": "voice/first-100-split/alignment.json",
+ "captions": false
+}

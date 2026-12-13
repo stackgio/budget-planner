@@ -55,6 +55,8 @@ export type VideoDef<Id extends string> = {
 	transitions?: Partial<Record<Id, SceneTransition>>;
 	/** lead before a scene's first line (sec), default 0.12 */
 	leadSec?: number;
+	/** frame rate (default story.fps = 30). Register the composition with the same fps. */
+	fps?: number;
 };
 
 export const resolveNarration = async (script: ScriptLine[], props: NarratedProps): Promise<Narration> => {
@@ -71,10 +73,11 @@ export const makeCalculateMetadata =
 	<Id extends string>(def: VideoDef<Id>): CalculateMetadataFunction<NarratedProps> =>
 	async ({props}) => {
 		const narration = await resolveNarration(def.script, props);
-		const {durationInFrames} = buildSceneWindows(def.scenes, narration, story.fps, {tailSec: def.tailSec, leadSec: def.leadSec});
+		const fps = def.fps ?? story.fps;
+		const {durationInFrames} = buildSceneWindows(def.scenes, narration, fps, {tailSec: def.tailSec, leadSec: def.leadSec});
 		// never cut the voiceover short: the video is at least as long as the audio
-		const minFrames = Math.ceil(narration.durationSec * story.fps);
-		return {durationInFrames: Math.max(durationInFrames, minFrames), props: {...props, narration}};
+		const minFrames = Math.ceil(narration.durationSec * fps);
+		return {durationInFrames: Math.max(durationInFrames, minFrames), fps, props: {...props, narration}};
 	};
 
 export function NarratedVideo<Id extends string>({def, props}: {def: VideoDef<Id>; props: NarratedProps}) {
