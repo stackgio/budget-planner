@@ -1,0 +1,741 @@
+{
+ "engine": "elevenlabs:scribe_v1",
+ "text": "If I had to restart investing with 1,000 dollars, here's where every dollar goes. Number four is the one a lot of beginners skip. 400 dollars goes into VOO, 500 big US companies in one fund, giving me a solid US foundation right out of the gate. 200 dollars goes into SCHD. It pays cash every three months, so I'd use that cash to buy more. I want more tech, but I don't want to guess which company wins. So 200 goes into VGT, chip makers and software all in one fund. But here's the one people skip. The last 200 goes into VXUS, thousands of companies outside the US, so I'm not betting everything on one country. Now, 1,000 dollars isn't going to make me rich overnight, but giving your money a real head start and investing consistently over the long term can make a difference.",
+ "words": [
+  {
+   "text": "If",
+   "start": 0.08,
+   "end": 0.14
+  },
+  {
+   "text": "I",
+   "start": 0.22,
+   "end": 0.28
+  },
+  {
+   "text": "had",
+   "start": 0.32,
+   "end": 0.42
+  },
+  {
+   "text": "to",
+   "start": 0.46,
+   "end": 0.58
+  },
+  {
+   "text": "restart",
+   "start": 0.66,
+   "end": 1.06
+  },
+  {
+   "text": "investing",
+   "start": 1.1,
+   "end": 1.58
+  },
+  {
+   "text": "with",
+   "start": 1.62,
+   "end": 1.7
+  },
+  {
+   "text": "1,000",
+   "start": 1.9,
+   "end": 2.24
+  },
+  {
+   "text": "dollars,",
+   "start": 2.3,
+   "end": 2.72
+  },
+  {
+   "text": "here's",
+   "start": 3.06,
+   "end": 3.3
+  },
+  {
+   "text": "where",
+   "start": 3.34,
+   "end": 3.58
+  },
+  {
+   "text": "every",
+   "start": 3.66,
+   "end": 3.86
+  },
+  {
+   "text": "dollar",
+   "start": 3.94,
+   "end": 4.16
+  },
+  {
+   "text": "goes.",
+   "start": 4.26,
+   "end": 4.6
+  },
+  {
+   "text": "Number",
+   "start": 5.18,
+   "end": 5.38
+  },
+  {
+   "text": "four",
+   "start": 5.54,
+   "end": 5.86
+  },
+  {
+   "text": "is",
+   "start": 5.92,
+   "end": 6.0
+  },
+  {
+   "text": "the",
+   "start": 6.06,
+   "end": 6.12
+  },
+  {
+   "text": "one",
+   "start": 6.18,
+   "end": 6.36
+  },
+  {
+   "text": "a",
+   "start": 6.44,
+   "end": 6.48
+  },
+  {
+   "text": "lot",
+   "start": 6.64,
+   "end": 6.8
+  },
+  {
+   "text": "of",
+   "start": 6.84,
+   "end": 6.92
+  },
+  {
+   "text": "beginners",
+   "start": 6.96,
+   "end": 7.32
+  },
+  {
+   "text": "skip.",
+   "start": 7.38,
+   "end": 7.68
+  },
+  {
+   "text": "400",
+   "start": 8.14,
+   "end": 8.52
+  },
+  {
+   "text": "dollars",
+   "start": 8.58,
+   "end": 8.94
+  },
+  {
+   "text": "goes",
+   "start": 9.02,
+   "end": 9.18
+  },
+  {
+   "text": "into",
+   "start": 9.22,
+   "end": 9.48
+  },
+  {
+   "text": "VOO,",
+   "start": 9.58,
+   "end": 10.42
+  },
+  {
+   "text": "500",
+   "start": 10.88,
+   "end": 11.46
+  },
+  {
+   "text": "big",
+   "start": 11.64,
+   "end": 11.86
+  },
+  {
+   "text": "US",
+   "start": 11.94,
+   "end": 12.18
+  },
+  {
+   "text": "companies",
+   "start": 12.26,
+   "end": 12.68
+  },
+  {
+   "text": "in",
+   "start": 12.74,
+   "end": 12.9
+  },
+  {
+   "text": "one",
+   "start": 12.98,
+   "end": 13.14
+  },
+  {
+   "text": "fund,",
+   "start": 13.26,
+   "end": 13.52
+  },
+  {
+   "text": "giving",
+   "start": 13.78,
+   "end": 13.96
+  },
+  {
+   "text": "me",
+   "start": 14.0,
+   "end": 14.08
+  },
+  {
+   "text": "a",
+   "start": 14.12,
+   "end": 14.22
+  },
+  {
+   "text": "solid",
+   "start": 14.32,
+   "end": 14.66
+  },
+  {
+   "text": "US",
+   "start": 14.72,
+   "end": 14.94
+  },
+  {
+   "text": "foundation",
+   "start": 15.0,
+   "end": 15.48
+  },
+  {
+   "text": "right",
+   "start": 15.72,
+   "end": 15.88
+  },
+  {
+   "text": "out",
+   "start": 15.92,
+   "end": 16.0
+  },
+  {
+   "text": "of",
+   "start": 16.02,
+   "end": 16.059
+  },
+  {
+   "text": "the",
+   "start": 16.1,
+   "end": 16.16
+  },
+  {
+   "text": "gate.",
+   "start": 16.219,
+   "end": 16.44
+  },
+  {
+   "text": "200",
+   "start": 16.9,
+   "end": 17.24
+  },
+  {
+   "text": "dollars",
+   "start": 17.3,
+   "end": 17.62
+  },
+  {
+   "text": "goes",
+   "start": 17.7,
+   "end": 17.86
+  },
+  {
+   "text": "into",
+   "start": 17.9,
+   "end": 18.16
+  },
+  {
+   "text": "SCHD.",
+   "start": 18.28,
+   "end": 19.2
+  },
+  {
+   "text": "It",
+   "start": 19.6,
+   "end": 19.66
+  },
+  {
+   "text": "pays",
+   "start": 19.72,
+   "end": 19.94
+  },
+  {
+   "text": "cash",
+   "start": 20.02,
+   "end": 20.36
+  },
+  {
+   "text": "every",
+   "start": 20.42,
+   "end": 20.68
+  },
+  {
+   "text": "three",
+   "start": 20.74,
+   "end": 20.94
+  },
+  {
+   "text": "months,",
+   "start": 21.04,
+   "end": 21.34
+  },
+  {
+   "text": "so",
+   "start": 21.74,
+   "end": 21.9
+  },
+  {
+   "text": "I'd",
+   "start": 22.14,
+   "end": 22.24
+  },
+  {
+   "text": "use",
+   "start": 22.3,
+   "end": 22.4
+  },
+  {
+   "text": "that",
+   "start": 22.46,
+   "end": 22.58
+  },
+  {
+   "text": "cash",
+   "start": 22.64,
+   "end": 22.86
+  },
+  {
+   "text": "to",
+   "start": 22.88,
+   "end": 22.94
+  },
+  {
+   "text": "buy",
+   "start": 22.98,
+   "end": 23.12
+  },
+  {
+   "text": "more.",
+   "start": 23.18,
+   "end": 23.42
+  },
+  {
+   "text": "I",
+   "start": 23.82,
+   "end": 23.9
+  },
+  {
+   "text": "want",
+   "start": 23.96,
+   "end": 24.14
+  },
+  {
+   "text": "more",
+   "start": 24.18,
+   "end": 24.34
+  },
+  {
+   "text": "tech,",
+   "start": 24.44,
+   "end": 24.72
+  },
+  {
+   "text": "but",
+   "start": 25.08,
+   "end": 25.28
+  },
+  {
+   "text": "I",
+   "start": 25.4,
+   "end": 25.5
+  },
+  {
+   "text": "don't",
+   "start": 25.56,
+   "end": 25.72
+  },
+  {
+   "text": "want",
+   "start": 25.74,
+   "end": 25.82
+  },
+  {
+   "text": "to",
+   "start": 25.84,
+   "end": 25.96
+  },
+  {
+   "text": "guess",
+   "start": 26.0,
+   "end": 26.24
+  },
+  {
+   "text": "which",
+   "start": 26.28,
+   "end": 26.44
+  },
+  {
+   "text": "company",
+   "start": 26.48,
+   "end": 26.76
+  },
+  {
+   "text": "wins.",
+   "start": 26.86,
+   "end": 27.2
+  },
+  {
+   "text": "So",
+   "start": 27.6,
+   "end": 27.94
+  },
+  {
+   "text": "200",
+   "start": 28.02,
+   "end": 28.52
+  },
+  {
+   "text": "goes",
+   "start": 28.6,
+   "end": 28.76
+  },
+  {
+   "text": "into",
+   "start": 28.8,
+   "end": 29.02
+  },
+  {
+   "text": "VGT,",
+   "start": 29.14,
+   "end": 29.92
+  },
+  {
+   "text": "chip",
+   "start": 30.32,
+   "end": 30.46
+  },
+  {
+   "text": "makers",
+   "start": 30.52,
+   "end": 30.86
+  },
+  {
+   "text": "and",
+   "start": 30.9,
+   "end": 30.98
+  },
+  {
+   "text": "software",
+   "start": 31.08,
+   "end": 31.54
+  },
+  {
+   "text": "all",
+   "start": 31.88,
+   "end": 32.06
+  },
+  {
+   "text": "in",
+   "start": 32.119,
+   "end": 32.259
+  },
+  {
+   "text": "one",
+   "start": 32.38,
+   "end": 32.5
+  },
+  {
+   "text": "fund.",
+   "start": 32.619,
+   "end": 32.88
+  },
+  {
+   "text": "But",
+   "start": 33.3,
+   "end": 33.46
+  },
+  {
+   "text": "here's",
+   "start": 33.56,
+   "end": 33.8
+  },
+  {
+   "text": "the",
+   "start": 33.84,
+   "end": 33.92
+  },
+  {
+   "text": "one",
+   "start": 33.98,
+   "end": 34.08
+  },
+  {
+   "text": "people",
+   "start": 34.18,
+   "end": 34.4
+  },
+  {
+   "text": "skip.",
+   "start": 34.5,
+   "end": 34.82
+  },
+  {
+   "text": "The",
+   "start": 35.18,
+   "end": 35.26
+  },
+  {
+   "text": "last",
+   "start": 35.32,
+   "end": 35.6
+  },
+  {
+   "text": "200",
+   "start": 35.66,
+   "end": 36.16
+  },
+  {
+   "text": "goes",
+   "start": 36.24,
+   "end": 36.4
+  },
+  {
+   "text": "into",
+   "start": 36.44,
+   "end": 36.66
+  },
+  {
+   "text": "VXUS,",
+   "start": 36.76,
+   "end": 37.74
+  },
+  {
+   "text": "thousands",
+   "start": 38.14,
+   "end": 38.6
+  },
+  {
+   "text": "of",
+   "start": 38.64,
+   "end": 38.72
+  },
+  {
+   "text": "companies",
+   "start": 38.78,
+   "end": 39.22
+  },
+  {
+   "text": "outside",
+   "start": 39.28,
+   "end": 39.72
+  },
+  {
+   "text": "the",
+   "start": 39.74,
+   "end": 39.84
+  },
+  {
+   "text": "US,",
+   "start": 39.9,
+   "end": 40.26
+  },
+  {
+   "text": "so",
+   "start": 40.58,
+   "end": 40.76
+  },
+  {
+   "text": "I'm",
+   "start": 40.96,
+   "end": 41.04
+  },
+  {
+   "text": "not",
+   "start": 41.06,
+   "end": 41.22
+  },
+  {
+   "text": "betting",
+   "start": 41.24,
+   "end": 41.54
+  },
+  {
+   "text": "everything",
+   "start": 41.6,
+   "end": 41.98
+  },
+  {
+   "text": "on",
+   "start": 42.0,
+   "end": 42.12
+  },
+  {
+   "text": "one",
+   "start": 42.2,
+   "end": 42.32
+  },
+  {
+   "text": "country.",
+   "start": 42.4,
+   "end": 42.78
+  },
+  {
+   "text": "Now,",
+   "start": 43.24,
+   "end": 43.42
+  },
+  {
+   "text": "1,000",
+   "start": 43.58,
+   "end": 44.0
+  },
+  {
+   "text": "dollars",
+   "start": 44.06,
+   "end": 44.38
+  },
+  {
+   "text": "isn't",
+   "start": 44.54,
+   "end": 44.74
+  },
+  {
+   "text": "going",
+   "start": 44.76,
+   "end": 44.92
+  },
+  {
+   "text": "to",
+   "start": 44.96,
+   "end": 45.02
+  },
+  {
+   "text": "make",
+   "start": 45.06,
+   "end": 45.2
+  },
+  {
+   "text": "me",
+   "start": 45.24,
+   "end": 45.38
+  },
+  {
+   "text": "rich",
+   "start": 45.44,
+   "end": 45.62
+  },
+  {
+   "text": "overnight,",
+   "start": 45.68,
+   "end": 46.14
+  },
+  {
+   "text": "but",
+   "start": 46.42,
+   "end": 46.54
+  },
+  {
+   "text": "giving",
+   "start": 46.58,
+   "end": 46.78
+  },
+  {
+   "text": "your",
+   "start": 46.82,
+   "end": 46.9
+  },
+  {
+   "text": "money",
+   "start": 46.96,
+   "end": 47.2
+  },
+  {
+   "text": "a",
+   "start": 47.26,
+   "end": 47.3
+  },
+  {
+   "text": "real",
+   "start": 47.48,
+   "end": 47.72
+  },
+  {
+   "text": "head",
+   "start": 47.78,
+   "end": 47.96
+  },
+  {
+   "text": "start",
+   "start": 48.06,
+   "end": 48.38
+  },
+  {
+   "text": "and",
+   "start": 48.4,
+   "end": 48.48
+  },
+  {
+   "text": "investing",
+   "start": 48.52,
+   "end": 48.96
+  },
+  {
+   "text": "consistently",
+   "start": 49.0,
+   "end": 49.68
+  },
+  {
+   "text": "over",
+   "start": 49.74,
+   "end": 49.86
+  },
+  {
+   "text": "the",
+   "start": 49.9,
+   "end": 49.96
+  },
+  {
+   "text": "long",
+   "start": 50.02,
+   "end": 50.2
+  },
+  {
+   "text": "term",
+   "start": 50.28,
+   "end": 50.5
+  },
+  {
+   "text": "can",
+   "start": 50.64,
+   "end": 50.74
+  },
+  {
+   "text": "make",
+   "start": 50.78,
+   "end": 50.9
+  },
+  {
+   "text": "a",
+   "start": 50.94,
+   "end": 50.98
+  },
+  {
+   "text": "difference.",
+   "start": 51.02,
+   "end": 51.42
+  }
+ ]
+}

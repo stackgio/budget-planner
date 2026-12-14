@@ -23,6 +23,8 @@ export type VideoMeta = {
 	hookStyle: string;
 	/** the 2–4 visual ideas that define this video, e.g. ['balance leans on Marcus', 'iris from desk lamp'] */
 	signatureMoves: string[];
+	/** frame rate (default 30; e.g. 60 for a high-motion card reel) */
+	fps?: number;
 };
 
 /**
