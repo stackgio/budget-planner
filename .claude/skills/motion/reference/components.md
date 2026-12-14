@@ -63,3 +63,6 @@ Scene `firstLine`s and `transitionFrames` live in `script.ts`. `buildSceneWindow
 
 ## Assets
 Creator files go in `public/motion/<slug>/assets/` and are referenced as `motion/<slug>/assets/<file>` (through `staticFile` inside components). Logos only from official sources (see `/graph` rules). Never draw a fake logo or a fake app UI presented as real.
+
+## Templates
+- **Allocation cards** (`src/story/templates/allocation/`, see its README): dark-emerald 60 fps "split $X across N items" video driven entirely by a `content.ts` + script anchors. Scaffold with `new-video.mjs … --allocation`. Demo composition: `AllocationDemo`.

@@ -1,0 +1,10 @@
+{
+ "file": "renders/allocation-demo/allocation-demo_v04_temp-timing.mp4",
+ "composition": "AllocationDemo",
+ "mode": "education",
+ "title": "Allocation cards template demo",
+ "narration": "temp",
+ "durationSec": 23.85,
+ "props": "projects/allocation-demo.props.json",
+ "renderedAt": "2026-12-14T00:10:47.894Z"
+}

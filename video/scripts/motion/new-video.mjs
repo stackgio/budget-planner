@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Scaffold a new /motion video and register its composition.
-// Usage: node scripts/motion/new-video.mjs <slug> <CompositionId> <mode> "<title>"
+// Usage: node scripts/motion/new-video.mjs <slug> <CompositionId> <mode> "<title>" [--allocation]
 //   slug: kebab-case (src/videos/<slug>/)   CompositionId: PascalCase, letters/digits only
 //   mode: personal-journey|education|historical-graph|budget|meme|dividend|motivational
 // Refuses to touch an existing slug or composition id.
@@ -10,7 +10,10 @@ import {fileURLToPath} from 'url';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, '../..');
-const [slug, comp, mode, ...titleParts] = process.argv.slice(2);
+const argv = process.argv.slice(2);
+// --allocation: dark-emerald allocation-cards template (60 fps, content.ts driven)
+const ALLOC = argv.includes('--allocation');
+const [slug, comp, mode, ...titleParts] = argv.filter((a) => a !== '--allocation');
 const title = titleParts.join(' ') || slug;
 const MODES = ['personal-journey', 'education', 'historical-graph', 'budget', 'meme', 'dividend', 'motivational'];
 const die = (m) => { console.error('new-video:', m); process.exit(1); };
@@ -25,7 +28,7 @@ if (new RegExp(`id="${comp}"`).test(rootSrc) || /id="(GraphVideo)"/.test(`id="${
 if (!rootSrc.includes('// @motion-imports') || !rootSrc.includes('{/* @motion-compositions')) die('StoryRoot.tsx markers missing');
 
 const fill = (s) => s.replaceAll('__COMP__', comp).replaceAll('__SLUG__', slug).replaceAll('__TITLE__', title.replace(/'/g, "\\'")).replaceAll('__MODE__', mode);
-const tpl = path.join(here, 'template');
+const tpl = path.join(here, ALLOC ? 'template-allocation' : 'template');
 const copyDir = (from, to) => {
 	mkdirSync(to, {recursive: true});
 	for (const e of readdirSync(from, {withFileTypes: true})) {
@@ -40,7 +43,7 @@ rootSrc = rootSrc
 	.replace('// @motion-imports', `import {${comp}, ${comp}Schema, calculate${comp}Metadata} from './videos/${slug}/Video';\n// @motion-imports`)
 	.replace(
 		'{/* @motion-compositions',
-		`<Composition id="${comp}" component={${comp}} schema={${comp}Schema} width={story.width} height={story.height} fps={story.fps} durationInFrames={900} defaultProps={${comp}Schema.parse({})} calculateMetadata={calculate${comp}Metadata} />\n\t\t{/* @motion-compositions`,
+		`<Composition id="${comp}" component={${comp}} schema={${comp}Schema} width={story.width} height={story.height} fps={${ALLOC ? 60 : 'story.fps'}} durationInFrames={900} defaultProps={${comp}Schema.parse({})} calculateMetadata={calculate${comp}Metadata} />\n\t\t{/* @motion-compositions`,
 	);
 writeFileSync(rootFile, rootSrc);
 console.log(`created src/videos/${slug}/ (script.ts, facts.ts, Video.tsx, qc.ts, scenes/) and public/motion/${slug}/assets/`);
