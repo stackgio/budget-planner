@@ -44,8 +44,8 @@ export const emeraldDark: Palette = {
 
 /* ── Safe-zone geometry (top 14% = 269, bottom 22% → content ≤ 1498, right 12% → x ≤ 950) ── */
 export const G = {
-	x: 80,
-	w: 820, // 80 → 900
+	x: 130,
+	w: 820, // 130 → 950: centred (equal 130px margins), right edge stays clear of the right 12% UI zone
 	headerY: 286,
 	tracker: {y: 334, h: 124, gap: 14},
 	card: {y: 500, h: 950}, // 500 → 1450

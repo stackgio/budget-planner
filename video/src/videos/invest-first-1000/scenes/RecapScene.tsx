@@ -72,7 +72,11 @@ export const RecapScene: React.FC = () => {
 			</div>
 
 			{/* soft, sparse SFX — kept well under the voice */}
-			<Sfx at={tTotal + Math.round(0.7 * fps)} name="chime" volume={0.14} />
+			{/* swooshes: grid expands, lines land, total chimes */}
+			<Sfx at={14} name="whoosh" volume={0.3} />
+			<Sfx at={tReal - 4} name="whoosh-soft" volume={0.2} />
+			<Sfx at={tCons - 4} name="whoosh-soft" volume={0.2} />
+			<Sfx at={tTotal + Math.round(0.7 * fps)} name="chime" volume={0.16} />
 		</AbsoluteFill>
 	);
 };

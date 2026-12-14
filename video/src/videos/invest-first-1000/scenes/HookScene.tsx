@@ -8,13 +8,15 @@ import {ALLOCS, pct, TOTAL} from '../facts';
 import {C, EmeraldBg, fmt$, G, hexA, lerpRect, Slot, slotW, trackerRect, WarnIcon, type Rect} from '../kit';
 import {Header} from './CardScene';
 
-const HOOK_SLOT_Y = 940;
+/** hook block (title → slots) is vertically centred in the safe area (y 269–1498) */
+const DY = 130;
+const HOOK_SLOT_Y = 940 + DY;
 const HOOK_SLOT_H = 250;
 const hookRect = (i: number): Rect => ({x: G.x + i * (slotW + G.tracker.gap), y: HOOK_SLOT_Y, w: slotW, h: HOOK_SLOT_H});
 /** the 40/20/20/20 bar under "$1,000" — each segment becomes a slot */
 const barRect = (i: number): Rect => {
 	const before = ALLOCS.slice(0, i).reduce((s, a) => s + a.amount, 0);
-	return {x: G.x + (G.w * before) / TOTAL, y: 860, w: (G.w * ALLOCS[i].amount) / TOTAL - 6, h: 28};
+	return {x: G.x + (G.w * before) / TOTAL, y: 860 + DY, w: (G.w * ALLOCS[i].amount) / TOTAL - 6, h: 28};
 };
 
 /**
@@ -49,10 +51,10 @@ export const HookScene: React.FC = () => {
 
 	return (
 		<AbsoluteFill style={{fontFamily: story.font}}>
-			<EmeraldBg glowY={kf(frame, [tFour, tFour + 0.4 * fps], [620, 1020])} glowX={kf(frame, [tFour, tFour + 0.4 * fps], [540, 780])} amber={four * 0.8 * (1 - dock)} />
+			<EmeraldBg glowY={kf(frame, [tFour, tFour + 0.4 * fps], [620 + DY, 1020 + DY])} glowX={kf(frame, [tFour, tFour + 0.4 * fps], [540, 780])} amber={four * 0.8 * (1 - dock)} />
 
 			{/* title block — on screen from frame 0 */}
-			<div style={{position: 'absolute', left: G.x, width: G.w, top: 296, opacity: 1 - topOut, transform: `translateY(${-topOut * 80}px) scale(${settle})`, transformOrigin: '50% 0%', textAlign: 'center'}}>
+			<div style={{position: 'absolute', left: G.x, width: G.w, top: 296 + DY, opacity: 1 - topOut, transform: `translateY(${-topOut * 80}px) scale(${settle})`, transformOrigin: '50% 0%', textAlign: 'center'}}>
 				<div style={{fontSize: 84, fontWeight: 900, color: C.white, letterSpacing: -1.5, lineHeight: 1.04}}>HOW TO INVEST</div>
 				<div style={{fontSize: 84, fontWeight: 900, color: C.white, letterSpacing: -1.5, lineHeight: 1.04}}>YOUR FIRST</div>
 				<div
@@ -72,7 +74,7 @@ export const HookScene: React.FC = () => {
 			</div>
 
 			{/* tease badge — directly under the hook */}
-			<div style={{position: 'absolute', left: G.x, width: G.w, top: 734, display: 'flex', justifyContent: 'center', opacity: 1 - topOut, transform: `translateY(${topOut * 40}px) scale(${badgePulse})`}}>
+			<div style={{position: 'absolute', left: G.x, width: G.w, top: 734 + DY, display: 'flex', justifyContent: 'center', opacity: 1 - topOut, transform: `translateY(${topOut * 40}px) scale(${badgePulse})`}}>
 				<div
 					style={{
 						display: 'flex',
@@ -120,8 +122,11 @@ export const HookScene: React.FC = () => {
 			<Header step={0} done={0} o={dock} />
 
 			{/* soft, sparse SFX — kept well under the voice */}
-			<Sfx at={tSplit} name="whoosh-soft" volume={0.14} />
-			<Sfx at={tFlip} name="card" volume={0.13} />
+			{/* swooshes: every move gets its own air */}
+			<Sfx at={tSplit - 3} name="whoosh" volume={0.32} />
+			<Sfx at={tFlip - 4} name="whoosh-soft" volume={0.26} />
+			<Sfx at={tFour - 4} name="whoosh-soft" volume={0.2} />
+			<Sfx at={tDock - 3} name="whoosh" volume={0.28} />
 		</AbsoluteFill>
 	);
 };

@@ -251,8 +251,14 @@ export const makeCardScene = (cfg: CardCfg): React.FC => {
 				)}
 
 				{/* soft, sparse SFX — kept well under the voice */}
-				<Sfx at={ENTER_DELAY} name="whoosh-soft" volume={0.12} />
-				<Sfx at={tTick + Math.round(0.08 * fps)} name="card" volume={0.14} />
+				{/* swooshes: every move gets its own air */}
+				<Sfx at={ENTER_DELAY - 4} name="whoosh" volume={0.3} />
+				<Sfx at={tTick - 4} name={cfg.tease ? 'whoosh' : 'whoosh-soft'} volume={cfg.tease ? 0.34 : 0.26} />
+				{cfg.tease && <Sfx at={cue(cfg.firstLine, 'one', -0.15)} name="whoosh-soft" volume={0.24} />}
+				{cfg.bullets.map((b, k) => (
+					<Sfx key={k} at={cue(b.cue[0], b.cue[1], -0.16)} name="whoosh-soft" volume={0.16} />
+				))}
+				<Sfx at={tOut - 2} name="whoosh" volume={0.26} />
 			</AbsoluteFill>
 		);
 	};
