@@ -6,23 +6,28 @@ import {useCues} from '../../../story/lib/cues';
 import {E, kf, prog, sp} from '../../../story/lib/motion';
 import {story} from '../../../story/theme';
 import {ALLOCS, pct} from '../facts';
-import {Bullet, C, cardRect, Donut, EmeraldBg, G, glass, hexA, lerpRect, Slot, trackerRect, WarnIcon, type Rect} from '../kit';
+import {Bullet, C, cardRect, Donut, EmeraldBg, G, glass, hexA, Slot, trackerRect, WarnIcon} from '../kit';
 
-/** Card spring: fast + crisp, small overshoot (no sluggish ease-outs). */
-const CARD = {damping: 15, stiffness: 170, mass: 0.8};
-const FLIP = {damping: 14, stiffness: 130, mass: 0.85};
+/** Smooth, critically-damped motion: no bounce, no sluggish tail. */
+export const GLIDE = {damping: 26, stiffness: 120, mass: 0.9};
+const REVEAL = {damping: 22, stiffness: 140, mass: 0.8};
+const FLIP = {damping: 20, stiffness: 110, mass: 0.9};
+/** frames for the outgoing card; matches the crossfade overlap in script.ts */
+export const EXIT_FRAMES = 30;
+/** the incoming card waits until the outgoing one has mostly cleared (no ghosting) */
+const ENTER_DELAY = 14;
 
 export type CardCfg = {
 	i: number;
 	firstLine: string;
 	lastLine: string;
-	/** [line, word] where the card flips face-up (default: scene start) */
-	flipCue?: [string, string];
 	/** [line, word] where the amount is spoken → counter + donut */
 	amountCue: [string, string];
+	/** [line, word] where the ETF is NAMED → ticker revealed (never before) */
+	tickerCue: [string, string];
 	bullets: {text: string; cue: [string, string]}[];
 	Illus: React.FC<{w: number; h: number; tFlip: number}>;
-	/** the "one most skip" tease: amber banner, locked back */
+	/** the "one most skip" tease: amber banner, card arrives face-down and flips on the ticker word */
 	tease?: boolean;
 };
 
@@ -43,44 +48,39 @@ export const Header: React.FC<{step: number; done: number; o?: number}> = ({step
 export const makeCardScene = (cfg: CardCfg): React.FC => {
 	const Scene: React.FC = () => {
 		const frame = useCurrentFrame();
-		const {fps} = useVideoConfig();
+		const {fps, durationInFrames} = useVideoConfig();
 		const {cue} = useCues();
 		const a = ALLOCS[cfg.i];
 		const P = pct(a);
-		const amber = cfg.tease ? 1 : 0;
 		const accent = cfg.tease ? C.amber : C.mint;
 
-		const tIn = 2;
-		const tFlip = cfg.flipCue ? cue(cfg.flipCue[0], cfg.flipCue[1], -0.12) : tIn + 6;
-		const tAmt = cue(cfg.amountCue[0], cfg.amountCue[1]);
-		const tOut = cue(cfg.lastLine, undefined, 0.04, 'end');
-		const outDur = Math.round(0.36 * fps);
+		const tTick = cue(cfg.tickerCue[0], cfg.tickerCue[1], -0.1);
+		const tAmt = cue(cfg.amountCue[0], cfg.amountCue[1], -0.05);
+		const tOut = durationInFrames - EXIT_FRAMES;
 
-		const e = sp(frame, fps, tIn, CARD);
-		const f = sp(frame, fps, tFlip, FLIP);
-		const x = prog(frame, tOut, outDur, E.inOut);
-		const slot = trackerRect(cfg.i);
-		const r: Rect = lerpRect(lerpRect(slot, cardRect, e), slot, x);
-		const scale = r.w / cardRect.w;
-		const cx = r.x + r.w / 2;
-		const cy = r.y + r.h / 2;
-		const cardO = Math.min(1, e * 4) * (1 - Math.pow(x, 4));
-		const rotY = (1 - f) * 180 + x * 0; // back → front
-		const tCount = Math.min(tAmt, tFlip + Math.round(0.12 * fps));
-		const count = prog(frame, tCount, Math.round(0.7 * fps), E.out);
-		const push = kf(frame, [tAmt, tAmt + 0.25 * fps, tAmt + 1.2 * fps], [1, 1.025, 1], E.soft);
-		const doneP = prog(frame, tOut + outDur - 4, Math.round(0.3 * fps));
-		const flipLand = tFlip + Math.round(0.18 * fps);
+		// enter: glide in from the right while the scene crossfades in
+		const e = sp(frame, fps, ENTER_DELAY, GLIDE);
+		// exit: glide out to the left during the crossfade into the next scene
+		const x = prog(frame, tOut, EXIT_FRAMES, E.inOut);
+		const flip = cfg.tease ? sp(frame, fps, tTick, FLIP) : 1;
+		const reveal = sp(frame, fps, tTick, REVEAL);
+		const count = prog(frame, tAmt, Math.round(0.7 * fps), E.out);
+		const amtOn = frame >= tAmt;
+		const push = kf(frame, [tTick, tTick + 0.35 * fps, tTick + 1.6 * fps], [1, 1.02, 1], E.soft);
 
-		// tease: amber banner + locked back shakes on "skip"
+		const tx = (1 - e) * 260 - x * 260;
+		const rotY = (1 - e) * -16 + x * 12 + (1 - flip) * 180;
+		const cardO = Math.min(1, e * 1.6) * Math.max(0, 1 - x * 1.7);
+
+		// tease: banner glides in on "one", gentle amber pulse on "skip"
+		const banner = cfg.tease ? sp(frame, fps, cue(cfg.firstLine, 'one', -0.1), GLIDE) : 0;
 		const tSkip = cfg.tease ? cue(cfg.firstLine, 'skip') : 0;
-		const banner = cfg.tease ? sp(frame, fps, cue(cfg.firstLine, 'one', -0.1), 'bouncy') : 0;
-		const shakeX = cfg.tease ? Math.sin((frame - tSkip) * 1.9) * 10 * Math.max(0, 1 - (frame - tSkip) / (0.45 * fps)) * (frame >= tSkip ? 1 : 0) : 0;
+		const pulse = cfg.tease ? 1 + 0.025 * Math.max(0, 1 - Math.abs(frame - tSkip) / (0.35 * fps)) : 1;
 
 		return (
 			<AbsoluteFill style={{fontFamily: story.font}}>
-				<EmeraldBg glowY={900} glow={0.9 + 0.3 * count} amber={amber * (1 - f * 0.5)} />
-				<Header step={cfg.i} done={cfg.i + (x > 0.9 ? 1 : 0)} />
+				<EmeraldBg glowY={900} glow={0.9 + 0.3 * count} amber={cfg.tease ? 1 - flip * 0.5 : 0} />
+				<Header step={cfg.i} done={cfg.i + (x > 0.5 ? 1 : 0)} />
 				{ALLOCS.map((s, j) => (
 					<Slot
 						key={s.key}
@@ -90,9 +90,9 @@ export const makeCardScene = (cfg: CardCfg): React.FC => {
 						rect={trackerRect(j)}
 						s={{
 							flip: 1,
-							active: j === cfg.i ? Math.max(0, 1 - x) * 0.7 + doneP * 0.3 : 0,
-							done: j < cfg.i ? 1 : j === cfg.i ? doneP : 0,
-							locked: j === 3 && (cfg.i < 3 || f < 0.5) ? 1 : 0,
+							active: j === cfg.i ? 0.7 * (1 - x) + 0.3 * x : 0,
+							done: j < cfg.i ? 1 : j === cfg.i ? x : 0,
+							locked: j > cfg.i || (j === cfg.i && reveal < 0.5) ? 1 : 0,
 							amber: j === 3 ? (cfg.i === 3 ? 1 : 0.35) : 0,
 						}}
 					/>
@@ -102,40 +102,40 @@ export const makeCardScene = (cfg: CardCfg): React.FC => {
 				<div
 					style={{
 						position: 'absolute',
-						left: cx - cardRect.w / 2,
-						top: cy - cardRect.h / 2,
+						left: cardRect.x,
+						top: cardRect.y,
 						width: cardRect.w,
 						height: cardRect.h,
-						transform: `translateX(${shakeX}px) scale(${scale * push})`,
+						transform: `translateX(${tx}px) scale(${push * pulse * (1 - 0.05 * x)})`,
 						opacity: cardO,
-						perspective: 2200,
+						perspective: 2400,
 					}}
 				>
 					<div style={{position: 'absolute', inset: 0, transformStyle: 'preserve-3d', transform: `rotateY(${rotY}deg)`}}>
-						{/* BACK */}
-						<div
-							style={{
-								position: 'absolute',
-								inset: 0,
-								borderRadius: 44,
-								backfaceVisibility: 'hidden',
-								transform: 'rotateY(180deg)',
-								background: cfg.tease
-									? `linear-gradient(150deg, #2A2210 0%, #14110A 60%, #0E0C08 100%)`
-									: `linear-gradient(150deg, #0F3A2C 0%, #0B1F18 60%, #09120F 100%)`,
-								border: `2px solid ${hexA(accent, 0.55)}`,
-								boxShadow: `0 40px 100px rgba(0,0,0,0.6), 0 0 80px ${hexA(accent, 0.18)}`,
-								overflow: 'hidden',
-								display: 'grid',
-								placeItems: 'center',
-							}}
-						>
-							<div style={{position: 'absolute', inset: 0, backgroundImage: `repeating-linear-gradient(135deg, ${hexA(accent, 0.07)} 0 2px, transparent 2px 26px)`}} />
-							<div style={{textAlign: 'center'}}>
-								<div style={{fontSize: 300, fontWeight: 900, color: 'transparent', WebkitTextStroke: `4px ${hexA(accent, 0.9)}`, lineHeight: 1}}>{cfg.tease ? '?' : `#${cfg.i + 1}`}</div>
-								{cfg.tease && <div style={{fontSize: 56, fontWeight: 900, color: C.amber, letterSpacing: 6, marginTop: 10}}>#4</div>}
+						{/* BACK (tease card only) */}
+						{cfg.tease && (
+							<div
+								style={{
+									position: 'absolute',
+									inset: 0,
+									borderRadius: 44,
+									backfaceVisibility: 'hidden',
+									transform: 'rotateY(180deg)',
+									background: `linear-gradient(150deg, #2A2210 0%, #14110A 60%, #0E0C08 100%)`,
+									border: `2px solid ${hexA(accent, 0.55)}`,
+									boxShadow: `0 40px 100px rgba(0,0,0,0.6), 0 0 80px ${hexA(accent, 0.18)}`,
+									overflow: 'hidden',
+									display: 'grid',
+									placeItems: 'center',
+								}}
+							>
+								<div style={{position: 'absolute', inset: 0, backgroundImage: `repeating-linear-gradient(135deg, ${hexA(accent, 0.07)} 0 2px, transparent 2px 26px)`}} />
+								<div style={{textAlign: 'center'}}>
+									<div style={{fontSize: 300, fontWeight: 900, color: 'transparent', WebkitTextStroke: `4px ${hexA(accent, 0.9)}`, lineHeight: 1}}>?</div>
+									<div style={{fontSize: 56, fontWeight: 900, color: C.amber, letterSpacing: 6, marginTop: 10}}>#4</div>
+								</div>
 							</div>
-						</div>
+						)}
 						{/* FRONT */}
 						<div
 							style={{
@@ -158,25 +158,71 @@ export const makeCardScene = (cfg: CardCfg): React.FC => {
 								</div>
 								<div style={{fontSize: 28, fontWeight: 800, letterSpacing: 4, color: C.muted}}>FUND {cfg.i + 1} OF 4</div>
 							</div>
-							{/* row 2: ticker + donut */}
+							{/* row 2: ticker (hidden until named) + amount + donut */}
 							<div style={{display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginTop: 14}}>
 								<div>
-									<div style={{fontSize: a.ticker.length > 3 ? 160 : 180, fontWeight: 900, color: C.white, letterSpacing: -6, lineHeight: 1}}>{a.ticker}</div>
-									<div style={{display: 'flex', alignItems: 'baseline', gap: 16, marginTop: 8}}>
-										<NumberCounter value={a.amount * count} fontSize={100} color={accent} fixedDigits={3} roll />
-										<div style={{fontSize: 44, fontWeight: 800, color: C.body}}>({Math.round(P * count)}%)</div>
+									<div style={{position: 'relative', height: 186, width: 470, overflow: 'hidden'}}>
+										{/* mystery placeholder */}
+										<div
+											style={{
+												position: 'absolute',
+												left: 0,
+												top: 14,
+												height: 158,
+												width: 300,
+												borderRadius: 22,
+												border: `3px dashed ${hexA(accent, 0.45)}`,
+												background: hexA(accent, 0.06),
+												display: 'grid',
+												placeItems: 'center',
+												fontSize: 120,
+												fontWeight: 900,
+												color: hexA(accent, 0.75),
+												opacity: 1 - reveal,
+												transform: `translateY(${-reveal * 60}px)`,
+											}}
+										>
+											?
+										</div>
+										{/* the ticker rises in on the word that names it */}
+										<div
+											style={{
+												position: 'absolute',
+												left: 0,
+												top: 0,
+												fontSize: a.ticker.length > 3 ? 160 : 180,
+												fontWeight: 900,
+												color: C.white,
+												letterSpacing: -6,
+												lineHeight: '186px',
+												opacity: reveal,
+												transform: `translateY(${(1 - reveal) * 120}px)`,
+											}}
+										>
+											{a.ticker}
+										</div>
+									</div>
+									<div style={{display: 'flex', alignItems: 'baseline', gap: 16, marginTop: 8, height: 108}}>
+										{amtOn ? (
+											<>
+												<NumberCounter value={a.amount * count} fontSize={100} color={accent} fixedDigits={3} roll />
+												<div style={{fontSize: 44, fontWeight: 800, color: C.body}}>({Math.round(P * count)}%)</div>
+											</>
+										) : (
+											<div style={{fontSize: 100, fontWeight: 900, color: hexA(accent, 0.3), lineHeight: '108px'}}>$???</div>
+										)}
 									</div>
 								</div>
 								<Donut size={200} pct={P} fill={count} color={accent} />
 							</div>
 							{/* row 3: illustration */}
 							<div style={{marginTop: 24, height: 210, borderRadius: 24, background: 'rgba(255,255,255,0.03)', border: `1.5px solid ${C.line}`, overflow: 'hidden', position: 'relative'}}>
-								<cfg.Illus w={716} h={210} tFlip={tFlip} />
+								<cfg.Illus w={716} h={210} tFlip={tTick} />
 							</div>
 							{/* row 4: bullets */}
 							<div style={{display: 'flex', flexDirection: 'column', gap: 24, marginTop: 28}}>
 								{cfg.bullets.map((b) => (
-									<Bullet key={b.text} text={b.text} p={sp(frame, fps, cue(b.cue[0], b.cue[1], -0.08), 'snappy')} color={accent} />
+									<Bullet key={b.text} text={b.text} p={sp(frame, fps, cue(b.cue[0], b.cue[1], -0.1), REVEAL)} color={accent} />
 								))}
 							</div>
 						</div>
@@ -193,8 +239,8 @@ export const makeCardScene = (cfg: CardCfg): React.FC => {
 							top: G.card.y - 38,
 							display: 'flex',
 							justifyContent: 'center',
-							opacity: Math.min(1, banner * 1.5) * (1 - x),
-							transform: `translateY(${(1 - banner) * -30}px) scale(${0.7 + 0.3 * banner})`,
+							opacity: Math.min(1, banner * 1.4) * (1 - x),
+							transform: `translateY(${(1 - banner) * -24}px) scale(${(0.9 + 0.1 * banner) * pulse})`,
 						}}
 					>
 						<div style={{display: 'flex', alignItems: 'center', gap: 14, background: C.amber, color: C.bg, borderRadius: 99, padding: '14px 30px', fontSize: 36, fontWeight: 900, letterSpacing: 2, boxShadow: `0 10px 40px ${hexA(C.amber, 0.45)}`}}>
@@ -204,14 +250,9 @@ export const makeCardScene = (cfg: CardCfg): React.FC => {
 					</div>
 				)}
 
-				<Sfx at={tIn} name="whoosh-soft" volume={0.28} />
-				<Sfx at={flipLand} name="card" volume={0.34} />
-				<Sfx at={tAmt + Math.round(0.6 * fps)} name="tick" volume={0.25} />
-				{cfg.bullets.map((b, k) => (
-					<Sfx key={k} at={cue(b.cue[0], b.cue[1], -0.05)} name="click" volume={0.2} />
-				))}
-				{cfg.tease && <Sfx at={tSkip} name="stamp" volume={0.32} />}
-				<Sfx at={tOut} name="whoosh" volume={0.22} />
+				{/* soft, sparse SFX — kept well under the voice */}
+				<Sfx at={ENTER_DELAY} name="whoosh-soft" volume={0.12} />
+				<Sfx at={tTick + Math.round(0.08 * fps)} name="card" volume={0.14} />
 			</AbsoluteFill>
 		);
 	};

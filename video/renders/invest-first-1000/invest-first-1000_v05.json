@@ -1,0 +1,10 @@
+{
+ "file": "renders/invest-first-1000/invest-first-1000_v05_final-voice.mp4",
+ "composition": "InvestFirst1000",
+ "mode": "education",
+ "title": "How to Invest Your First $1,000",
+ "narration": "aligned",
+ "durationSec": 53.033,
+ "props": "public/voice/invest-first-1000/props.json",
+ "renderedAt": "2026-12-14T00:40:34.597Z"
+}

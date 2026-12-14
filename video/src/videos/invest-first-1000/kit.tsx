@@ -108,7 +108,7 @@ export type SlotState = {
 	active?: number;
 	/** 0..1 check mark (card folded back in) */
 	done?: number;
-	/** slot #4: 1 = locked "?" face, 0 = revealed */
+	/** 1 = mystery "?" face (ETF not named yet), 0 = ticker revealed */
 	locked?: number;
 	/** 0..1 amber highlight */
 	amber?: number;
@@ -124,6 +124,8 @@ export const Slot: React.FC<{a: Alloc; i: number; pctVal: number; rect: Rect; s:
 	const amber = s.amber ?? 0;
 	const locked = s.locked ?? 0;
 	const accent = amber > 0.5 ? C.amber : C.mint;
+	/** mystery slots: #4 is amber (the tease), the others emerald */
+	const lockCol = i === 3 ? C.amber : C.mint;
 	const tick = Math.min(h * 0.34, w * 0.25);
 	const amt = Math.max(24, Math.min(h * 0.2, w * 0.17));
 	const showPct = Math.max(0, Math.min(1, (h - 170) / 60));
@@ -163,11 +165,13 @@ export const Slot: React.FC<{a: Alloc; i: number; pctVal: number; rect: Rect; s:
 					<div style={{fontSize: Math.max(24, amt * 0.8), fontWeight: 800, color: C.mint, letterSpacing: 1}}>{pctVal}%</div>
 				</div>
 				{/* ticker face (or locked #4) */}
-				<div style={{...face, transform: flat ? undefined : 'rotateY(180deg)', display: flat === 'a' ? 'none' : 'flex', ...glass(Math.max(active, amber * 0.8), accent), background: locked > 0.5 ? `linear-gradient(160deg, ${C.amberSoft}, rgba(255,255,255,0.02))` : glass(active, accent).background}}>
+				<div style={{...face, transform: flat ? undefined : 'rotateY(180deg)', display: flat === 'a' ? 'none' : 'flex', ...glass(Math.max(active, amber * 0.8), accent), background: locked > 0.5 ? `linear-gradient(160deg, ${hexA(lockCol, 0.13)}, rgba(255,255,255,0.02))` : glass(active, accent).background}}>
 					{locked > 0.5 ? (
 						<>
-							<div style={{fontSize: tick * 1.05, fontWeight: 900, color: C.amber, lineHeight: 1}}>?</div>
-							<div style={{fontSize: Math.max(24, amt * 0.9), fontWeight: 800, color: C.amber, letterSpacing: 2}}>#{i + 1}</div>
+							<div style={{fontSize: tick * 1.05, fontWeight: 900, color: lockCol, lineHeight: 1}}>?</div>
+							<div style={{fontSize: Math.max(24, amt * 0.9), fontWeight: 800, color: lockCol, letterSpacing: 1, whiteSpace: 'nowrap'}}>
+								<span style={{opacity: 0.6}}>#{i + 1}</span> {fmt$(a.amount)}
+							</div>
 						</>
 					) : (
 						<>
@@ -206,7 +210,7 @@ export const Donut: React.FC<{size: number; pct: number; fill: number; color?: s
 			</svg>
 			<div style={{position: 'absolute', inset: 0, display: 'grid', placeItems: 'center', fontFamily: story.font}}>
 				<div style={{textAlign: 'center', lineHeight: 1}}>
-					<div style={{fontSize: size * 0.27, fontWeight: 900, color: C.white}}>{Math.round(pct * fill)}%</div>
+					<div style={{fontSize: size * 0.27, fontWeight: 900, color: fill < 0.01 ? C.muted : C.white}}>{fill < 0.01 ? '?' : `${Math.round(pct * fill)}%`}</div>
 					<div style={{fontSize: 24, fontWeight: 700, color: C.muted, letterSpacing: 2, marginTop: 6}}>OF $1K</div>
 				</div>
 			</div>

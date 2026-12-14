@@ -19,7 +19,7 @@ const barRect = (i: number): Rect => {
 
 /**
  * HOOK — readable on frame 0. "$1,000" cracks into 4 allocation slots by ~2.4s,
- * three slots flip to their tickers on "where every dollar goes", #4 stays locked.
+ * all four slots flip to mystery "?" faces on "where every dollar goes" — no ETF is named until the voice says it.
  * Viewer feels: "I want to see #4."
  */
 export const HookScene: React.FC = () => {
@@ -39,10 +39,11 @@ export const HookScene: React.FC = () => {
 	const settle = kf(frame, [0, 0.4 * fps], [1.04, 1], E.out);
 	const bar = prog(frame, tSplit, Math.round(0.2 * fps), E.out);
 	const dock = prog(frame, tDock, dockDur, E.inOut);
+	// (dock is eased in/out — no snap)
 	const heroDim = kf(frame, [tSplit, tSlots + 0.3 * fps], [1, 0.32], E.out);
 	const heroGlow = Math.max(0, 1 - Math.abs(frame - tSplit) / (0.5 * fps));
-	const four = sp(frame, fps, tFour, 'bouncy');
-	const shake = frame >= tSkip ? Math.sin((frame - tSkip) * 1.9) * 12 * Math.max(0, 1 - (frame - tSkip) / (0.45 * fps)) : 0;
+	const four = sp(frame, fps, tFour, {damping: 24, stiffness: 120, mass: 0.9});
+	const skipPulse = 1 + 0.06 * Math.max(0, 1 - Math.abs(frame - tSkip) / (0.3 * fps));
 	const badgePulse = 1 + 0.06 * Math.max(0, 1 - Math.abs(frame - tBeg) / (0.25 * fps));
 	const topOut = dock; // title + badge leave as the slots dock
 
@@ -95,22 +96,22 @@ export const HookScene: React.FC = () => {
 
 			{/* the split bar → slots → tracker */}
 			{ALLOCS.map((a, i) => {
-				const s = sp(frame, fps, tSlots + i * 2, {damping: 14, stiffness: 190, mass: 0.75});
+				const s = sp(frame, fps, tSlots + i * 3, {damping: 22, stiffness: 150, mass: 0.8});
 				const r0 = barRect(i);
 				const r1 = hookRect(i);
 				let r = lerpRect(r0, r1, s);
 				r = lerpRect(r, trackerRect(i), dock);
-				const flip = sp(frame, fps, tFlip + i * Math.round(0.11 * fps), {damping: 15, stiffness: 160, mass: 0.7});
+				const flip = sp(frame, fps, tFlip + i * Math.round(0.11 * fps), {damping: 20, stiffness: 130, mass: 0.8});
 				const isFour = i === 3;
 				const dimOthers = isFour ? 1 : 1 - 0.45 * four * (1 - dock);
 				return (
-					<div key={a.key} style={{opacity: (frame >= tSplit ? bar : 0) * dimOthers, transform: isFour ? `translateX(${shake}px)` : undefined}}>
+					<div key={a.key} style={{opacity: (frame >= tSplit ? bar : 0) * dimOthers, transform: undefined}}>
 						<Slot
 							a={a}
 							i={i}
 							pctVal={pct(a)}
-							rect={isFour ? grow(r, 1 + 0.07 * four * (1 - dock)) : r}
-							s={{flip, locked: isFour ? 1 : 0, amber: isFour ? Math.max(four, 0.35 * flip) : 0, active: isFour ? four * (1 - dock) : 0, count: 1}}
+							rect={isFour ? grow(r, (1 + 0.07 * four * (1 - dock)) * (dock > 0 ? 1 : skipPulse)) : r}
+							s={{flip, locked: 1, amber: isFour ? Math.max(four, 0.35 * flip) : 0, active: isFour ? four * (1 - dock) : 0, count: 1}}
 						/>
 					</div>
 				);
@@ -118,12 +119,9 @@ export const HookScene: React.FC = () => {
 
 			<Header step={0} done={0} o={dock} />
 
-			<Sfx at={tSplit} name="whoosh" volume={0.3} />
-			<Sfx at={tSlots + 4} name="pop" volume={0.28} />
-			<Sfx at={tFlip} name="card" volume={0.3} />
-			<Sfx at={tFlip + Math.round(0.22 * fps)} name="card" volume={0.24} />
-			<Sfx at={tFour} name="pop" volume={0.3} />
-			<Sfx at={tSkip} name="stamp" volume={0.32} />
+			{/* soft, sparse SFX — kept well under the voice */}
+			<Sfx at={tSplit} name="whoosh-soft" volume={0.14} />
+			<Sfx at={tFlip} name="card" volume={0.13} />
 		</AbsoluteFill>
 	);
 };

@@ -24,11 +24,11 @@ export const RecapScene: React.FC = () => {
 	const tCons = cue('L10', 'consistently', -0.1);
 	const tDiff = cue('L10', 'difference', -0.2);
 
-	const cells = ALLOCS.map((_, i) => sp(frame, fps, 2 + i * 3, {damping: 16, stiffness: 150, mass: 0.85}));
+	const cells = ALLOCS.map((_, i) => sp(frame, fps, 16 + i * 4, {damping: 24, stiffness: 110, mass: 0.9}));
 	const total = prog(frame, tTotal, Math.round(0.8 * fps), E.out);
-	const badge = sp(frame, fps, tTotal - 4, 'bouncy');
-	const real = sp(frame, fps, tReal, 'snappy');
-	const cons = sp(frame, fps, tCons, 'snappy');
+	const badge = sp(frame, fps, tTotal - 4, {damping: 22, stiffness: 140, mass: 0.8});
+	const real = sp(frame, fps, tReal, {damping: 24, stiffness: 170, mass: 0.7});
+	const cons = sp(frame, fps, tCons, {damping: 24, stiffness: 170, mass: 0.7});
 	const foot = prog(frame, Math.round(0.6 * fps), Math.round(0.4 * fps));
 	const push = kf(frame, [tDiff, tDiff + 1.2 * fps], [1, 1.03], E.soft);
 
@@ -71,10 +71,8 @@ export const RecapScene: React.FC = () => {
 				My plan, not financial advice.
 			</div>
 
-			<Sfx at={2} name="whoosh-soft" volume={0.26} />
-			<Sfx at={tTotal + Math.round(0.7 * fps)} name="cash" volume={0.3} />
-			<Sfx at={tReal} name="click" volume={0.2} />
-			<Sfx at={tCons} name="chime" volume={0.26} />
+			{/* soft, sparse SFX — kept well under the voice */}
+			<Sfx at={tTotal + Math.round(0.7 * fps)} name="chime" volume={0.14} />
 		</AbsoluteFill>
 	);
 };

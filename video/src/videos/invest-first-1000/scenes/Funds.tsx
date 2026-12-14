@@ -62,7 +62,7 @@ const SchdIllus: React.FC<{w: number; h: number}> = ({w, h}) => {
 			})}
 			{months.map((m, k) => {
 				const x = x0 + ((x1 - x0) * m) / 12;
-				const pop = sp(frame, fps, tEvery + k * Math.round(0.14 * fps), 'bouncy');
+				const pop = sp(frame, fps, tEvery + k * Math.round(0.14 * fps), {damping: 22, stiffness: 140, mass: 0.8});
 				const b = bought[k];
 				// arc from the timeline into the share stack
 				const tx = stackX + 50;
@@ -140,11 +140,11 @@ const VgtIllus: React.FC<{w: number; h: number}> = ({w, h}) => {
 	const tOne = cue('L7', 'one', -0.1);
 	const n = 6;
 	const gap = (w - 80) / n;
-	const appear = (k: number) => sp(frame, fps, 6 + k * 3, 'snappy');
+	const appear = (k: number) => sp(frame, fps, 6 + k * 3, {damping: 24, stiffness: 170, mass: 0.7});
 	const guessing = frame >= tGuess && frame < tAll;
-	const pick = guessing ? Math.floor(rnd(Math.floor((frame - tGuess) / Math.round(0.16 * fps))) * n) : -1;
-	const allOn = (k: number) => sp(frame, fps, tAll + k * 3, 'snappy');
-	const wrap = sp(frame, fps, tOne, 'bouncy');
+	const pick = guessing ? Math.floor(rnd(Math.floor((frame - tGuess) / Math.round(0.3 * fps))) * n) : -1;
+	const allOn = (k: number) => sp(frame, fps, tAll + k * 3, {damping: 24, stiffness: 170, mass: 0.7});
+	const wrap = sp(frame, fps, tOne, {damping: 22, stiffness: 140, mass: 0.8});
 	const cy = h * 0.46;
 	return (
 		<svg width={w} height={h} style={{position: 'absolute', inset: 0}}>
@@ -186,7 +186,7 @@ const VxusIllus: React.FC<{w: number; h: number}> = ({w, h}) => {
 	const tThousands = cue('L9', 'thousands', -0.05);
 	const tOne = cue('L9', 'country', -0.35);
 	const sweep = prog(frame, tThousands, Math.round(1.1 * fps), E.out);
-	const oneCountry = sp(frame, fps, tOne, 'snappy');
+	const oneCountry = sp(frame, fps, tOne, {damping: 24, stiffness: 170, mass: 0.7});
 	const dots: React.ReactNode[] = [];
 	const N = 420;
 	// a simple "continent" field: dots inside a wide ellipse, U.S. cluster at the left
@@ -227,6 +227,7 @@ export const VooScene = makeCardScene({
 	firstLine: 'L3',
 	lastLine: 'L3',
 	amountCue: ['L3', '400'],
+	tickerCue: ['L3', 'VOO'],
 	bullets: [
 		{text: '500 big U.S. companies', cue: ['L3', '500']},
 		{text: 'Solid U.S. foundation out of the gate', cue: ['L3', 'solid']},
@@ -239,6 +240,7 @@ export const SchdScene = makeCardScene({
 	firstLine: 'L4',
 	lastLine: 'L5',
 	amountCue: ['L4', '200'],
+	tickerCue: ['L4', 'SCHD'],
 	bullets: [
 		{text: 'Pays cash every 3 months', cue: ['L5', 'pays']},
 		{text: 'Reinvest dividends to buy more', cue: ['L5', 'use']},
@@ -251,6 +253,7 @@ export const VgtScene = makeCardScene({
 	firstLine: 'L6',
 	lastLine: 'L7',
 	amountCue: ['L7', '200'],
+	tickerCue: ['L7', 'VGT'],
 	bullets: [
 		{text: 'Tech growth without picking 1 winner', cue: ['L6', 'guess']},
 		{text: 'Chipmakers & software in one fund', cue: ['L7', 'chip']},
@@ -262,8 +265,8 @@ export const VxusScene = makeCardScene({
 	i: 3,
 	firstLine: 'L8',
 	lastLine: 'L9',
-	flipCue: ['L9', 'VXUS'],
-	amountCue: ['L9', 'VXUS'],
+	amountCue: ['L9', '200'],
+	tickerCue: ['L9', 'VXUS'],
 	bullets: [
 		{text: 'Thousands of companies outside the U.S.', cue: ['L9', 'thousands']},
 		{text: 'Not betting on just one country', cue: ['L9', 'betting']},

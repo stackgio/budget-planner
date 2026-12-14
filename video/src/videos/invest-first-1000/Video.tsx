@@ -1,5 +1,6 @@
 import React from 'react';
 import {z} from 'zod';
+import {matchCut} from '../../story/components/Transitions';
 import {makeCalculateMetadata, NarratedVideo, narratedSchema, type NarratedProps, type VideoDef} from '../../story/lib/NarratedVideo';
 import {META, SCENES, SCRIPT, TAIL_SEC} from './script';
 import {emeraldDark} from './kit';
@@ -9,13 +10,14 @@ import {RecapScene} from './scenes/RecapScene';
 
 type Id = (typeof SCENES)[number]['id'];
 
-/** Hard cuts on purpose: the tracker row is identical across scenes, and each card flips out of / folds into its slot. */
+/** Soft 0.5s crossfades (matchCut): the tracker row is identical across scenes, so only the cards visibly change. */
 const DEF: VideoDef<Id> = {
 	script: SCRIPT,
 	scenes: SCENES,
 	tailSec: TAIL_SEC,
 	fps: META.fps,
 	components: {hook: HookScene, voo: VooScene, schd: SchdScene, vgt: VgtScene, vxus: VxusScene, recap: RecapScene},
+	transitions: {voo: {presentation: matchCut()}, schd: {presentation: matchCut()}, vgt: {presentation: matchCut()}, vxus: {presentation: matchCut()}, recap: {presentation: matchCut()}},
 	looks: {hook: emeraldDark, voo: emeraldDark, schd: emeraldDark, vgt: emeraldDark, vxus: emeraldDark, recap: emeraldDark},
 };
 

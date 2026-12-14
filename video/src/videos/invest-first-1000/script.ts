@@ -11,7 +11,7 @@ export const META: VideoMeta = {
 	hookStyle: 'bold-claim + curiosity tease (#4 is the one beginners skip)',
 	signatureMoves: [
 		'$1,000 hero number cracks into 4 allocation slots by 2.4s',
-		'each fund card flips out of its tracker slot and folds back into it',
+		'each ETF stays a "?" until the voice names it; cards glide in/out on 0.5s crossfades',
 		'locked amber #4 slot pays off the tease, then flips to VXUS',
 		'tracker slots expand into the 2x2 recap grid (continuity)',
 	],
@@ -32,14 +32,14 @@ export const SCRIPT: ScriptLine[] = [
 	{id: 'L10', text: "Now, 1,000 dollars isn't going to make me rich overnight, but giving your money a real head start and investing consistently over the long term can make a difference."},
 ];
 
-/** Hard cuts: the tracker row is framed identically in every scene, so cuts are invisible; cards fly in/out of their slots. */
+/** 0.5s crossfades: the tracker row is framed identically in every scene, so only the cards move — the old card glides out left while the next glides in from the right. */
 export const SCENES: SceneDef<'hook' | 'voo' | 'schd' | 'vgt' | 'vxus' | 'recap'>[] = [
 	{id: 'hook', firstLine: 'L1'},
-	{id: 'voo', firstLine: 'L3'},
-	{id: 'schd', firstLine: 'L4'},
-	{id: 'vgt', firstLine: 'L6'},
-	{id: 'vxus', firstLine: 'L8'},
-	{id: 'recap', firstLine: 'L10'},
+	{id: 'voo', firstLine: 'L3', transitionFrames: 30},
+	{id: 'schd', firstLine: 'L4', transitionFrames: 30},
+	{id: 'vgt', firstLine: 'L6', transitionFrames: 30},
+	{id: 'vxus', firstLine: 'L8', transitionFrames: 30},
+	{id: 'recap', firstLine: 'L10', transitionFrames: 30},
 ];
 
 /** Seconds held after the last word. */
