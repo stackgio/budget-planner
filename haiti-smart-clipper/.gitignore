@@ -14,3 +14,5 @@ frontend/next-env.d.ts
 # Misc
 *.log
 .DS_Store
+frontend/tsconfig.tsbuildinfo
+frontend/AGENTS.md
