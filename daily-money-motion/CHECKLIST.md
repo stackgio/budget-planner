@@ -60,3 +60,5 @@ Every episode follows this list. **When a problem shows up twice, it gets a line
 | Two alternatives drawn as one object; viewer confused ("is everyone paying $700 but not investing?") | DMM-005 v03 (creator feedback) | Section B2: say the comparison word, show the options side by side, labelled; Clarity score ≥ 9 |
 | STT/spelling false alarms on spoken numbers ("twenty" vs "20", "thirty-six", "eighty thousand. One") | DMM-005, 007, 008, 009 | `qc_episode.py`: numbers collapsed on both sides, hyphens split, sentence ends respected, sync measured over non-number words; re-verify old transcripts offline after any change |
 | Long narration from punctuation pauses (colons/commas) | DMM-009 (14.6 s) | Write the TTS script with few commas and no colons; check the `voice_tts.py` duration before building |
+| Cover grabbed mid-animation (headline half in, counter not finished) | DMM-012, 013, 014 | `render.sh` now takes `metadata.json → cover_frame` (default 420); still look at the cover before delivery |
+| Spelling FAIL on a proper noun ("Americans") | DMM-014 | Add real words to `config.json → qc_thresholds.allowed_words`, never to hide a typo |

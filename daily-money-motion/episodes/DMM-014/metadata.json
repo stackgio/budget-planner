@@ -1,0 +1,39 @@
+{
+  "episode": "DMM-014",
+  "date": "2026-12-14",
+  "composition": "DMM014",
+  "pillar": "saving-money",
+  "engine": "B-narrated",
+  "reference_ids": [],
+  "hook": "4\u00a2 PER $1?",
+  "hook_pattern": "surprising small number + question + two penny grids on frame 0",
+  "layout": "two-penny-grids-side-by-side-then-12-coin-stacks",
+  "metaphor": "two dollars drawn as 10x10 grids of 100 pennies side by side: AVERAGE lights 4 pennies gold, YOU lights 10; then twelve coin stacks rise, one per month, to $4,800 in a year",
+  "final_render": "video/renders/daily/DMM-014/DMM-014_v01.mp4",
+  "cover": "daily-money-motion/episodes/DMM-014/cover.png",
+  "narration": {
+    "voice_name": "Stack voice ",
+    "voice_id": "xwJCF4OpyrvnHPQlIyZD",
+    "model_id": "eleven_multilingual_v2",
+    "cache_key": "1c5569f6814b21eb072a",
+    "file": "video/public/daily/voice/DMM-014/voice.mp3",
+    "duration_sec": 9.58,
+    "offset_sec": 0.2,
+    "script": "Americans save about four cents of every dollar. Try ten cents instead. On four thousand a month that's one sixty versus four hundred. Four hundred a month is almost five thousand a year. Save this and follow for more."
+  },
+  "cta": {
+    "spoken": "Save this and follow for more.",
+    "on_screen": "FOLLOW STACK WITH GIO \u00b7 SAVE THIS FOR YOUR NEXT PAYDAY"
+  },
+  "sources": [
+    "U.S. Bureau of Economic Analysis, personal saving rate (personal saving as a % of disposable personal income), October 2026 = 4.1%, via FRED series PSAVERT (vintage 2026-11-26)"
+  ],
+  "disclosures": [
+    "Source footnote 0-15 s",
+    "EXAMPLE $4,000 a month pay, 12 months, no growth",
+    "Not advice"
+  ],
+  "audio": "voice + subtle SFX, no music (creator adds music per platform)",
+  "sfx_track": "public/daily/audio/dmm014-sfx-v01.wav",
+  "publishing": "OFF"
+}

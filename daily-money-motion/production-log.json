@@ -569,6 +569,39 @@
       "engine": "B-narrated",
       "clarity_score": 9.5,
       "qc_score": 9
+    },
+    {
+      "id": "DMM-014",
+      "date": "2026-12-14",
+      "composition": "DMM014",
+      "pillar": "saving-money",
+      "topic": "BEA personal saving rate Oct 2026 4.1% (FRED PSAVERT): about 4 cents of every dollar; try 10 cents (EXAMPLE $4,000/month pay: $160 vs $400 a month, $4,800 a year)",
+      "status": "READY_FOR_REVIEW",
+      "history": [
+        {
+          "at": "2026-12-14T09:49:05.649Z",
+          "status": "RESEARCHING"
+        },
+        {
+          "at": "2026-12-14T09:55:11.623Z",
+          "status": "READY_FOR_REVIEW",
+          "note": "auto-QC 0 FAIL (1 WARN), score 9, clarity 9.5"
+        }
+      ],
+      "published": [],
+      "hook": "4¢ PER $1?",
+      "layout": "two-penny-grids-side-by-side-then-12-coin-stacks",
+      "metaphor": "two dollars drawn as 10x10 grids of 100 pennies side by side: AVERAGE lights 4 pennies gold, YOU lights 10; then twelve coin stacks rise, one per month, to $4,800 in a year",
+      "visual_tags": [
+        "penny-grid",
+        "hundred-pennies",
+        "coin-stacks",
+        "two-grids",
+        "month-stacks"
+      ],
+      "engine": "B-narrated",
+      "clarity_score": 9.5,
+      "qc_score": 9
     }
   ]
 }

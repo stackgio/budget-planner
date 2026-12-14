@@ -1,0 +1,12 @@
+{
+  "episode": "DMM-014",
+  "assets": [
+    {"asset": "video/public/daily/voice/DMM-014/voice.mp3", "type": "narration", "source": "ElevenLabs TTS (eleven_multilingual_v2), the creator's own saved voice 'Stack voice ' (xwJCF4OpyrvnHPQlIyZD), generated 2026-12-14; cache key 1c5569f6814b21eb072a. No voice was created or cloned.", "license": "Governed by the creator's ElevenLabs plan. CONFIRM the plan allows commercial use before posting.", "verified": false},
+    {"asset": "video/public/daily/audio/dmm014-sfx-v01.wav", "type": "sfx only (no music)", "source": "Synthesized by video/scripts/daily/make_dmm014_sfx.py from the episode timing", "license": "Original work owned by Stack With Gio", "verified": true},
+    {"asset": "@fontsource/inter", "type": "font", "license": "SIL Open Font License 1.1", "verified": true},
+    {"asset": "Penny grids, coin stacks, captions", "type": "vector/motion", "source": "Drawn in code (video/src/daily/episodes/dmm014/Episode.tsx)", "license": "Original", "verified": true},
+    {"asset": "Statistic: personal saving rate Oct 2026 = 4.1%", "type": "data", "source": "U.S. Bureau of Economic Analysis via FRED, https://fred.stlouisfed.org/series/PSAVERT", "license": "U.S. government data, public domain; cited on screen", "verified": true}
+  ],
+  "music": "none (creator adds music per platform)",
+  "third_party_footage": "none"
+}

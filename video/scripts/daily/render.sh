@@ -72,8 +72,10 @@ for seg in "hook 0 2" "build 2 4" "payoff 6 6" "ending 12 3"; do
   ffmpeg -nostdin -v error -y -ss "$2" -t "$3" -i "$OUT" -vf "fps=4,scale=216:-1,tile=6x2" -frames:v 1 "$QC/strip_$1.png"
 done
 ffmpeg -nostdin -v error -y -i "$OUT" -vf "select='not(mod(n\,45))',scale=270:-1,tile=5x2" -vsync 0 -frames:v 1 "$QC/contact_sheet.png"
-# cover: the payoff frame (hook headline + both final numbers visible)
-ffmpeg -nostdin -v error -y -i "$OUT" -vf "select=eq(n\,372)" -vsync 0 -frames:v 1 "$OUTDIR/cover_v$V.png"
+# cover: the payoff frame (headline fully in + final numbers complete). Per-episode override:
+# metadata.json → "cover_frame"; default 420 (frame 372 caught headlines mid-animation in DMM-012..014).
+COVER_FRAME=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1])).get('cover_frame',420))" "../daily-money-motion/episodes/$EP/metadata.json" 2>/dev/null || echo 420)
+ffmpeg -nostdin -v error -y -i "$OUT" -vf "select=eq(n\,$COVER_FRAME)" -vsync 0 -frames:v 1 "$OUTDIR/cover_v$V.png"
 sha256sum "$OUT" | cut -c1-64 > "$QC/sha256.txt"
 echo "rendered $OUT — inspect $QC before approving. hard checks: $([ $FAIL = 0 ] && echo PASS || echo FAIL)"
 if [ -f "../daily-money-motion/episodes/$EP/metadata.json" ]; then

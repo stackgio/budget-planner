@@ -45,7 +45,7 @@
   "anchorDate": "2026-11-17",
   "timezone": "America/New_York",
   "deliverBy": "07:00",
-  "note": "Rolling 72 h from anchorDate. A daily trigger at 04:47 ET runs `dmm.mjs due`; only production days do any work. Hard stop 06:45 ET → deliver the best preview + an honest status.",
+  "note": "Rolling 72 h from anchorDate. A daily trigger at 04:47 ET runs `dmm.mjs due`; only production days do any work. Hard stop 06:45 ET \u2192 deliver the best preview + an honest status.",
   "startAt": "04:47",
   "baseBranch": "claude/daily-money-motion-4tu50i",
   "episodeBranch": "dmm/<YYYY-MM-DD>",
@@ -111,7 +111,8 @@
    "whatever's",
    "payday",
    "dmm",
-   "app"
+   "app",
+   "americans"
   ]
  },
  "gate": {
