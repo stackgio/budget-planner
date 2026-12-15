@@ -1,0 +1,10 @@
+{
+ "file": "renders/etf-beat-sp500/etf-beat-sp500_v02_final-voice.mp4",
+ "composition": "EtfBeatSp500",
+ "mode": "historical-graph",
+ "title": "3 ETFs That Beat the S&P 500",
+ "narration": "aligned",
+ "durationSec": 80.333,
+ "props": "public/voice/etf-beat-sp500/props.json",
+ "renderedAt": "2026-12-15T23:18:47.718Z"
+}

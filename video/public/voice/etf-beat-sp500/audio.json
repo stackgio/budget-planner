@@ -1,0 +1,11 @@
+{
+ "durationSec": 79.961,
+ "codec": "mp3",
+ "sampleRate": 44100,
+ "channels": 1,
+ "container": "mp3",
+ "bitRate": "129736",
+ "file": "public/voice/etf-beat-sp500/voice.mp3",
+ "source": "/root/.claude/uploads/a9f52f88-d590-5feb-b484-dd0643ff3092/97a79bde-ElevenLabs_2026-12-15T23_04_58_Stack_voice__gen_s50_sim75_v4.mp3",
+ "sha256": "f6d3bb6d61da56f69837eb6fa56e4dbf3fcd4dd5d0dca3b0b245831ab5891e92"
+}

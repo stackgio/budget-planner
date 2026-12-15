@@ -1,0 +1,80 @@
+[
+ {
+  "id": "L1",
+  "text": "Everyone tells you nothing beats the S&P 500 over time.",
+  "start": 0.1,
+  "end": 3.5
+ },
+ {
+  "id": "L2",
+  "text": "Over the last five years, these three ETFs didn't just beat it, they nearly doubled its annual return.",
+  "start": 3.94,
+  "end": 9.7
+ },
+ {
+  "id": "L3",
+  "text": "While 10 grand in the S&P 500 grew to about 16,100, here is what these three did instead.",
+  "start": 10.14,
+  "end": 16.16
+ },
+ {
+  "id": "L4",
+  "text": "Number one is SMH, the VanEck Semiconductor ETF.",
+  "start": 16.66,
+  "end": 20.18
+ },
+ {
+  "id": "L5",
+  "text": "It holds 25 major chip makers like NVIDIA, Taiwan Semiconductor, and Broadcom, averaging over 23% a year and turning 10 grand into 28,600.",
+  "start": 20.68,
+  "end": 30.76
+ },
+ {
+  "id": "L6",
+  "text": "Number two is PPA, the Invesco Aerospace and Defense ETF.",
+  "start": 31.22,
+  "end": 35.38
+ },
+ {
+  "id": "L7",
+  "text": "It tracks defense contractors and aircraft makers like Lockheed Martin, RTX, and Boeing, averaging nearly 19% a year and turning 10 grand into 23,600.",
+  "start": 35.86,
+  "end": 46.16
+ },
+ {
+  "id": "L8",
+  "text": "Number three is HACK, the Amplify Cybersecurity ETF.",
+  "start": 46.66,
+  "end": 51.04
+ },
+ {
+  "id": "L9",
+  "text": "It covers top security companies like CrowdStrike, Palo Alto Networks, and Fortinet, returning almost 18% a year and growing 10 grand to 22,700.",
+  "start": 51.54,
+  "end": 61.08
+ },
+ {
+  "id": "L10",
+  "text": "The catch?",
+  "start": 61.5,
+  "end": 61.9
+ },
+ {
+  "id": "L11",
+  "text": "All three are sector ETFs, so they charge higher fees than VOO and drop harder during market pullbacks.",
+  "start": 62.44,
+  "end": 68.46
+ },
+ {
+  "id": "L12",
+  "text": "That's why most long-term investors keep a broad S&P 500 fund as their core and use sector ETFs in smaller slices.",
+  "start": 68.94,
+  "end": 75.96
+ },
+ {
+  "id": "L13",
+  "text": "This is for educational purposes only, not financial advice.",
+  "start": 76.46,
+  "end": 79.72
+ }
+]

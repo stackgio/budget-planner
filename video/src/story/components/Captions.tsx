@@ -25,12 +25,28 @@ const paginate = (n: Narration, maxChars = 20, maxWords = 4): Page[] => {
 	return pages;
 };
 
+/** Optional per-video caption styling (defaults = Editorial Motion band). */
+export type CaptionStyle = {
+	top?: number;
+	left?: number;
+	right?: number;
+	fontSize?: number;
+	/** spoken (active) word */
+	accent?: string;
+	/** already-spoken words */
+	ink?: string;
+	/** upcoming words on the page */
+	dim?: string;
+	textShadow?: string;
+	uppercase?: boolean;
+};
+
 /**
  * Word-synced captions in the reserved band above the platform UI.
  * The spoken word is highlighted in brand green. `paletteAt(frame)` lets the
  * caption colour follow editorial / cinematic scenes.
  */
-export const Captions: React.FC<{narration: Narration; paletteAt: (frame: number) => Palette}> = ({narration, paletteAt}) => {
+export const Captions: React.FC<{narration: Narration; paletteAt: (frame: number) => Palette; style?: CaptionStyle}> = ({narration, paletteAt, style: cs = {}}) => {
 	const frame = useCurrentFrame();
 	const {fps} = useVideoConfig();
 	const t = frame / fps;
@@ -46,18 +62,19 @@ export const Captions: React.FC<{narration: Narration; paletteAt: (frame: number
 		<div
 			style={{
 				position: 'absolute',
-				left: story.safe.left,
-				right: story.safe.right - 48,
-				top: story.captionTop,
+				left: cs.left ?? story.safe.left,
+				right: cs.right ?? story.safe.right - 48,
+				top: cs.top ?? story.captionTop,
 				display: 'flex',
 				justifyContent: 'center',
 				flexWrap: 'wrap',
 				columnGap: 24,
 				fontFamily: story.font,
-				fontSize: 58,
+				fontSize: cs.fontSize ?? 58,
 				fontWeight: 900,
 				letterSpacing: -1,
-				textTransform: 'uppercase',
+				textTransform: cs.uppercase === false ? 'none' : 'uppercase',
+				textShadow: cs.textShadow,
 				lineHeight: 1.1,
 				transform: `translateY(${(1 - pIn) * 14}px)`,
 				opacity: pIn * fade,
@@ -70,7 +87,11 @@ export const Captions: React.FC<{narration: Narration; paletteAt: (frame: number
 					<span
 						key={i}
 						style={{
-							color: speaking ? pal.accent : active ? pal.ink : pal.name === 'cinematic' ? 'rgba(245,242,234,0.45)' : 'rgba(18,19,22,0.35)',
+							color: speaking
+								? (cs.accent ?? pal.accent)
+								: active
+									? (cs.ink ?? pal.ink)
+									: (cs.dim ?? (pal.name === 'cinematic' ? 'rgba(245,242,234,0.45)' : 'rgba(18,19,22,0.35)')),
 							transform: `scale(${speaking ? 1.06 : 1})`,
 							display: 'inline-block',
 							transformOrigin: '50% 60%',
