@@ -1,0 +1,12 @@
+{
+  "episode": "DMM-015",
+  "assets": [
+    {"asset": "video/public/daily/voice/DMM-015/voice.mp3", "type": "narration", "source": "ElevenLabs TTS (eleven_multilingual_v2), the creator's own saved voice 'Stack voice ' (xwJCF4OpyrvnHPQlIyZD), generated 2026-12-17; cache key 24f3a20cec64d1a82b84. No voice was created or cloned.", "license": "Governed by the creator's ElevenLabs plan. CONFIRM the plan allows commercial use before posting.", "verified": false},
+    {"asset": "video/public/daily/audio/dmm015-sfx-v01.wav", "type": "sfx only (no music)", "source": "Synthesized by video/scripts/daily/make_dmm015_sfx.py from the episode timing", "license": "Original work owned by Stack With Gio", "verified": true},
+    {"asset": "@fontsource/inter", "type": "font", "license": "SIL Open Font License 1.1", "verified": true},
+    {"asset": "Building, elevator shafts and cars, captions", "type": "vector/motion", "source": "Drawn in code (video/src/daily/episodes/dmm015/Episode.tsx)", "license": "Original", "verified": true},
+    {"asset": "Statistics: worst 1-year S&P 500 return -37%; worst 20-year rolling +6%/yr (1950-2025)", "type": "data", "source": "J.P. Morgan Asset Management, Guide to the Markets – U.S. 4Q 2026, https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/market-insights/guide-to-the-markets/mi-guide-to-the-markets-us.pdf", "license": "Cited on screen as a source; numbers only", "verified": true}
+  ],
+  "music": "none (creator adds music per platform)",
+  "third_party_footage": "none"
+}

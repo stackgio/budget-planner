@@ -1,0 +1,41 @@
+{
+  "episode": "DMM-015",
+  "date": "2026-12-17",
+  "composition": "DMM015",
+  "pillar": "investing-encouragement",
+  "engine": "B-narrated",
+  "reference_ids": [],
+  "hook": "-37% IN ONE YEAR?",
+  "hook_pattern": "scary verified number on frame 0, then the reassuring long-run fact",
+  "layout": "two-elevator-shafts-floors-in-percent",
+  "metaphor": "a building cut open with two elevator shafts and floors marked in percent around a START floor: the 1-YEAR car plunges to the -37% basement; the 20-YEAR car, its worst ride ever, still climbs to +6% a year",
+  "final_render": "video/renders/daily/DMM-015/DMM-015_v01.mp4",
+  "cover": "daily-money-motion/episodes/DMM-015/cover.png",
+  "narration": {
+    "voice_name": "Stack voice ",
+    "voice_id": "xwJCF4OpyrvnHPQlIyZD",
+    "model_id": "eleven_multilingual_v2",
+    "cache_key": "24f3a20cec64d1a82b84",
+    "file": "video/public/daily/voice/DMM-015/voice.mp3",
+    "duration_sec": 9.44,
+    "offset_sec": 0.2,
+    "script": "In one bad year stocks fell thirty-seven percent. Scary. But look at every twenty-year stretch since nineteen fifty. Even the worst one still grew about six percent a year. Give it time and follow for more."
+  },
+  "cta": {
+    "spoken": "Give it time and follow for more.",
+    "on_screen": "FOLLOW STACK WITH GIO \u00b7 GIVE YOUR MONEY TIME"
+  },
+  "sources": [
+    "J.P. Morgan Asset Management, Guide to the Markets \u2013 U.S. (4Q 2026), 'Range of stock, bond and blended total returns', S&P 500 calendar-year total returns 1950-2025: worst 1-year -37%; 20-year rolling annualized range +6% to +18%"
+  ],
+  "disclosures": [
+    "Source footnote 0-15 s",
+    "EXAMPLE $10,000 at 6% a year for 20 years",
+    "Past results don't guarantee future returns",
+    "Not advice"
+  ],
+  "audio": "voice + subtle SFX, no music (creator adds music per platform)",
+  "sfx_track": "public/daily/audio/dmm015-sfx-v01.wav",
+  "publishing": "OFF",
+  "cover_frame": 420
+}

@@ -158,15 +158,18 @@ if STT:
         def collapse(toks):
             out, i = [], 0
             while i < len(toks):
-                j, total, cur = i, 0, 0
+                j, total, cur, scaled = i, 0, 0, False
                 if toks[j] == "a" and j + 1 < len(toks) and toks[j + 1] in ("hundred", "thousand", "million"):
                     cur, j = 1, j + 1
                 start = j
                 while j < len(toks) and (toks[j] in U or toks[j] in ("hundred", "thousand", "million")):
                     t = toks[j]
-                    if t in U: cur += U[t]
-                    elif t == "hundred": cur = max(cur, 1) * 100
-                    else: total += max(cur, 1) * (1000 if t == "thousand" else 1000000); cur = 0
+                    # spoken pairs: "nineteen fifty" = 1950, "one sixty" = 160 (a word of 10+ after a
+                    # number with no hundred/thousand yet; DMM-014/015 false WARNs). "twenty five" still adds.
+                    if t in U and U[t] >= 10 and 0 < cur < 100 and not scaled and total == 0: cur = cur * 100 + U[t]
+                    elif t in U: cur += U[t]
+                    elif t == "hundred": cur = max(cur, 1) * 100; scaled = True
+                    else: total += max(cur, 1) * (1000 if t == "thousand" else 1000000); cur = 0; scaled = True
                     j += 1
                 # a lone number word also becomes digits ("twenty dollars" is heard "20 dollars",
                 # DMM-008 v01 false WARN); collapse() runs on BOTH sides, so "One bank" still matches

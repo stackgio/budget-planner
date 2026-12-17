@@ -602,6 +602,39 @@
       "engine": "B-narrated",
       "clarity_score": 9.5,
       "qc_score": 9
+    },
+    {
+      "id": "DMM-015",
+      "date": "2026-12-17",
+      "composition": "DMM015",
+      "pillar": "investing-encouragement",
+      "topic": "J.P. Morgan Guide to the Markets (1950-2025): worst 1-year stock return -37%, worst 20-year rolling period still +6% a year; past results don't guarantee future",
+      "status": "READY_FOR_REVIEW",
+      "history": [
+        {
+          "at": "2026-12-17T09:49:23.249Z",
+          "status": "RESEARCHING"
+        },
+        {
+          "at": "2026-12-17T09:57:07.213Z",
+          "status": "READY_FOR_REVIEW",
+          "note": "auto-QC 0 FAIL (0 WARN), score 9, clarity 9"
+        }
+      ],
+      "published": [],
+      "hook": "-37% IN ONE YEAR?",
+      "layout": "two-elevator-shafts-floors-in-percent",
+      "metaphor": "a building cut open with two elevator shafts and floors marked in percent around a START floor: the 1-YEAR car plunges to the -37% basement; the 20-YEAR car, its worst ride ever, still climbs to +6% a year",
+      "visual_tags": [
+        "elevator",
+        "building-floors",
+        "two-shafts",
+        "basement",
+        "percent-floors"
+      ],
+      "engine": "B-narrated",
+      "clarity_score": 9,
+      "qc_score": 9
     }
   ]
 }

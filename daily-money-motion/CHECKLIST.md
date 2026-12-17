@@ -62,3 +62,4 @@ Every episode follows this list. **When a problem shows up twice, it gets a line
 | Long narration from punctuation pauses (colons/commas) | DMM-009 (14.6 s) | Write the TTS script with few commas and no colons; check the `voice_tts.py` duration before building |
 | Cover grabbed mid-animation (headline half in, counter not finished) | DMM-012, 013, 014 | `render.sh` now takes `metadata.json → cover_frame` (default 420); still look at the cover before delivery |
 | Spelling FAIL on a proper noun ("Americans") | DMM-014 | Add real words to `config.json → qc_thresholds.allowed_words`, never to hide a typo |
+| STT WARN on spoken number pairs ("one sixty" → 160, "nineteen fifty" → 1950) | DMM-014, 015 | `qc_episode.py` `collapse()` joins a 10+ number word after a small number with no hundred/thousand; re-verified on all saved transcripts |

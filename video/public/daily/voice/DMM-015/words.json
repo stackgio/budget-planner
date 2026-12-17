@@ -1,0 +1,188 @@
+{
+ "cache_key": "24f3a20cec64d1a82b84",
+ "voice_id": "xwJCF4OpyrvnHPQlIyZD",
+ "model_id": "eleven_multilingual_v2",
+ "text": "In one bad year stocks fell thirty-seven percent. Scary. But look at every twenty-year stretch since nineteen fifty. Even the worst one still grew about six percent a year. Give it time and follow for more.",
+ "words": [
+  {
+   "text": "In",
+   "start": 0.035,
+   "end": 0.128
+  },
+  {
+   "text": "one",
+   "start": 0.197,
+   "end": 0.348
+  },
+  {
+   "text": "bad",
+   "start": 0.383,
+   "end": 0.557
+  },
+  {
+   "text": "year",
+   "start": 0.604,
+   "end": 0.766
+  },
+  {
+   "text": "stocks",
+   "start": 0.836,
+   "end": 1.126
+  },
+  {
+   "text": "fell",
+   "start": 1.173,
+   "end": 1.335
+  },
+  {
+   "text": "thirty-seven",
+   "start": 1.405,
+   "end": 1.95
+  },
+  {
+   "text": "percent.",
+   "start": 1.997,
+   "end": 2.357
+  },
+  {
+   "text": "Scary.",
+   "start": 2.415,
+   "end": 2.937
+  },
+  {
+   "text": "But",
+   "start": 2.961,
+   "end": 3.088
+  },
+  {
+   "text": "look",
+   "start": 3.111,
+   "end": 3.228
+  },
+  {
+   "text": "at",
+   "start": 3.262,
+   "end": 3.32
+  },
+  {
+   "text": "every",
+   "start": 3.402,
+   "end": 3.657
+  },
+  {
+   "text": "twenty-year",
+   "start": 3.704,
+   "end": 4.145
+  },
+  {
+   "text": "stretch",
+   "start": 4.191,
+   "end": 4.458
+  },
+  {
+   "text": "since",
+   "start": 4.493,
+   "end": 4.69
+  },
+  {
+   "text": "nineteen",
+   "start": 4.737,
+   "end": 5.062
+  },
+  {
+   "text": "fifty.",
+   "start": 5.108,
+   "end": 5.48
+  },
+  {
+   "text": "Even",
+   "start": 5.515,
+   "end": 5.735
+  },
+  {
+   "text": "the",
+   "start": 5.77,
+   "end": 5.84
+  },
+  {
+   "text": "worst",
+   "start": 5.898,
+   "end": 6.142
+  },
+  {
+   "text": "one",
+   "start": 6.188,
+   "end": 6.327
+  },
+  {
+   "text": "still",
+   "start": 6.362,
+   "end": 6.536
+  },
+  {
+   "text": "grew",
+   "start": 6.583,
+   "end": 6.734
+  },
+  {
+   "text": "about",
+   "start": 6.78,
+   "end": 6.978
+  },
+  {
+   "text": "six",
+   "start": 7.024,
+   "end": 7.198
+  },
+  {
+   "text": "percent",
+   "start": 7.256,
+   "end": 7.546
+  },
+  {
+   "text": "a",
+   "start": 7.581,
+   "end": 7.605
+  },
+  {
+   "text": "year.",
+   "start": 7.663,
+   "end": 7.93
+  },
+  {
+   "text": "Give",
+   "start": 7.976,
+   "end": 8.15
+  },
+  {
+   "text": "it",
+   "start": 8.173,
+   "end": 8.243
+  },
+  {
+   "text": "time",
+   "start": 8.278,
+   "end": 8.522
+  },
+  {
+   "text": "and",
+   "start": 8.545,
+   "end": 8.615
+  },
+  {
+   "text": "follow",
+   "start": 8.673,
+   "end": 8.928
+  },
+  {
+   "text": "for",
+   "start": 8.986,
+   "end": 9.079
+  },
+  {
+   "text": "more.",
+   "start": 9.125,
+   "end": 9.439
+  }
+ ]
+}
