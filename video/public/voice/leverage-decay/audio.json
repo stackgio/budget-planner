@@ -1,0 +1,11 @@
+{
+ "durationSec": 41.84,
+ "codec": "pcm_s16le",
+ "sampleRate": 48000,
+ "channels": 1,
+ "container": "wav",
+ "bitRate": "768014",
+ "file": "public/voice/leverage-decay/voice.wav",
+ "source": "/tmp/claude-0/s/664643743407/scratchpad/vo/voice_v3_polished.wav",
+ "sha256": "72c3490a51d3fe79f130d845c61d75eaff2d9b7ad3e3d691631f7f2fd2b84535"
+}
