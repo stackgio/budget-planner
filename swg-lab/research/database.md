@@ -37,3 +37,25 @@ anything not observed is "not verified". Outlier = views ÷ creator's median in 
 - Link: https://www.tiktok.com/@mikeycaloca/video/7717794000044051742 · 63 s · 57,519 plays · 199 shares · 473 saves
 - ~4× his other money posts this month (6–20K). Opinionated one-rule money take; comments-driven.
 - Lesson: a single clear rule with a strong stance outperforms lists for him. Comments are FB-relevant for us (IG comments ≈ 0 across our account).
+
+### 2026-12-18 · yourrichbff · "THIS is what airlines aren't telling you about your $$$!"
+- Link: https://www.tiktok.com/@yourrichbff/video/7718065240994270478 · posted 2026-12-11 · 88 s
+- Metrics (Firecrawl/ScrapeCreators, 2026-12-18): 1,011,561 plays · 11,483 shares · 45,129 saves · 805 comments
+- Outlier: ~90× her Dec 2026 median (~11.3K plays). Saves/1K ≈ 45, shares/1K ≈ 11.
+- Format: "what [everyday company] isn't telling you about your money" — hidden-money reveal on a common purchase.
+- Why it likely worked: universal situation (flying), feels like insider info, immediately usable → save + send to a travel buddy.
+- Lesson: the "hidden cost / hidden money" reveal on an everyday purchase is a strong shareable frame. Transferable to beginner investing: "what your bank isn't telling you about your savings rate" (our HYSA reel used a similar angle but as a this-vs-that list: 1.7K IG views; a reveal-style hook + visual is untested).
+
+### 2026-12-18 · yourrichbff · side income for retirees (2026-12-13)
+- Link: https://www.tiktok.com/@yourrichbff/video/7718873007980121375 · 70 s · 352,547 plays · 13,013 shares · 16,840 saves
+- ~31× median. Shares/1K ≈ 37 (very high): "send this to your parents/grandparents" content. Lesson: content the viewer sends to *someone else* drives shares. Not core to our niche, but the share mechanic ("send this to the person who…") is worth designing for.
+
+### 2026-12-18 · humphreytalks · timely market-news explainers (Dec 2026)
+- Links: https://www.tiktok.com/@humphreytalks/video/7716323589204495647 (stock market hours change, 2026-12-06, 108 s: 271,398 plays, 1,321 saves) · https://www.tiktok.com/@humphreytalks/video/7717392480328551710 (Fed rate move, 2026-12-09, 81 s: 209,570 plays, 2,070 saves)
+- His Dec 2026 median ≈ 66K plays → ~4× and ~3×. Claims in these captions are the creator's and NOT verified here.
+- Lesson: "what this news means for your money" explainers outperform his evergreen posts. For us: a fast, verified, visual explainer when a real money-news event hits (rates, market changes) could ride demand. Must be fact-checked against the Fed/SEC before use.
+- Negative signal: his "Two friends invest the same thing, different start date" (2026-12-04, 29,131 plays) is ~0.4× median. Matches our weak "start at 25 vs 35" / compound-rings results. Start-early comparisons look saturated.
+
+### 2026-12-18 · humphreytalks · "Credit cards I'd use vs. credit cards I wouldn't touch" (2026-12-16)
+- Link: https://www.tiktok.com/@humphreytalks/video/7719987054943243534 · 100 s · 77,729 plays · 1,104 saves (14/1K) · 147 comments
+- ~1.2× median, but already highest saves of his December posts after 2 days. "Would vs wouldn't" verdict format = close cousin of our Good/Bad/Better (lowest IG skip rate, 43K FB plays).
