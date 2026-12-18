@@ -1,0 +1,10 @@
+{
+ "file": "renders/fractional-shares-20/fractional-shares-20_v02_final-voice.mp4",
+ "composition": "FractionalShares20",
+ "mode": "education",
+ "title": "Start Investing With $20",
+ "narration": "aligned",
+ "durationSec": 59.05,
+ "props": "public/voice/fractional-shares-20/props.json",
+ "renderedAt": "2026-12-18T21:13:39.468Z"
+}
