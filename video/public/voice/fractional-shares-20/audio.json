@@ -1,0 +1,11 @@
+{
+ "durationSec": 58.122,
+ "codec": "mp3",
+ "sampleRate": 44100,
+ "channels": 1,
+ "container": "mp3",
+ "bitRate": "130388",
+ "file": "public/voice/fractional-shares-20/voice.mp3",
+ "source": "/root/.claude/uploads/eb1b2e7b-fad4-5309-be3d-9703375e3f3a/e3d9f842-ElevenLabs_2026-12-18T20_58_55_Stack_voice__gen_s50_sim75_v4.mp3",
+ "sha256": "cfef049caefe6b36a906754919bddc8e1a7314e401b3e87351e6bc0169466dba"
+}

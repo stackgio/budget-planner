@@ -9,7 +9,6 @@ import {pathToFileURL} from 'url';
 import {alignmentReport, cueSec, estimateNarration, narrationFromWords, scaleNarration, wordsFromAlignmentJson, type ScriptLine} from '../../src/story/lib/narration';
 import {buildSceneWindows, type SceneDef} from '../../src/story/lib/sceneTimeline';
 
-const fps = 30;
 const [slug, propsFile] = process.argv.slice(2);
 if (!slug) throw new Error('usage: report.ts <slug> [props.json]');
 const dir = path.resolve('src/videos', slug);
@@ -20,6 +19,7 @@ const main = async () => {
 	const SCENES: SceneDef[] = mod.SCENES;
 	const TAIL_SEC: number = mod.TAIL_SEC;
 	const META = mod.META ?? null;
+	const fps: number = META?.fps ?? 30;
 	const props = propsFile ? JSON.parse(readFileSync(propsFile, 'utf8')) : {};
 	const audioSec = props.voiceAudio
 		? Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', `public/${props.voiceAudio}`]).toString().trim())
@@ -41,9 +41,9 @@ const main = async () => {
 	const clampF = (x: number) => Math.max(0, Math.min(durationInFrames - 1, x));
 	const qc: [string, number][] = [
 		['a_frame0', 0],
-		['a_0.3s', 9],
-		['a_1s', 30],
-		['a_2s', 60],
+		['a_0.3s', Math.round(0.3 * fps)],
+		['a_1s', fps],
+		['a_2s', 2 * fps],
 	];
 	windows.forEach((w, i) => {
 		if (i > 0) qc.push([`t${i}_${w.id}_transition`, w.boundary]);
@@ -68,6 +68,7 @@ const main = async () => {
 	const out = {
 		slug,
 		meta: META,
+		fps,
 		source: narration.source,
 		audioSec: audioSec ?? null,
 		durationInFrames,

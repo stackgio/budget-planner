@@ -6,7 +6,7 @@
 import {theme as base} from '../theme';
 
 export type Palette = {
-	name: 'editorial' | 'cinematic';
+	name: 'editorial' | 'cinematic' | 'noir';
 	bg: string;
 	bg2: string;
 	paper: string; // cards / panels
@@ -57,6 +57,25 @@ export const cinematic: Palette = {
 	dangerSoft: 'rgba(255,91,72,0.14)',
 	gold: '#F0B64A',
 	shadow: 'rgba(0,0,0,0.55)',
+};
+
+/** Matte black + emerald: high-contrast faceless explainers (white type, #00E676 money green). */
+export const noir: Palette = {
+	name: 'noir',
+	bg: '#0B0D0F',
+	bg2: '#121519',
+	paper: '#15191D',
+	ink: '#FFFFFF',
+	body: '#D1D5DB',
+	muted: '#9CA3AF',
+	line: '#262B31',
+	accent: '#00E676',
+	accentDeep: '#00B85C',
+	accentSoft: 'rgba(0,230,118,0.14)',
+	danger: '#FF5252',
+	dangerSoft: 'rgba(255,82,82,0.14)',
+	gold: '#FFC94A',
+	shadow: 'rgba(0,0,0,0.6)',
 };
 
 export const story = {

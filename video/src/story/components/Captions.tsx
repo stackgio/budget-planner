@@ -70,7 +70,7 @@ export const Captions: React.FC<{narration: Narration; paletteAt: (frame: number
 					<span
 						key={i}
 						style={{
-							color: speaking ? pal.accent : active ? pal.ink : pal.name === 'cinematic' ? 'rgba(245,242,234,0.45)' : 'rgba(18,19,22,0.35)',
+							color: speaking ? pal.accent : active ? pal.ink : pal.name !== 'editorial' ? 'rgba(245,242,234,0.45)' : 'rgba(18,19,22,0.35)',
 							transform: `scale(${speaking ? 1.06 : 1})`,
 							display: 'inline-block',
 							transformOrigin: '50% 60%',

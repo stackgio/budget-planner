@@ -23,6 +23,8 @@ export type VideoMeta = {
 	hookStyle: string;
 	/** the 2–4 visual ideas that define this video, e.g. ['balance leans on Marcus', 'iris from desk lamp'] */
 	signatureMoves: string[];
+	/** composition frame rate when not the default 30 (render.sh + report.ts read it) */
+	fps?: number;
 };
 
 /**
