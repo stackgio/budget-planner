@@ -59,3 +59,18 @@ anything not observed is "not verified". Outlier = views ÷ creator's median in 
 ### 2026-12-18 · humphreytalks · "Credit cards I'd use vs. credit cards I wouldn't touch" (2026-12-16)
 - Link: https://www.tiktok.com/@humphreytalks/video/7719987054943243534 · 100 s · 77,729 plays · 1,104 saves (14/1K) · 147 comments
 - ~1.2× median, but already highest saves of his December posts after 2 days. "Would vs wouldn't" verdict format = close cousin of our Good/Bad/Better (lowest IG skip rate, 43K FB plays).
+
+### 2026-12-19 · kurzgesagt (Instagram, OUTSIDE finance) · "Meet the world's most average person" (2026-11-22)
+- Link: https://www.instagram.com/reel/DgDFB0gDcvV · 70 s · 785,689 plays · 31,935 likes · 203 comments (Firecrawl/ScrapeCreators IG reels, 2026-12-19; shares/saves not exposed)
+- Their last-10 median ≈ 246K plays → ~3.2×.
+- Format: average everyone together and turn the result into one "person". Big abstract data becomes a relatable character.
+- Lesson for us: a faceless "the average American's money, visualized" (paycheck, savings, debt as one composite person, all from BLS/Fed data) could carry the same curiosity. It also invites self-comparison, so people comment and share. It must use official averages and medians and say which is which.
+
+### 2026-12-19 · kurzgesagt (Instagram) · processed food "real story is more complicated" (2026-11-08)
+- Link: https://www.instagram.com/reel/DffB6fAH3Kx · 67 s · 833,355 plays · 40,618 likes · 993 comments
+- ~3.4× median. Format: myth vs nuance on something the viewer touches every day, with a clean animated explainer.
+- Lesson: "the real story is more complicated" myth-correction on an everyday money object (e.g. "is renting throwing money away?", "is a credit card bad?") fits our educational, not-a-guru tone.
+
+### 2026-12-19 · deprioritized
+- grahamstephan (TikTok): latest post April 2026, so the account is inactive there. Skip unless it returns.
+- calltoleap (TikTok): ~1.8K median, posts are CTA funnels ("comment INVEST"), and nothing broke out in the last 30 days. Low research value.

@@ -14,7 +14,10 @@ Median = median plays of the same pull. Update "last pulled" each time.
 | herfirst100k | personal finance (Tori Dunlap) | low recent reach; deprioritize | ~5K | 2026-12-18 |
 | networthandchill | finance podcast clips | surfaced in pull; not yet assessed | — | — |
 
+| kurzgesagt (IG) | science explainer (outside finance) | data-to-character and myth-vs-nuance animated formats | ~246K median | 2026-12-19 |
+| grahamstephan | finance | inactive on TikTok since Apr 2026: skip | — | 2026-12-19 |
+| calltoleap | finance coaching | CTA funnels, ~1.8K median: low value | ~1.8K | 2026-12-19 |
+
 ## To discover (next research runs)
 - 2–3 more beginner investing / ETF explainer creators (faceless motion-graphic accounts especially)
-- `kurzgesagt` returned no TikTok feed (wrong handle or not on TikTok): try its Instagram via `instagram/user-reels`, or another visual explainer account
 - 1–2 educational creators OUTSIDE finance using strong visual explainers (science/explainer, "how it works" motion graphics)
