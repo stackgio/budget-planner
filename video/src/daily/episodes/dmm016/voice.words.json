@@ -1,0 +1,193 @@
+{
+ "cache_key": "4916af9e1e2bd30078b7",
+ "voice_id": "xwJCF4OpyrvnHPQlIyZD",
+ "model_id": "eleven_multilingual_v2",
+ "text": "The average new car payment is seven eighty-seven. Every single month. When the loan is paid off don't stop. Pay yourself instead. Two years of that is almost nineteen thousand. Keep paying yourself and follow for more.",
+ "words": [
+  {
+   "text": "The",
+   "start": 0.046,
+   "end": 0.151
+  },
+  {
+   "text": "average",
+   "start": 0.209,
+   "end": 0.476
+  },
+  {
+   "text": "new",
+   "start": 0.511,
+   "end": 0.604
+  },
+  {
+   "text": "car",
+   "start": 0.639,
+   "end": 0.789
+  },
+  {
+   "text": "payment",
+   "start": 0.848,
+   "end": 1.161
+  },
+  {
+   "text": "is",
+   "start": 1.231,
+   "end": 1.347
+  },
+  {
+   "text": "seven",
+   "start": 1.405,
+   "end": 1.637
+  },
+  {
+   "text": "eighty-seven.",
+   "start": 1.672,
+   "end": 2.299
+  },
+  {
+   "text": "Every",
+   "start": 2.473,
+   "end": 2.81
+  },
+  {
+   "text": "single",
+   "start": 2.868,
+   "end": 3.17
+  },
+  {
+   "text": "month.",
+   "start": 3.204,
+   "end": 3.518
+  },
+  {
+   "text": "When",
+   "start": 3.564,
+   "end": 3.738
+  },
+  {
+   "text": "the",
+   "start": 3.762,
+   "end": 3.831
+  },
+  {
+   "text": "loan",
+   "start": 3.866,
+   "end": 4.029
+  },
+  {
+   "text": "is",
+   "start": 4.075,
+   "end": 4.145
+  },
+  {
+   "text": "paid",
+   "start": 4.191,
+   "end": 4.4
+  },
+  {
+   "text": "off",
+   "start": 4.458,
+   "end": 4.644
+  },
+  {
+   "text": "don't",
+   "start": 4.76,
+   "end": 4.992
+  },
+  {
+   "text": "stop.",
+   "start": 5.039,
+   "end": 5.433
+  },
+  {
+   "text": "Pay",
+   "start": 5.492,
+   "end": 5.654
+  },
+  {
+   "text": "yourself",
+   "start": 5.7,
+   "end": 6.014
+  },
+  {
+   "text": "instead.",
+   "start": 6.084,
+   "end": 6.594
+  },
+  {
+   "text": "Two",
+   "start": 6.745,
+   "end": 6.954
+  },
+  {
+   "text": "years",
+   "start": 7.012,
+   "end": 7.221
+  },
+  {
+   "text": "of",
+   "start": 7.256,
+   "end": 7.314
+  },
+  {
+   "text": "that",
+   "start": 7.361,
+   "end": 7.558
+  },
+  {
+   "text": "is",
+   "start": 7.628,
+   "end": 7.744
+  },
+  {
+   "text": "almost",
+   "start": 7.79,
+   "end": 8.057
+  },
+  {
+   "text": "nineteen",
+   "start": 8.173,
+   "end": 8.591
+  },
+  {
+   "text": "thousand.",
+   "start": 8.649,
+   "end": 9.183
+  },
+  {
+   "text": "Keep",
+   "start": 9.358,
+   "end": 9.601
+  },
+  {
+   "text": "paying",
+   "start": 9.683,
+   "end": 9.961
+  },
+  {
+   "text": "yourself",
+   "start": 10.008,
+   "end": 10.403
+  },
+  {
+   "text": "and",
+   "start": 10.472,
+   "end": 10.612
+  },
+  {
+   "text": "follow",
+   "start": 10.704,
+   "end": 11.006
+  },
+  {
+   "text": "for",
+   "start": 11.064,
+   "end": 11.192
+  },
+  {
+   "text": "more.",
+   "start": 11.25,
+   "end": 11.61
+  }
+ ]
+}

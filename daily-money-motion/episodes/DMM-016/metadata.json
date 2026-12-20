@@ -1,0 +1,40 @@
+{
+  "episode": "DMM-016",
+  "date": "2026-12-20",
+  "composition": "DMM016",
+  "pillar": "money-discipline",
+  "engine": "B-narrated",
+  "reference_ids": [],
+  "hook": "THE $787 CAR PAYMENT",
+  "hook_pattern": "big verified everyday number + object on frame 0 (cash cart to LENDER)",
+  "layout": "rail-track-switch-lender-to-you",
+  "metaphor": "a mine-cart of cash rolls each month along a rail track to a LENDER building; a PAID OFF stamp hits, a lever flips the track switch and the same $787 cart now rolls into a YOU vault that fills for 24 months to $18,888",
+  "final_render": "video/renders/daily/DMM-016/DMM-016_v01.mp4",
+  "cover": "daily-money-motion/episodes/DMM-016/cover.png",
+  "narration": {
+    "voice_name": "Stack voice ",
+    "voice_id": "xwJCF4OpyrvnHPQlIyZD",
+    "model_id": "eleven_multilingual_v2",
+    "cache_key": "4916af9e1e2bd30078b7",
+    "file": "video/public/daily/voice/DMM-016/voice.mp3",
+    "duration_sec": 11.61,
+    "offset_sec": 0.2,
+    "script": "The average new car payment is seven eighty-seven. Every single month. When the loan is paid off don't stop. Pay yourself instead. Two years of that is almost nineteen thousand. Keep paying yourself and follow for more."
+  },
+  "cta": {
+    "spoken": "Keep paying yourself and follow for more.",
+    "on_screen": "FOLLOW STACK WITH GIO \u00b7 SEND THIS TO SOMEONE WITH A CAR LOAN"
+  },
+  "sources": [
+    "Edmunds press release 'New-Car Financing Records Pile Up in Q3 as Buyers Borrow More and Stretch Loans Longer' (Oct 2026): average monthly payment on financed new-vehicle purchases Q3 2026 = $787 (Q2 2026 $777, Q3 2025 $756); amount financed $44,664"
+  ],
+  "disclosures": [
+    "Source footnote 0-15 s",
+    "EXAMPLE keep paying $787 to yourself for 24 months, no interest",
+    "Not advice"
+  ],
+  "audio": "voice + subtle SFX, no music (creator adds music per platform)",
+  "sfx_track": "public/daily/audio/dmm016-sfx-v01.wav",
+  "publishing": "OFF",
+  "cover_frame": 420
+}

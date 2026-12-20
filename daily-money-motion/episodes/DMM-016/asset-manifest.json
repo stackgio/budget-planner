@@ -1,0 +1,12 @@
+{
+  "episode": "DMM-016",
+  "assets": [
+    {"asset": "video/public/daily/voice/DMM-016/voice.mp3", "type": "narration", "source": "ElevenLabs TTS (eleven_multilingual_v2), the creator's own saved voice 'Stack voice ' (xwJCF4OpyrvnHPQlIyZD), generated 2026-12-20; cache key 4916af9e1e2bd30078b7. No voice was created or cloned.", "license": "Governed by the creator's ElevenLabs plan. CONFIRM the plan allows commercial use before posting.", "verified": false},
+    {"asset": "video/public/daily/audio/dmm016-sfx-v01.wav", "type": "sfx only (no music)", "source": "Synthesized by video/scripts/daily/make_dmm016_sfx.py from the episode timing", "license": "Original work owned by Stack With Gio", "verified": true},
+    {"asset": "@fontsource/inter", "type": "font", "license": "SIL Open Font License 1.1", "verified": true},
+    {"asset": "Rails, cart, lever, lender building, vault, captions", "type": "vector/motion", "source": "Drawn in code (video/src/daily/episodes/dmm016/Episode.tsx)", "license": "Original", "verified": true},
+    {"asset": "Statistic: average new-vehicle monthly payment Q3 2026 = $787", "type": "data", "source": "Edmunds, https://www.edmunds.com/press/new-car-financing-records-pile-up-in-q3-as-buyers-borrow-more-and-stretch-loans-longer-according-to-edmunds.html", "license": "Cited on screen as a source; numbers only", "verified": true}
+  ],
+  "music": "none (creator adds music per platform)",
+  "third_party_footage": "none"
+}

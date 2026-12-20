@@ -635,6 +635,39 @@
       "engine": "B-narrated",
       "clarity_score": 9,
       "qc_score": 9
+    },
+    {
+      "id": "DMM-016",
+      "date": "2026-12-20",
+      "composition": "DMM016",
+      "pillar": "money-discipline",
+      "topic": "Edmunds Q3 2026: average new-vehicle monthly payment $787; when the loan is paid off keep paying yourself (EXAMPLE 24 months x $787 = $18,888)",
+      "status": "READY_FOR_REVIEW",
+      "history": [
+        {
+          "at": "2026-12-20T09:49:15.013Z",
+          "status": "RESEARCHING"
+        },
+        {
+          "at": "2026-12-20T09:56:02.888Z",
+          "status": "READY_FOR_REVIEW",
+          "note": "auto-QC 0 FAIL (0 WARN), score 9.04, clarity 9.5"
+        }
+      ],
+      "published": [],
+      "hook": "THE $787 CAR PAYMENT",
+      "layout": "rail-track-switch-lender-to-you",
+      "metaphor": "a mine-cart of cash rolls each month along a rail track to a LENDER building; a PAID OFF stamp hits, a lever flips the track switch and the same $787 cart now rolls into a YOU vault that fills for 24 months to $18,888",
+      "visual_tags": [
+        "rail-track",
+        "track-switch",
+        "money-cart",
+        "lever",
+        "vault"
+      ],
+      "engine": "B-narrated",
+      "clarity_score": 9.5,
+      "qc_score": 9.04
     }
   ]
 }

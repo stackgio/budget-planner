@@ -16,6 +16,7 @@ import {DMM012} from './episodes/dmm012/Episode';
 import {DMM013} from './episodes/dmm013/Episode';
 import {DMM014} from './episodes/dmm014/Episode';
 import {DMM015} from './episodes/dmm015/Episode';
+import {DMM016} from './episodes/dmm016/Episode';
 // @dmm-imports (add new episode imports above this line)
 
 /**
@@ -39,6 +40,7 @@ export const DailyCompositions: React.FC = () => (
 		<Composition id="DMM013" component={DMM013} width={dmm.width} height={dmm.height} fps={dmm.fps} durationInFrames={dmm.durationInFrames} defaultProps={{showSafeZones: false, audio: true}} />
 		<Composition id="DMM014" component={DMM014} width={dmm.width} height={dmm.height} fps={dmm.fps} durationInFrames={dmm.durationInFrames} defaultProps={{showSafeZones: false, audio: true}} />
 		<Composition id="DMM015" component={DMM015} width={dmm.width} height={dmm.height} fps={dmm.fps} durationInFrames={dmm.durationInFrames} defaultProps={{showSafeZones: false, audio: true}} />
+		<Composition id="DMM016" component={DMM016} width={dmm.width} height={dmm.height} fps={dmm.fps} durationInFrames={dmm.durationInFrames} defaultProps={{showSafeZones: false, audio: true}} />
 		{/* @dmm-compositions (add new episodes above this line) */}
 	</>
 );
