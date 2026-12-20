@@ -79,13 +79,13 @@ $('fights').innerHTML = F.map((f,i)=>`
     <div class="rowtop"><div><span class="tick">${f.t}</span><span class="tag">${f.kind||'ETF'} · USD</span>${i===winIdx?'<span class="crown" id="crown">WINNER</span>':''}</div>
     <div class="val" id="v${i}"></div></div>
     <div class="track"><div class="bar" id="b${i}" style="background:${col(i)}"></div></div>
-    <div class="stats" id="s${i}"><b>${f.cagr.toFixed(1)}%</b> a year · <b>${f.final>=D.amount?'+':''}${Math.round((f.final/D.amount-1)*100)}%</b> total · worst drop <b>−${f.dd.toFixed(1)}%</b></div>
+    <div class="stats" id="s${i}"><b>${f.cagr.toFixed(1)}%</b> a year · <b>${f.final>=D.amount?'+':''}${Math.round((f.final/D.amount-1)*100)}%</b> total · ${f.dd<0.05?'<b>never dropped</b>':`worst drop <b>−${f.dd.toFixed(1)}%</b>`}</div>
   </div>`).join('');
 const dfmt = d => d.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
 $('foot').innerHTML = `${D.dividends===false?'Price only.':'Dividends reinvested.'} Buy at close ${dfmt(sd)}, valued at close ${dfmt(ed)}.<br>Source: ${D.source}. Not financial advice.`;
 
 // chart scaffold
-const CW=864, CH=380, pl=78, pr=110, pt=20, pb=44;
+const CW=864, CH=380, pl=78, pt=20, pb=44, pr=Math.max(110, 34+20*Math.max(...F.map(f=>f.t.length)));
 const allV = F.flatMap(f=>f.series), dMax = Math.max(...allV), dMin = Math.min(...allV);
 const niceStep = m => { const raw=m/5, p=Math.pow(10,Math.floor(Math.log10(raw))); return [1,2,2.5,5,10].map(k=>k*p).find(s=>s>=raw); };
 // start the axis at $0 unless the data sits high above it (close races), then zoom in
