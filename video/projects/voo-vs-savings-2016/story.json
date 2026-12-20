@@ -1,0 +1,60 @@
+{
+ "durationSec": 23,
+ "background": "white",
+ "colorMode": "series",
+ "dynamicY": true,
+ "yScale": "linear",
+ "hook": {
+  "kicker": "POV: IT'S JAN 2016",
+  "lines": [
+   "You have $10,000.",
+   "S&P 500 or",
+   "savings account?"
+  ],
+  "highlight": "$10,000"
+ },
+ "counterLabel": "Your $10,000",
+ "events": [
+  {
+   "date": "2020-03-23",
+   "seriesId": "VOO",
+   "title": "COVID crash",
+   "subtitle": "Your VOO fell to {VOO@2020-03-23.value:money}",
+   "tone": "down",
+   "zoom": 1.0,
+   "holdSec": 1.1,
+   "slowdown": 3,
+   "windowDays": 45
+  }
+ ],
+ "result": {
+  "kicker": "DEC 2026",
+  "headline": "{VOO.multiple:x} your money",
+  "headlineTone": "up",
+  "subline": "Savings earned just {SAVINGS.gain:money} in {SAVINGS.years:int} years",
+  "stats": [
+   {
+    "label": "S&P 500 (VOO)",
+    "value": "{VOO.total_return_pct:pct}",
+    "tone": "up"
+   },
+   {
+    "label": "Bank savings",
+    "value": "{SAVINGS.total_return_pct:pct}",
+    "tone": "neutral"
+   },
+   {
+    "label": "VOO per year",
+    "value": "{VOO.cagr_pct:pct}",
+    "tone": "up"
+   },
+   {
+    "label": "Savings per year",
+    "value": "{SAVINGS.cagr_pct:pct}",
+    "tone": "neutral"
+   }
+  ]
+ },
+ "question": "Where's your $10,000 sitting right now?",
+ "footnote": "Data: Yahoo Finance (VOO, dividends reinvested, daily closes); FDIC national avg savings APY via FRED. Hypothetical, not financial advice."
+}

@@ -12,7 +12,7 @@ scenario.json:
   "initial": 0,                   # dca optional starting lump
   "start": "2016-01-04",          # first trading day on/after this date is used
   "end": "2026-10-23",            # last trading day on/before this date is used
-  "dividends": "none" | "reinvest" | "cash",
+  "dividends": "none" | "reinvest" | "cash",   # an asset may override it with its own "dividends"
   "inflation": false | true,      # adds CPI-matched baseline + real return (needs "cpi")
   "cpi": "data/CPI.json"
 }
@@ -180,6 +180,8 @@ def main():
 
     out = {"scenario": scen, "series": [], "facts": {}, "assumptions": [], "sources": [], "checks": []}
     for a, px in zip(scen["assets"], pxs):
+        scen_all = scen
+        scen = dict(scen_all, dividends=a.get("dividends", scen_all.get("dividends", "none")))
         vals, contr, shares, cash, buys = simulate(px, scen, dates)
         f = facts_for(px, scen, dates, vals, contr, shares, cash, buys)
         # --- independent cross-checks
@@ -236,6 +238,15 @@ def main():
                 out["assumptions"].append(f"{px['ticker']} splits inside the period handled via split-adjusted prices: {sp}.")
         for w in px.get("warnings", []):
             out["checks"].append(f"{px['ticker']} data warning: {w}")
+        if px.get("kind") == "savings":
+            out["assumptions"].append(
+                f"{px['ticker']}: savings account earning the national average savings APY each month "
+                "(interest accrued daily and kept in the account); no deposits or withdrawals after the start."
+            )
+        elif "dividends" in a:
+            out["assumptions"].append(f"{px['ticker']}: " + {"none": "price return only.", "reinvest": "dividends reinvested at the ex-date close.",
+                                                             "cash": "dividends kept as cash."}[a["dividends"]])
+        scen = scen_all
 
     divtxt = {"none": "Dividends not included (price return only).",
               "reinvest": "Dividends reinvested at the ex-date close.",

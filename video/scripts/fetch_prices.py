@@ -11,6 +11,11 @@ Usage:
          multiple files are merged, e.g. when the history was requested in chunks)
   fetch_prices.py cpi    --out data/CPI.json                          (FRED CPIAUCSL, monthly)
   fetch_prices.py cpi-csv --file CPIAUCSL.csv --out data/CPI.json
+  fetch_prices.py savings SAVINGS --file data/SAVINGS_RATES.csv --calendar data/VOO.json --out data/SAVINGS.json
+        (savings-account balance index built from published monthly APYs, e.g. the FDIC
+         national average savings rate from FRED: SAVNRNJ to 2021-03, SNDR from 2021-04.
+         CSV columns: month (YYYY-MM), apy_pct [, series]. Interest accrues daily at
+         (1+APY)^(1/365) per calendar day; rows land on the --calendar ticker's trading days.)
 
 Output schema (prices):
   {ticker, source, sourceUrl, retrievedAt, closeBasis, adjcloseBasis,
@@ -214,6 +219,52 @@ def import_csv(path, source, close_basis):
             "rows": rows, "dividends": [], "splits": []}
 
 
+def build_savings(a):
+    """Savings balance index from monthly APYs. Nothing is estimated: every day's rate is a
+    published monthly figure; months after the last published one carry it forward (warned)."""
+    rates, series = {}, set()
+    with open(a.file[0], newline="", encoding="utf-8-sig") as f:
+        for r in csv.DictReader(f):
+            rates[r["month"][:7]] = float(r["apy_pct"]) / 100
+            if r.get("series"):
+                series.add(r["series"])
+    cal = json.load(open(a.calendar))
+    days = [r["date"] for r in cal["rows"] if (not a.start or r["date"] >= a.start) and r["date"] <= a.end]
+    months = sorted(rates)
+    warnings, carried = [], set()
+    def apy(d):
+        m = d.strftime("%Y-%m")
+        if m in rates:
+            return rates[m]
+        prior = [x for x in months if x <= m]
+        if not prior:
+            raise SystemExit(f"no published rate on or before {m}")
+        carried.add(m)
+        return rates[prior[-1]]
+    rows, idx = [], 100.0
+    prev = dt.date.fromisoformat(days[0])
+    rows.append({"date": days[0], "close": idx, "apy_pct": apy(prev) * 100})
+    for ds in days[1:]:
+        d = dt.date.fromisoformat(ds)
+        cur = prev
+        while cur < d:
+            cur += dt.timedelta(days=1)
+            idx *= (1 + apy(cur)) ** (1 / 365)
+        rows.append({"date": ds, "close": idx, "apy_pct": apy(d) * 100})
+        prev = d
+    if carried:
+        warnings.append(f"no published rate for {', '.join(sorted(carried))}: last published APY ({months[-1]}) carried forward")
+    return {
+        "ticker": (a.ticker or "SAVINGS").upper(), "kind": "savings",
+        "source": a.source if a.source != "User-supplied CSV" else "FDIC national average savings rate via FRED (" + ", ".join(sorted(series)) + ")",
+        "sourceUrl": "https://fred.stlouisfed.org/series/SNDR",
+        "retrievedAt": now_iso(),
+        "closeBasis": "savings balance index (start = 100), interest accrued daily from the published monthly APY",
+        "adjcloseBasis": None,
+        "rows": rows, "dividends": [], "splits": [], "warnings": warnings,
+    }
+
+
 def validate(out):
     w = []
     rows = out["rows"]
@@ -240,15 +291,26 @@ def validate(out):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("provider", choices=["yahoo", "stooq", "auto", "csv", "firecrawl", "cpi", "cpi-csv"])
+    ap.add_argument("provider", choices=["yahoo", "stooq", "auto", "csv", "firecrawl", "cpi", "cpi-csv", "savings"])
     ap.add_argument("ticker", nargs="?")
     ap.add_argument("--start")
     ap.add_argument("--end", default=dt.date.today().isoformat())
     ap.add_argument("--file", action="append")
     ap.add_argument("--source", default="User-supplied CSV")
     ap.add_argument("--close-basis", default="split-adjusted daily close (as stated by source)")
+    ap.add_argument("--calendar", help="price file whose trading days the savings index uses")
     ap.add_argument("--out", required=True)
     a = ap.parse_args()
+
+    if a.provider == "savings":
+        out = build_savings(a)
+        os.makedirs(os.path.dirname(os.path.abspath(a.out)), exist_ok=True)
+        json.dump(out, open(a.out, "w"), indent=1)
+        r = out["rows"]
+        print(f"{out['ticker']}: {len(r)} rows {r[0]['date']}..{r[-1]['date']} index {r[0]['close']:.4f} -> {r[-1]['close']:.4f} -> {a.out}")
+        for w in out["warnings"]:
+            print("  WARNING:", w)
+        return
 
     if a.provider in ("cpi", "cpi-csv"):
         if a.provider == "cpi":
