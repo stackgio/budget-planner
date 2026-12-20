@@ -1,1 +1,3 @@
 trial,platform,checkin,checked_at,age_hours,views_or_plays,shares,saves,followers,avg_watch_s,skip_rate,notes
+0,ig,24h (late),2026-12-20T16:25Z,41,2100,21,17,,9.0,0.557,"reach 1650; likes 23; comments 0. shares/1K 10.0 (median 5.2, p75 8.0, p90 11.3); saves/1K 8.1 (median 12.4); avg watch 9.0s of 29.1s; skip 0.557 vs 0.572 median"
+0,fb,24h (late),2026-12-20T16:25Z,41,1875,0,,3,7.3,,"followers/1K 1.6 (median 2.77); avg watch 7.3s = 25% of 29.1s (median 27%)"

@@ -74,3 +74,37 @@ anything not observed is "not verified". Outlier = views ÷ creator's median in 
 ### 2026-12-19 · deprioritized
 - grahamstephan (TikTok): latest post April 2026, so the account is inactive there. Skip unless it returns.
 - calltoleap (TikTok): ~1.8K median, posts are CTA funnels ("comment INVEST"), and nothing broke out in the last 30 days. Low research value.
+
+## 2026-12-20 research pass (Firecrawl scrapecreators TikTok, 3 credits)
+Medians use the Dec 2026 posts in the same pull (pinned 2025 videos excluded).
+
+### mikeycaloca: grocery haul (lifestyle money) · 2026-12-14
+- Link: https://www.tiktok.com/@mikeycaloca/video/7719313003522395406
+- Metrics (scrapecreators, pulled 2026-12-20): 309,918 plays · 25,276 likes · 1,233 shares · 6,178 saves · 281 comments · ~87 s
+- Outlier: 15.7× (pull median ~19.7K over 8 Dec posts)
+- Format: talking-to-camera grocery haul, prices shown. Caption: "Haven't done a grocery haul in a minute so here ya go". Hook/first frame not verified.
+- Why it likely worked: everyday prices people compare to their own (relatable + saveable: 19.9 saves/1K).
+- Lesson for SWG: concrete everyday price tags work. Faceless version: "what $X of groceries actually buys / costs in 2026" only with BLS CPI data. Don't copy the haul format.
+
+### mikeycaloca: standout save ratio · 2026-12-12
+- Link: https://www.tiktok.com/@mikeycaloca/video/7718547226208767262
+- Metrics: 24,047 plays · 390 shares · 1,799 saves (74.8 saves/1K, about 4× his next best) · ~101 s
+- Topic not verified (caption: "Sry this one went a little over a minute"). Signal only: the longest video in the pull had the best save rate.
+
+### mikeycaloca: "Townhome or condo??" · 2026-12-15
+- https://www.tiktok.com/@mikeycaloca/video/7719622191075036429 · 80,325 plays · 470 saves · 4.1×
+- Lesson: an A-vs-B question in the caption plus a real decision draws people in. This matches Gio's FB result that battle formats work.
+
+### anissaayla: lifestyle vs investing split (pattern, not single video)
+- Dec 15–19 pull, median ~9.4K. First-apartment/grocery vlogs (~72–78 s): 12K–37.6K plays (best: https://www.tiktok.com/@anissaayla/video/7721144598050917645, 37,610 plays, 4.0×).
+- Short (~11–13 s) #stockmarket / #moneytok clips: 1.7K–6.7K (0.2–0.7×).
+- Lesson: for this audience, a "life situation" frame beats a bare investing clip. Wrap the investing concept in a real-life moment (first paycheck, first apartment).
+
+### emandalio (cross-posted by anissaayla's feed): "4 hard truths about life" · 2026-12-16
+- https://www.tiktok.com/@emandalio/video/7719698728017349902 · 21,009 plays · 1,722 shares (82 shares/1K) · 589 saves
+- A share outlier rather than a views outlier: list-of-truths content gets sent to friends. Already flagged that motivation-only content underperforms on Gio's IG. Possible test: a numbered "money truths", each backed by a sourced number.
+
+### networthandchill: timely macro explainer · 2026-12-16
+- https://www.tiktok.com/@networthandchill/video/7719916284988771597 · 7,235 plays · 17.8× (median ~407; low absolute reach)
+- Caption: explains what the unemployment rate is (podcast clip). Car-leasing (2,703, 6.6×) and car-buying (2,950, 7.2×) clips also beat their generic tips (~300).
+- Lesson: "what this number in the news actually means" beats generic money tips. Matches the Humphrey timely-news pattern (2026-12-18). The creator's overall reach is low, so deprioritize them.

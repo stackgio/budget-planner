@@ -5,14 +5,14 @@ Median = median plays of the same pull. Update "last pulled" each time.
 
 | Handle (TikTok) | Niche | Why watch | Typical recent plays | Last pulled |
 |---|---|---|---|---|
-| anissaayla | personal finance / young-adult money | seed creator; first-apartment + renting series | ~10–20K (Dec 2026 pull) | 2026-12-17 |
+| anissaayla | personal finance / young-adult money | seed creator; first-apartment + renting series | ~9.4K median; vlogs 12–38K, investing clips 2–7K | 2026-12-20 |
 | emandalio | personal finance, ETFs, money habits | seed creator; ETF lists, "hard truths", milestone videos | ~4–8K recent; evergreen hits 180K | 2026-12-17 |
-| mikeycaloca | home-buying journey / lifestyle money | seed creator; daily-series format, relatable spending | ~10–60K | 2026-12-17 |
+| mikeycaloca | home-buying journey / lifestyle money | seed creator; daily-series format, relatable spending | ~19.7K median, outliers to 310K | 2026-12-20 |
 
 | humphreytalks | personal finance explainers | timely money-news explainers, would/wouldn't verdicts | ~66K median (Dec 2026) | 2026-12-18 |
 | yourrichbff | personal finance (Vivian Tu) | hidden-money reveals; massive share/save outliers | ~11K median, outliers to 1M | 2026-12-18 |
 | herfirst100k | personal finance (Tori Dunlap) | low recent reach; deprioritize | ~5K | 2026-12-18 |
-| networthandchill | finance podcast clips | surfaced in pull; not yet assessed | — | — |
+| networthandchill | finance podcast clips | macro/news explainers outperform; low reach, deprioritize | ~400 | 2026-12-20 |
 
 | kurzgesagt (IG) | science explainer (outside finance) | data-to-character and myth-vs-nuance animated formats | ~246K median | 2026-12-19 |
 | grahamstephan | finance | inactive on TikTok since Apr 2026: skip | — | 2026-12-19 |
