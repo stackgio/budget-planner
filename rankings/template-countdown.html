@@ -21,6 +21,7 @@ body{background:#1b1b1b;display:flex;justify-content:center;font-family:Inter,sy
 .q{position:absolute;left:122px;top:12px;width:112px;height:64px;border:3px dashed #5A606B;border-radius:12px;color:#8A919C;display:flex;align-items:center;justify-content:center;font-family:Anton;font-size:38px}
 .amt{position:absolute;left:286px;top:0;bottom:0;display:flex;align-items:center;font-weight:900;font-size:40px;color:#fff;letter-spacing:-.5px;opacity:0;white-space:nowrap}
 .amt i{font-style:normal;font-weight:700;font-size:25px;color:#A9AFB9;letter-spacing:0;margin-left:18px}
+.amt.plain i{margin-left:0;font-weight:800;font-size:38px;color:#fff;letter-spacing:-.5px}   /* no $ value: the reason is the row */
 .card{position:absolute;left:0;top:0;width:600px;height:360px;border-radius:44px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;opacity:0;transform-origin:0 0}
 .card b{font-family:Anton;font-weight:400;font-size:190px;line-height:1;letter-spacing:3px}
 .card span{font-weight:800;font-size:36px;margin-top:10px;white-space:nowrap}
@@ -58,7 +59,7 @@ window.CUES = [['whoosh',.05,.35]].concat(...items.map(it => [['whoosh-soft',Mat
 $('title').innerHTML = esc(S.title) + (S.subtitle ? `<small>${esc(S.subtitle)}</small>` : '');
 $('foot').textContent = S.footer;
 $('board').innerHTML = COL.map((c,r) => `<div class="row" style="top:${r*RH}px"><div class="flash" id="fl${r+1}" style="background:${c}"></div><div class="lab" style="background:${c}">${r+1}</div>${r?'':'<div class="q" id="q">?</div>'}</div>`).join('')
-  + items.map(it => it.gone ? '' : `<div class="amt" id="a${it.i}" style="top:${(it.tier-1)*RH}px;height:${RH}px"><span></span><i>${esc(it.note||'')}</i></div>`).join('');
+  + items.map(it => it.gone ? '' : `<div class="amt${it.value?'':' plain'}" id="a${it.i}" style="top:${(it.tier-1)*RH}px;height:${RH}px"><span></span><i>${esc(it.note||'')}</i></div>`).join('');
 $('cards').innerHTML = items.map(it => `<div class="card" id="c${it.i}" style="background:${it.color}"><b>${esc(it.name)}</b><span id="s${it.i}">${esc(it.sub||'')}</span></div>`).join('');
 
 // ---- Marcus: poses from the spec, mouth from the word timings
@@ -101,7 +102,7 @@ function render(t){
     const c = $('c'+it.i), a = $('a'+it.i);
     const born = it.i===0 ? 1 : seg(t, it.pop-.1, it.pop+.22);
     if (a) { const p = seg(t, it.land+FLY, it.land+FLY+.8); a.style.opacity = p?1:0;
-      a.firstChild.textContent = `$10K → ${money(mix(10000,it.value,eOut(p)))}`; }
+      if (it.value) a.firstChild.textContent = `$10K → ${money(mix(10000,it.value,eOut(p)))}`; }
     if (!born || (it.gone && t > it.gone+.6)) { c.style.opacity = 0; return; }
     c.style.opacity = 1; c.style.zIndex = t < it.land+FLY+.1 || it.gone ? 9 : 1;
     // big card, centred on the board -> small chip in its row
