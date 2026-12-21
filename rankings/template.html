@@ -17,7 +17,7 @@ body{display:flex;justify-content:center;font-family:Inter,system-ui,sans-serif;
 .brand{position:absolute;top:92px;left:0;right:0;text-align:center;font-weight:800;letter-spacing:.18em;font-size:26px;color:var(--muted)}
 .title{position:absolute;top:142px;left:60px;right:60px;display:flex;justify-content:center}
 .pill{background:var(--ink);color:#fff;border-radius:26px;padding:22px 38px 24px;text-align:center;font-family:Anton,Impact,sans-serif;font-size:64px;line-height:1.08;letter-spacing:.5px;text-transform:uppercase;max-width:960px}
-.pill .tl{color:#7CE0A3}
+.pill .tl{color:#7CE0A3;white-space:nowrap}
 /* spotlight */
 .spot{position:absolute;top:350px;left:110px;right:110px;height:380px;background:var(--card);border-radius:40px;box-shadow:0 2px 0 rgba(0,0,0,.04),0 24px 60px -34px rgba(0,0,0,.35);overflow:hidden}
 .item{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 40px;opacity:0}
@@ -110,7 +110,7 @@ W.forEach((w,k) => {
   if (brk) { chunks.push(cur); cur = []; }
 });
 chunks.forEach((c,k) => { c.s = c[0].s; c.e = Math.min(c[c.length-1].e + 0.35, (chunks[k+1]||[{s:1e9}])[0].s); });
-const clean = w => w.replace(/[.,!?;:"]+$/,'').replace(/^"/,'');
+const clean = w => w.replace(/[.,!?;:"]+$/,'').replace(/^"/,'').replace(/^(?:[A-Z]-)+[A-Z]$/, m => m.replace(/-/g,'')); // spelled-out tickers: V-O-O -> VOO
 let lastChunk = -1;
 function caption(t){
   let k = -1;
@@ -227,7 +227,7 @@ function render(t){
   const sItem = items.find(it=>it.tier==='S');
   const mys = $('mys');
   if (mys) { const gone = sItem ? seg(t, sItem.land+0.2, sItem.land+0.45) : 1;
-    mys.style.opacity = (t>1 ? 1 : seg(t,.6,1)) * (1-gone);
+    mys.style.opacity = 1-gone;
     mys.style.transform = `scale(${1+0.06*Math.sin(t*4)})`; }
 
   // outro CTA

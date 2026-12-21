@@ -1,0 +1,129 @@
+{
+ "title": "Beginner ETFs: what $10K turned into in 10 years",
+ "voice": {
+  "id": "xwJCF4OpyrvnHPQlIyZD",
+  "model": "eleven_multilingual_v2",
+  "speed": 1.05
+ },
+ "intro": "Ranking beginner ETFs, and what ten thousand dollars turned into. The biggest winner is not number one.",
+ "hook": "$10K, 10 years. <b>Which one wins?</b>",
+ "items": [
+  {
+   "name": "SCHD",
+   "short": "SCHD",
+   "icon": "💸",
+   "tier": "D",
+   "stat": "$10K → $32,643",
+   "sub": "Dividends reinvested · 10 years",
+   "say": "S-C-H-D. D tier. Everybody loves the dividends. But ten grand became about thirty-two six. The plain S and P 500 made you five thousand more."
+  },
+  {
+   "name": "ARKK",
+   "short": "ARKK",
+   "icon": "🚀",
+   "tier": "F",
+   "stat": "$10K → $39,796",
+   "sub": "Fell 81% · Feb 2021 → Dec 2022",
+   "say": "ARK Innovation. F tier. It actually beat the S and P. But first, it fell eighty-one percent. Be honest, you would've sold."
+  },
+  {
+   "name": "BND",
+   "short": "BND",
+   "icon": "🛟",
+   "tier": "F",
+   "stat": "$10K → $11,954",
+   "sub": "Total U.S. bond market · 10 years",
+   "say": "B-N-D, the bond fund. F tier. Ten years of waiting, and you made less than two thousand dollars."
+  },
+  {
+   "name": "VXUS",
+   "short": "VXUS",
+   "icon": "🌍",
+   "tier": "D",
+   "stat": "$10K → $22,828",
+   "sub": "Total international · zero U.S. stocks",
+   "say": "V-X-U-S. D tier. Stocks from all over, just none from America. You doubled your money, but it's a side dish, not the meal."
+  },
+  {
+   "name": "VGT",
+   "short": "VGT",
+   "icon": "💻",
+   "tier": "C",
+   "stat": "$10K → $76,900",
+   "sub": "Most money here · all one sector",
+   "say": "V-G-T. C tier. Yep, the biggest winner. Almost seventy-seven thousand dollars. But it's all tech, and one sector is not a starter portfolio."
+  },
+  {
+   "name": "QQQ",
+   "short": "QQQ",
+   "icon": "⚡",
+   "tier": "B",
+   "stat": "$10K → $60,228",
+   "sub": "Fell 35% · Dec 2021 → Nov 2022",
+   "say": "Q-Q-Q. B tier. Sixty thousand dollars. Great second fund, if you can watch it drop thirty-five percent and do nothing."
+  },
+  {
+   "name": "VTI",
+   "short": "VTI",
+   "icon": "🧺",
+   "tier": "A",
+   "stat": "$10K → $36,027",
+   "sub": "The total U.S. stock market",
+   "say": "V-T-I. A tier. The whole U.S. market in one fund. Thirty-six thousand dollars, and nothing to pick."
+  },
+  {
+   "name": "VOO",
+   "short": "VOO",
+   "icon": "👑",
+   "tier": "S",
+   "stat": "$10K → $37,905",
+   "sub": "S&P 500 · 0.03% fee = $3 a year on $10K",
+   "say": "V-O-O. S tier. Five hundred big American companies. Almost thirty-eight thousand dollars, for a fee of three bucks a year per ten grand. Buy it, automate it, leave it alone."
+  }
+ ],
+ "outro": "Which one would you move? Tell me in the comments.",
+ "cta": "Which one would you move?",
+ "footer": "Dec 19, 2016 → Dec 18, 2026, dividends reinvested, before taxes. Data: Yahoo Finance, Vanguard. Past returns don't predict future results. Not financial advice.",
+ "facts": [
+  {
+   "claim": "SCHD: $10,000 → $32,643 (12.56%/yr); worst drop 33.4% 2020-01-23 → 2020-03-23",
+   "source": "Yahoo Finance adjusted close, 2016-12-19 → 2026-12-18 (returns.json)"
+  },
+  {
+   "claim": "ARKK: $10,000 → $39,796 (14.82%/yr); worst drop 80.9% 2021-02-12 → 2022-12-28",
+   "source": "Yahoo Finance adjusted close, 2016-12-19 → 2026-12-18 (returns.json)"
+  },
+  {
+   "claim": "BND: $10,000 → $11,954 (1.8%/yr); worst drop 18.6% 2020-08-06 → 2022-10-20",
+   "source": "Yahoo Finance adjusted close, 2016-12-19 → 2026-12-18 (returns.json)"
+  },
+  {
+   "claim": "VXUS: $10,000 → $22,828 (8.61%/yr); worst drop 36.0% 2018-01-26 → 2020-03-23",
+   "source": "Yahoo Finance adjusted close, 2016-12-19 → 2026-12-18 (returns.json)"
+  },
+  {
+   "claim": "VGT: $10,000 → $76,900 (22.64%/yr); worst drop 35.1% 2021-12-27 → 2022-10-14",
+   "source": "Yahoo Finance adjusted close, 2016-12-19 → 2026-12-18 (returns.json)"
+  },
+  {
+   "claim": "QQQ: $10,000 → $60,228 (19.67%/yr); worst drop 35.1% 2021-12-27 → 2022-11-03",
+   "source": "Yahoo Finance adjusted close, 2016-12-19 → 2026-12-18 (returns.json)"
+  },
+  {
+   "claim": "VTI: $10,000 → $36,027 (13.68%/yr); worst drop 35.0% 2020-02-19 → 2020-03-23",
+   "source": "Yahoo Finance adjusted close, 2016-12-19 → 2026-12-18 (returns.json)"
+  },
+  {
+   "claim": "VOO: $10,000 → $37,905 (14.26%/yr); worst drop 34.0% 2020-02-19 → 2020-03-23",
+   "source": "Yahoo Finance adjusted close, 2016-12-19 → 2026-12-18 (returns.json)"
+  },
+  {
+   "claim": "VOO minus SCHD = $5,262",
+   "source": "computed from returns.json"
+  },
+  {
+   "claim": "VOO expense ratio 0.03% = $3/yr per $10,000",
+   "source": "Vanguard VOO profile page, fetched 2026-12-21 (0.03% as of 04/28/2026); its 12/18/2026 market price $670.70 matches the Yahoo close"
+  }
+ ]
+}

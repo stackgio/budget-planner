@@ -1,0 +1,88 @@
+{
+ "source": "Yahoo Finance daily adjusted close (dividends reinvested) via Firecrawl",
+ "start": "2016-12-19",
+ "end": "2026-12-18",
+ "amount": 10000,
+ "etfs": [
+  {
+   "sym": "SCHD",
+   "first": 10.473765,
+   "last": 34.19,
+   "value_10k": 32643.47,
+   "cagr_pct": 12.56,
+   "worst_drop_pct": 33.367,
+   "peak": "2020-01-23",
+   "trough": "2020-03-23"
+  },
+  {
+   "sym": "ARKK",
+   "first": 19.273153,
+   "last": 76.7,
+   "value_10k": 39796.29,
+   "cagr_pct": 14.82,
+   "worst_drop_pct": 80.914,
+   "peak": "2021-02-12",
+   "trough": "2022-12-28"
+  },
+  {
+   "sym": "BND",
+   "first": 59.28568,
+   "last": 70.87,
+   "value_10k": 11953.98,
+   "cagr_pct": 1.8,
+   "worst_drop_pct": 18.582,
+   "peak": "2020-08-06",
+   "trough": "2022-10-20"
+  },
+  {
+   "sym": "VXUS",
+   "first": 33.69537,
+   "last": 76.92,
+   "value_10k": 22828.06,
+   "cagr_pct": 8.61,
+   "worst_drop_pct": 35.972,
+   "peak": "2018-01-26",
+   "trough": "2020-03-23"
+  },
+  {
+   "sym": "VGT",
+   "first": 14.181991,
+   "last": 109.06,
+   "value_10k": 76900.34,
+   "cagr_pct": 22.64,
+   "worst_drop_pct": 35.074,
+   "peak": "2021-12-27",
+   "trough": "2022-10-14"
+  },
+  {
+   "sym": "QQQ",
+   "first": 112.55603,
+   "last": 677.9,
+   "value_10k": 60227.78,
+   "cagr_pct": 19.67,
+   "worst_drop_pct": 35.119,
+   "peak": "2021-12-27",
+   "trough": "2022-11-03"
+  },
+  {
+   "sym": "VTI",
+   "first": 99.86901,
+   "last": 359.8,
+   "value_10k": 36027.19,
+   "cagr_pct": 13.68,
+   "worst_drop_pct": 35.0,
+   "peak": "2020-02-19",
+   "trough": "2020-03-23"
+  },
+  {
+   "sym": "VOO",
+   "first": 176.94044,
+   "last": 670.7,
+   "value_10k": 37905.41,
+   "cagr_pct": 14.26,
+   "worst_drop_pct": 33.993,
+   "peak": "2020-02-19",
+   "trough": "2020-03-23"
+  }
+ ]
+}
