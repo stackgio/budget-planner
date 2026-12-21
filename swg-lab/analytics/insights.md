@@ -1,4 +1,24 @@
-# Account insights — 2026-12-17 (Windsor, last 30 days: 39 IG Reels, 38 FB Reels)
+# Account insights — 2026-12-21 update (below), 2026-12-17 baseline
+
+## Week-over-week update — 2026-12-21 (Windsor last 30 days: 36 IG Reels, 35 FB Reels)
+Medians now: IG 1,725 views (unchanged), saves/1K 14.5 (was 12.4), shares/1K 4.8, skip 0.600 (was 0.572 because some low-skip Nov posts rolled off). FB 1,194 plays, 2.82 followers/1K.
+- **The engine still holds on FB.** $1,000 first portfolio (VOO/SCHD/VGT/VXUS): 36.1K plays and 205 followers (5.67/1K, above p75).
+- **On IG that portfolio post is the strongest save signal in the window, not a reach winner:** 952 views but **63 saves/1K** (p90 is 33). People save dollar-split, holding-level posts as a reference.
+- **3 sector ETFs vs VOO:** IG 6.2K, 36 saves/1K, 25 s average watch (the best watch time this month).
+- **Trial #0 (one stock vs one ETF, about 64 h old):** IG 2,246 views (1.3×), shares/1K 9.3 (above p75), saves/1K 9.8 (below median), skip 0.559 (better than median). FB 2,645 plays, but only 4 followers.
+  - Read: a simple explainer gets shared but not saved. It needs a reference element to earn saves.
+- **New weak spots:**
+  - Fractional shares (IG 451, 0.3×; FB 1.5K, 11% watched).
+  - $10K VOO vs savings (IG 633 at under 1 day, 0 saves; FB 2.5K, 2 followers).
+  - Battles are still not converting on IG.
+- **Updated keep / stop / try:**
+  - Keep: holding-level dollar splits.
+  - Stop: battles on IG unless a twist is added.
+  - Try: a reference-style visual inside a demonstration (receipt, list, per-dollar breakdown) to lift saves while keeping the Trial #0 share rate.
+
+---
+
+## Baseline — 2026-12-17 (Windsor, last 30 days: 39 IG Reels, 38 FB Reels)
 
 Medians use posts ≥ 7 days old. IG median 1,723 views; FB median 1,114 plays.
 
