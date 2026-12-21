@@ -7,6 +7,7 @@
 Writes voice.mp3 + timeline.json {duration, words:[{w,s,e}], segments:[{kind,i,s,e}]}.
 Write tickers letter-spaced ("V T I") in `say`; captions and cue phrases use the joined form ("VTI").
 """
+import sys; sys.dont_write_bytecode = True
 import argparse, difflib, hashlib, importlib.util, json, os, pathlib, re, shutil
 
 _s = importlib.util.spec_from_file_location("rv", pathlib.Path(__file__).parent.parent / "rankings/voice.py")
