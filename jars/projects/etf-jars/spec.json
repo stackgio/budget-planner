@@ -1,0 +1,184 @@
+{
+  "title": "Top ETFs, explained in jars",
+  "subtitle": "(one of these isn't an ETF)",
+  "voice": {
+    "id": "xwJCF4OpyrvnHPQlIyZD",
+    "model": "eleven_multilingual_v2",
+    "speed": 1.08,
+    "gap": 0.18
+  },
+  "intro": "",
+  "items": [
+    {
+      "label": "VTI",
+      "note": "pink",
+      "start": "water",
+      "say": "Put your money in V T I, and you own a tiny slice of about thirty-five hundred U.S. companies. Apple. Costco. All of it.",
+      "actions": [
+        {
+          "do": "drop",
+          "at": "your money",
+          "color": "#E3174F"
+        }
+      ],
+      "cards": [
+        {
+          "at": "thirty-five hundred",
+          "big": "3,500",
+          "small": "U.S. companies"
+        },
+        {
+          "at": "Apple",
+          "icon": "📱",
+          "text": "Apple"
+        },
+        {
+          "at": "Costco",
+          "icon": "🛒",
+          "text": "Costco"
+        }
+      ]
+    },
+    {
+      "label": "VXUS",
+      "note": "blue",
+      "start": "water",
+      "say": "But that's only America. So this one's V X U S. Almost nine thousand more companies, everywhere else on the planet.",
+      "actions": [
+        {
+          "do": "drop",
+          "at": "this one's",
+          "color": "#1657E0"
+        }
+      ],
+      "cards": [
+        {
+          "at": "nine thousand",
+          "big": "8,800+",
+          "small": "companies outside the U.S."
+        }
+      ]
+    },
+    {
+      "label": "VT",
+      "note": "yellow",
+      "start": "empty",
+      "say": "Now pour those two together. And you've basically got V T. The whole world, in one jar.",
+      "actions": [
+        {
+          "do": "pour",
+          "at": "pour",
+          "from": [
+            "VTI",
+            "VXUS"
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "at": "The whole world",
+          "big": "1 jar",
+          "small": "about 10,000 companies"
+        }
+      ]
+    },
+    {
+      "label": "QQQM",
+      "note": "pink",
+      "start": "water",
+      "say": "Q Q Q M looks different. But it's only about a hundred big companies, and almost all of them are already in your V T I jar. Same color. Just stronger.",
+      "actions": [
+        {
+          "do": "drop",
+          "at": "looks different",
+          "color": "#A80A34"
+        }
+      ],
+      "cards": [
+        {
+          "at": "a hundred",
+          "big": "~100",
+          "small": "big Nasdaq companies"
+        }
+      ],
+      "circle": [
+        {
+          "at": "your VTI jar",
+          "jar": "VTI"
+        },
+        {
+          "at": "Same color",
+          "jar": "QQQM"
+        }
+      ]
+    },
+    {
+      "label": "?",
+      "note": "blue",
+      "start": "water",
+      "say": "And this one? It's a Roth I R A. It's not an investment. It's just the jar. Vanguard looked at people who put money straight into an I R A. A year later, more than half were still sitting in cash. Clear water. So don't just open the jar. Add the color.",
+      "reveal": {
+        "at": "a Roth",
+        "label": "ROTH IRA"
+      },
+      "actions": [
+        {
+          "do": "drop",
+          "at": "Add the color",
+          "color": "#8A2BE2"
+        }
+      ],
+      "shots": [
+        {
+          "at": "And this",
+          "view": "close"
+        },
+        {
+          "at": "Vanguard",
+          "view": "wide"
+        },
+        {
+          "at": "Clear water",
+          "view": "close"
+        }
+      ],
+      "cards": [
+        {
+          "at": "just the jar",
+          "icon": "🫙",
+          "text": "Account, not investment"
+        },
+        {
+          "at": "more than half",
+          "big": "55%",
+          "small": "still in cash 12 months later"
+        }
+      ]
+    }
+  ],
+  "outro": "So which jar is yours?",
+  "cta": "Which jar is yours?",
+  "footer": "Vanguard, 11/30/2026 · Invesco holdings via StockAnalysis, 12/18/2026 · Vanguard IRA cash study (2022 contributions). Not financial advice.",
+  "facts": [
+    {
+      "claim": "VTI holds 3,486 stocks (US total market)",
+      "source": "investor.vanguard.com VTI profile, as of 11/30/2026"
+    },
+    {
+      "claim": "VXUS holds 8,852 stocks, all ex-US",
+      "source": "investor.vanguard.com VXUS profile, as of 11/30/2026"
+    },
+    {
+      "claim": "VT holds 10,142 stocks, US + international (about 65% US). It tracks FTSE Global All Cap, so 'VTI + VXUS' is an approximation, not an identity.",
+      "source": "investor.vanguard.com VT profile, as of 11/30/2026; stockanalysis.com VT holdings"
+    },
+    {
+      "claim": "QQQM holds 106 lines; 94.7% of its weight is US companies, which is what VTI's total-US-market index covers",
+      "source": "stockanalysis.com QQQM holdings, as of 12/18/2026"
+    },
+    {
+      "claim": "55% of sampled investors who made direct contributions to Vanguard IRAs in 2022 were still in cash or cash equivalents after 12 months",
+      "source": "investor.vanguard.com 'The sticky IRA cash trap', Aug 2, 2024. Covers IRAs generally, not only Roth."
+    }
+  ]
+}
