@@ -18,6 +18,8 @@ body{display:flex;justify-content:center;font-family:Inter,system-ui,sans-serif;
 .title{position:absolute;top:142px;left:60px;right:60px;display:flex;justify-content:center}
 .pill{background:var(--ink);color:#fff;border-radius:26px;padding:22px 38px 24px;text-align:center;font-family:Anton,Impact,sans-serif;font-size:64px;line-height:1.08;letter-spacing:.5px;text-transform:uppercase;max-width:960px}
 .pill .tl{color:#7CE0A3;white-space:nowrap}
+/* spec.bigTitle: larger headline, brand line nudged up to make room */
+.big .brand{top:58px}.big .title{top:100px;left:30px;right:30px}.big .pill{max-width:1020px;font-size:84px;padding:16px 30px 20px;line-height:1.1}
 /* spotlight */
 .spot{position:absolute;top:350px;left:110px;right:110px;height:380px;background:var(--card);border-radius:40px;box-shadow:0 2px 0 rgba(0,0,0,.04),0 24px 60px -34px rgba(0,0,0,.35);overflow:hidden}
 .item{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 40px;opacity:0}
@@ -84,7 +86,8 @@ const lastLand = Math.max(...items.map(it=>it.land));
 const T = {end: Math.max(TL.duration, (outro?outro.e:lastLand)) + 1.8, outro: outro ? outro.s : lastLand + 2};
 
 // ---------- static markup ----------
-$('pill').innerHTML = esc(S.title) + ' <span class="tl">· TIER LIST</span>';
+$('pill').innerHTML = esc(S.title) + (S.bigTitle ? '<br><span class="tl">TIER LIST</span>' : ' <span class="tl">· TIER LIST</span>');
+if (S.bigTitle) $('stage').classList.add('big');
 $('hookt').innerHTML = S.hook || 'Where does <b>yours</b> rank?';
 $('ctat').textContent = S.cta || 'Which one would you move?';
 $('foot').textContent = S.footer || '';
@@ -247,7 +250,7 @@ const q = new URLSearchParams(location.search);
 document.fonts.ready.then(() => {
   // fit long item names inside the card
   items.forEach(it => { const n = $('it'+it.i).querySelector('.nm'); let fs=96; n.style.fontSize=fs+'px'; while(n.scrollWidth>780 && fs>48){fs-=4;n.style.fontSize=fs+'px';} });
-  let fs = 64; const pill=$('pill'); while (pill.offsetHeight > 170 && fs > 40) { fs -= 2; pill.style.fontSize = fs+'px'; }
+  let fs = S.bigTitle ? 84 : 64; const pill=$('pill'), maxH = S.bigTitle ? 240 : 170; while (pill.offsetHeight > maxH && fs > 40) { fs -= 2; pill.style.fontSize = fs+'px'; }
   items.forEach(it => { $('c'+it.i).style.opacity = 0; });
   layoutSlots();
   window.ready = true;

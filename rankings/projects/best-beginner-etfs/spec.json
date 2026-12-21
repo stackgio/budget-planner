@@ -1,0 +1,126 @@
+{
+ "title": "Ranking best beginner ETFs",
+ "bigTitle": true,
+ "voice": {
+  "id": "xwJCF4OpyrvnHPQlIyZD",
+  "model": "eleven_multilingual_v2",
+  "speed": 1.05
+ },
+ "intro": "Ranking the best beginner ETFs. And the winner is not the one that grew the most.",
+ "hook": "Where does <b>yours</b> rank?",
+ "items": [
+  {
+   "name": "SCHD",
+   "short": "SCHD",
+   "icon": "💸",
+   "tier": "D",
+   "stat": "Grows slower",
+   "sub": "Trailed the S&P 500 over 10 years",
+   "say": "S-C-H-D. D tier. Everybody loves getting paid dividends. But it's trailed the S and P over the last ten years. If you're young, you want growth."
+  },
+  {
+   "name": "ARKK",
+   "short": "ARKK",
+   "icon": "🚀",
+   "tier": "F",
+   "stat": "Fell 81%",
+   "sub": "Feb 2021 → Dec 2022",
+   "say": "ARK Innovation. F tier. In under two years, it fell eighty-one percent. Be honest, you would've sold."
+  },
+  {
+   "name": "BND",
+   "short": "BND",
+   "icon": "🛟",
+   "tier": "F",
+   "stat": "1.7% a year",
+   "sub": "Total U.S. bond market · 10 years",
+   "say": "B-N-D, the bond fund. F tier. Ten years, and it grew less than two percent a year. Great for retirees. Not for your first fund."
+  },
+  {
+   "name": "VXUS",
+   "short": "VXUS",
+   "icon": "🌍",
+   "tier": "D",
+   "stat": "Zero U.S. stocks",
+   "sub": "8,800+ international stocks",
+   "say": "V-X-U-S. D tier. Over eight thousand stocks, and not one from America. It's a side dish, not the meal."
+  },
+  {
+   "name": "VGT",
+   "short": "VGT",
+   "icon": "💻",
+   "tier": "C",
+   "stat": "3 stocks = 45%",
+   "sub": "Apple, Nvidia and Microsoft",
+   "say": "V-G-T. C tier. It grew the most of anything on this list. But Apple, Nvidia and Microsoft are almost half of it. That's not a starter portfolio, that's a bet."
+  },
+  {
+   "name": "QQQ",
+   "short": "QQQ",
+   "icon": "⚡",
+   "tier": "B",
+   "stat": "Fell 35%",
+   "sub": "Dec 2021 → Nov 2022",
+   "say": "Q-Q-Q. B tier. Great second fund, if you can watch it drop thirty-five percent and do nothing."
+  },
+  {
+   "name": "VTI",
+   "short": "VTI",
+   "icon": "🧺",
+   "tier": "A",
+   "stat": "3,400+ stocks",
+   "sub": "Total U.S. stock market · 0.03% fee",
+   "say": "V-T-I. A tier. Basically the whole U.S. stock market in one fund. Over three thousand companies, and nothing to pick."
+  },
+  {
+   "name": "VOO",
+   "short": "VOO",
+   "icon": "👑",
+   "tier": "S",
+   "stat": "0.03% fee",
+   "sub": "S&P 500 · about 500 big U.S. companies",
+   "say": "V-O-O. S tier. Not because it grew the most. Because it's five hundred big companies, the fee is almost nothing, and you don't have to guess which sector wins next. Boring wins."
+  }
+ ],
+ "outro": "Which one would you move? Tell me in the comments.",
+ "cta": "Which one would you move?",
+ "footer": "10-year returns and drops: Yahoo Finance, to Dec 18, 2026. Fund data: Vanguard, Nov 30, 2026. Past returns don't predict future results. Not financial advice.",
+ "facts": [
+  {
+   "claim": "SCHD trailed the S&P 500 over 10 years (12.6%/yr vs 14.3%/yr for VOO)",
+   "source": "Yahoo Finance adjusted close, 2016-12-19 to 2026-12-18 (projects/beginner-etfs-10k/returns.json)"
+  },
+  {
+   "claim": "ARKK fell 80.9%, 2021-02-12 to 2022-12-28",
+   "source": "Yahoo Finance adjusted close, 2016-12-19 to 2026-12-18 (projects/beginner-etfs-10k/returns.json)"
+  },
+  {
+   "claim": "BND returned 1.73%/yr over 10 years",
+   "source": "Vanguard fund profile page, as of 11/30/2026"
+  },
+  {
+   "claim": "VXUS holds 8,852 stocks; index excludes the U.S.",
+   "source": "Vanguard fund profile page, as of 11/30/2026"
+  },
+  {
+   "claim": "VGT had the highest 10-year return of the eight (22.6%/yr)",
+   "source": "Yahoo Finance adjusted close, 2016-12-19 to 2026-12-18 (projects/beginner-etfs-10k/returns.json)"
+  },
+  {
+   "claim": "Apple 19.85% + Nvidia 12.52% + Microsoft 12.45% = 44.8% of VGT",
+   "source": "Vanguard fund profile page, as of 11/30/2026"
+  },
+  {
+   "claim": "QQQ fell 35.1%, 2021-12-27 to 2022-11-03",
+   "source": "Yahoo Finance adjusted close, 2016-12-19 to 2026-12-18 (projects/beginner-etfs-10k/returns.json)"
+  },
+  {
+   "claim": "VTI holds 3,486 stocks; 0.03% fee; index covers ~100% of investable U.S. market",
+   "source": "Vanguard fund profile page, as of 11/30/2026"
+  },
+  {
+   "claim": "VOO holds 506 stocks; 0.03% fee",
+   "source": "Vanguard fund profile page, as of 11/30/2026"
+  }
+ ]
+}
