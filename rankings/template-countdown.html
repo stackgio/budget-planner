@@ -26,15 +26,25 @@ body{background:#1b1b1b;display:flex;justify-content:center;font-family:Inter,sy
 .card b{font-family:Anton;font-weight:400;font-size:190px;line-height:1;letter-spacing:3px}
 .card span{font-weight:800;font-size:36px;margin-top:10px;white-space:nowrap}
 .foot{position:absolute;left:60px;right:60px;top:1596px;text-align:center;font-weight:600;font-size:22px;line-height:1.4;color:#6B6455}
+/* spec.host === false: no host, full-width headline, one caption line, taller board */
+.solo .top{height:490px}.solo .floor,.solo #host{display:none}
+.brand{display:none}.solo .brand{display:block;position:absolute;top:58px;left:0;right:0;text-align:center;font-weight:800;letter-spacing:.18em;font-size:26px;color:#857D6E}
+.solo .title{left:30px;right:30px;top:100px;background:#121316;border-radius:26px;font-size:90px;padding:14px 20px 22px}
+.solo .title small{font-size:38px;color:#7CE0A3;margin-top:4px}
+.solo .cap{left:30px;right:30px;top:340px;height:140px;align-items:center;flex-wrap:nowrap;white-space:nowrap;font-size:76px}
+.solo .board{top:490px;height:1080px;border-radius:30px}.solo .row{height:108px}
+.solo .lab{font-size:66px}.solo .q{top:14px;width:133px;height:80px;font-size:46px}
+.solo .amt{left:290px}.solo .amt.plain i{font-size:45px}
 </style></head><body>
 <div class="stage" id="stage">
-  <div class="top"><div class="floor"></div><div id="host"></div><div class="title" id="title"></div><div class="cap" id="cap"></div></div>
+  <div class="top"><div class="brand">STACK WITH GIO</div><div class="floor"></div><div id="host"></div><div class="title" id="title"></div><div class="cap" id="cap"></div></div>
   <div class="board" id="board"></div><div id="cards"></div><div class="foot" id="foot"></div>
 </div>
 <script>/*MARCUS*/</script>
 <script>
 const D = /*DATA*/null;
-const S = D.spec, TL = D.tl, $ = id => document.getElementById(id), FPS = 30, RH = 88, BX = 40, BY = 700;
+const S = D.spec, TL = D.tl, $ = id => document.getElementById(id), FPS = 30, SOLO = S.host === false, RH = SOLO ? 108 : 88, BX = 40, BY = SOLO ? 490 : 700, CHIP = SOLO ? 80 : 64;
+if (SOLO) $('stage').classList.add('solo');
 const COL = ['#2CD47A','#6FDB5B','#A8DE4A','#D8DD45','#F4D23F','#F8B73C','#F69A3C','#F27C40','#EC5F45','#E5484D'];
 const seg = (t,a,b) => Math.max(0, Math.min(1, (t-a)/(b-a)));
 const eOut = p => 1-Math.pow(1-p,3), eIO = p => p<.5 ? 4*p*p*p : 1-Math.pow(-2*p+2,3)/2;
@@ -90,13 +100,14 @@ function caption(t){
   if (!c || t > c[c.length-1].e+.7) { box.innerHTML=''; return; }
   const isNum = bare(c[0].w)==='number' && c.length>1;
   box.innerHTML = c.map((w,j) => `<span class="${isNum&&j===1?'num':(t>=w.s-.02&&t<w.e+.05?'on':'')}">${esc(spelled(w.w))}</span>`).join('');
+  if (SOLO) { let fs = 76; box.style.fontSize = fs+'px'; while (box.scrollWidth > box.clientWidth && fs > 40) { fs -= 4; box.style.fontSize = fs+'px'; } }
   box.style.transform = `scale(${mix(.9,1,eBack(seg(t,c[0].s-.04,c[0].s+.12)))})`;
 }
 
 const money = v => '$'+Math.round(v).toLocaleString('en-US');
 function render(t){
   $('title').style.transform = `scale(${mix(.94,1,eBack(seg(t,0,.35)))})`;
-  host(Math.round(t*FPS)); caption(t);
+  if (!SOLO) host(Math.round(t*FPS)); caption(t);
   const glow = {};
   items.forEach(it => {
     const c = $('c'+it.i), a = $('a'+it.i);
@@ -107,11 +118,11 @@ function render(t){
     c.style.opacity = 1; c.style.zIndex = t < it.land+FLY+.1 || it.gone ? 9 : 1;
     // big card, centred on the board -> small chip in its row
     const p = eIO(seg(t, it.land, it.land+FLY)), idle = Math.sin(t*3)*4*(1-p);
-    const s1 = 1.05, s2 = 64/360;
-    let x = mix(540-300*s1, BX+122, p), y = mix(960 + (1-eBack(born))*700 + idle, BY+(it.tier-1)*RH+12, p), s = mix(s1, s2, p), rot = mix(-3,0,p);
+    const s1 = 1.05, s2 = CHIP/360;
+    let x = mix(540-300*s1, BX+122, p), y = mix(BY+RH*5-180 + (1-eBack(born))*700 + idle, BY+(it.tier-1)*RH+(RH-CHIP)/2, p), s = mix(s1, s2, p), rot = mix(-3,0,p);
     if (it.gone && t >= it.gone) { const g = seg(t, it.gone, it.gone+.55); x = mix(x, 1250, g); y = y - Math.sin(Math.PI*g)*420; s = mix(s,.75,eOut(Math.min(1,g*2))); rot = g*200; }
     c.style.transform = `translate(${x}px,${y}px) rotate(${rot}deg) scale(${s})`;
-    $('s'+it.i).style.opacity = 1-p;
+    $('s'+it.i).style.opacity = 1-p; c.firstChild.style.transform = `translateY(${27*p}px)`;   // re-centre the ticker once the subtitle is gone
     const f = seg(t, it.land+FLY-.05, it.land+FLY+.5); if (f>0&&f<1) glow[it.tier] = (1-f)*.6;
   });
   COL.forEach((_,r) => $('fl'+(r+1)).style.opacity = glow[r+1]||0);
