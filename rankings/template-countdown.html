@@ -125,6 +125,10 @@ function render(t){
     $('s'+it.i).style.opacity = 1-p; c.firstChild.style.transform = `translateY(${27*p}px)`;   // re-centre the ticker once the subtitle is gone
     const f = seg(t, it.land+FLY-.05, it.land+FLY+.5); if (f>0&&f<1) glow[it.tier] = (1-f)*.6;
   });
+  // outro: rows called out by name light up again; the subtitle becomes the CTA
+  (S.callouts||[]).forEach(k => { const w = TL.words.find(w => w.s >= outro.s-.01 && bare(w.w)===k.word); const f = w ? seg(t,w.s,w.s+1.1) : 0; if (f>0&&f<1) glow[k.tier] = (1-f)*.75; });
+  const sub = $('title').querySelector('small');
+  if (S.cta && sub) { const p = seg(t, outro.s-.05, outro.s+.3); sub.textContent = p>0 ? S.cta : S.subtitle; sub.style.transform = `scale(${p>0?mix(.8,1,eBack(p)):1})`; }
   COL.forEach((_,r) => $('fl'+(r+1)).style.opacity = glow[r+1]||0);
   const top = items.find(i => i.tier===1);
   $('q').style.opacity = 1-seg(t, top.land+.2, top.land+.4); $('q').style.transform = `scale(${1+.05*Math.sin(t*4)})`;

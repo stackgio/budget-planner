@@ -86,13 +86,23 @@ def tts(spec, text, mp3):
     return words_from_chars(text, res["alignment"])
 
 
-def transcribe(src):
+def upload(endpoint, field, value, src):
     b = uuid.uuid4().hex
-    body = (f"--{b}\r\nContent-Disposition: form-data; name=\"model_id\"\r\n\r\nscribe_v1\r\n"
+    body = (f"--{b}\r\nContent-Disposition: form-data; name=\"{field}\"\r\n\r\n{value}\r\n"
             f"--{b}\r\nContent-Disposition: form-data; name=\"file\"; filename=\"{os.path.basename(src)}\"\r\n"
             f"Content-Type: application/octet-stream\r\n\r\n").encode() + open(src, "rb").read() + f"\r\n--{b}--\r\n".encode()
-    res = post(f"{API}/speech-to-text", body, f"multipart/form-data; boundary={b}")
+    return post(f"{API}/{endpoint}", body, f"multipart/form-data; boundary={b}")
+
+
+def transcribe(src):
+    res = upload("speech-to-text", "model_id", "scribe_v1", src)
     return [{"w": w["text"], "s": w["start"], "e": w["end"]} for w in res["words"] if w.get("type") == "word"]
+
+
+def force_align(src, text):
+    """Time every script word against the recording. Handles "eighty-one percent" vs "81%", which a transcript can't."""
+    res = upload("forced-alignment", "text", " ".join(text.split()), src)
+    return [{"w": w["text"], "s": round(w["start"], 3), "e": round(w["end"], 3)} for w in res["words"] if w["text"].strip()]
 
 
 def add_gaps(mp3, words, offs, gap):
@@ -151,8 +161,12 @@ def main():
         ext = os.path.splitext(a.audio)[1].lower()
         mp3 = os.path.join(d, "voice" + ext); shutil.copyfile(a.audio, mp3)
         heard = transcribe(mp3)
+        spoken = {norm(w["w"]) for w in heard}
         # map script words onto spoken words so segments/lands still resolve
         sw = [{"w": m.group(), "c": m.start()} for m in re.finditer(r"\S+", text)]
+        exact = force_align(mp3, text)
+        if [w["w"] for w in exact] == [w["w"] for w in sw]:
+            heard = exact   # same words, better times; the transcript stays as the check that the take matches the script
         sm = difflib.SequenceMatcher(a=[norm(w["w"]) for w in sw], b=[norm(w["w"]) for w in heard], autojunk=False)
         miss = 0
         for blk in sm.get_matching_blocks():
@@ -162,6 +176,8 @@ def main():
             if "s" not in w:
                 miss += 1; prev = sw[k - 1] if k else {"s": 0, "e": 0}; w.update(s=prev["e"], e=prev["e"])
         words = sw
+        odd = [w["w"] for w in sw if norm(w["w"]) not in spoken]
+        if odd: print("not in the transcript word for word (numbers are normal, other words mean the take differs):", " ".join(odd))
         print(f"alignment: {len(sw) - miss}/{len(sw)} script words matched the recording")
     else:
         words = tts(spec, text, mp3)
