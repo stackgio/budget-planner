@@ -11,6 +11,7 @@ Writes next to spec.json:
 
 The spoken script is spec.intro + every item's `say` + spec.outro.
 Each item's `say` must contain "<TIER> tier" (e.g. "F tier"); the chip lands on that word.
+1-10 boards (spec "layout": "countdown") use "number <n>" instead, e.g. "tier": 7 and "number seven".
 Requests go to api.elevenlabs.io (key from ELEVENLABS_API_KEY, or injected by the session proxy).
 TTS is cached: if voice.mp3 + timeline.json exist for the same text/voice, nothing is re-generated.
 """
@@ -19,6 +20,17 @@ import argparse, base64, difflib, hashlib, json, os, re, shutil, subprocess, sys
 API = "https://api.elevenlabs.io/v1"
 STACK_VOICE = "xwJCF4OpyrvnHPQlIyZD"  # "Stack voice" on the Stack With Gio ElevenLabs account
 TIER_RE = re.compile(r"\b([SABCDF])[- ]tier\b", re.I)
+
+RANK_RE = re.compile(r"\bnumber (one|two|three|four|five|six|seven|eight|nine|ten)\b", re.I)
+RANKS = "one two three four five six seven eight nine ten".split()
+
+
+def verdict(text, *span):
+    """The spoken verdict: (match, tier). "F tier" -> "F", "number seven" -> "7"."""
+    m = TIER_RE.search(text, *span)
+    if m: return m, m.group(1).upper()
+    m = RANK_RE.search(text, *span)
+    return (m, str(RANKS.index(m.group(1).lower()) + 1)) if m else (None, None)
 
 
 def key():
@@ -41,9 +53,9 @@ def segments(spec):
     if spec.get("intro"):
         segs.append(("intro", -1, spec["intro"].strip()))
     for i, it in enumerate(spec["items"]):
-        m = TIER_RE.search(it["say"])
-        if not m or m.group(1).upper() != it["tier"].upper():
-            sys.exit(f"item {i} ({it['name']}): `say` must contain \"{it['tier']} tier\"")
+        m, tier = verdict(it["say"])
+        if not m or tier != str(it["tier"]).upper():
+            sys.exit(f"item {i} ({it['name']}): `say` must contain \"{it['tier']} tier\" (or \"number <n>\")")
         segs.append(("item", i, it["say"].strip()))
     if spec.get("outro"):
         segs.append(("outro", -1, spec["outro"].strip()))
@@ -163,7 +175,7 @@ def main():
     lands = []
     for kind, i, s0, s1 in offs:
         if kind != "item": continue
-        m = TIER_RE.search(text, s0, s1)
+        m, _ = verdict(text, s0, s1)
         w = next(w for w in words if w["c"] >= m.start())
         lands.append(w["s"])
     tl = {"sig": sig, "duration": round(dur, 3), "words": [{k: w[k] for k in ("w", "s", "e")} for w in words],

@@ -4,5 +4,6 @@ import json, sys, pathlib
 here = pathlib.Path(__file__).parent
 proj = pathlib.Path(sys.argv[1])
 data = {"spec": json.loads((proj/"spec.json").read_text()), "tl": json.loads((proj/"timeline.json").read_text())}
-html = (here/"template.html").read_text().replace("/*DATA*/null", json.dumps(data, ensure_ascii=False, separators=(",", ":")))
+tpl = "template-countdown.html" if data["spec"].get("layout") == "countdown" else "template.html"
+html = (here/tpl).read_text().replace("/*MARCUS*/", (here/"host/marcus.js").read_text() if "countdown" in tpl else "").replace("/*DATA*/null", json.dumps(data, ensure_ascii=False, separators=(",", ":")))
 (proj/"ranking.html").write_text(html); print("wrote", proj/"ranking.html")

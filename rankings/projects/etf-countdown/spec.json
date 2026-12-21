@@ -1,0 +1,221 @@
+{
+ "layout": "countdown",
+ "title": "Ranking beginner ETFs",
+ "subtitle": "What $10K turned into in 10 years",
+ "voice": {
+  "id": "xwJCF4OpyrvnHPQlIyZD",
+  "model": "eleven_multilingual_v2",
+  "speed": 1.08,
+  "stability": 0.35,
+  "style": 0.4
+ },
+ "items": [
+  {
+   "name": "VOO",
+   "tier": 10,
+   "color": "#A6192E",
+   "sub": "S&P 500",
+   "note": "",
+   "value": 37905.41,
+   "say": "V-O-O. Number ten. Dead last. It's boring, everybody owns it, and it won't make you rich overnight. Relax. I'm messing with you. We'll come back to it.",
+   "host": [
+    "present",
+    "smug"
+   ],
+   "react": [
+    "stop",
+    "determined"
+   ],
+   "gone": "relax"
+  },
+  {
+   "name": "SCHD",
+   "tier": 6,
+   "color": "#1F6FB5",
+   "sub": "U.S. dividend stocks",
+   "note": "dividend stocks",
+   "value": 32643.47,
+   "say": "S-C-H-D. Number six. Everybody loves the dividends. But ten grand turned into about thirty-two six. V-O-O made you five thousand more.",
+   "host": [
+    "point",
+    "curious"
+   ],
+   "react": [
+    "shrug",
+    "worried"
+   ]
+  },
+  {
+   "name": "ARKK",
+   "tier": 9,
+   "color": "#5B3FD6",
+   "sub": "ARK Innovation",
+   "note": "fell 81% on the way",
+   "value": 39796.29,
+   "say": "ARK Innovation. Number nine. It basically tied the S and P. But first, it fell eighty-one percent. Be honest, you would've sold.",
+   "host": [
+    "think",
+    "curious"
+   ],
+   "react": [
+    "shock",
+    "shock"
+   ]
+  },
+  {
+   "name": "BND",
+   "tier": 10,
+   "color": "#5A6472",
+   "sub": "Total U.S. bond market",
+   "note": "bonds",
+   "value": 11953.98,
+   "say": "B-N-D, the bond fund. Number ten. For real this time. Ten years of waiting, and you made less than two thousand dollars.",
+   "host": [
+    "point",
+    "neutral"
+   ],
+   "react": [
+    "worried",
+    "worried"
+   ]
+  },
+  {
+   "name": "VXUS",
+   "tier": 7,
+   "color": "#B3541E",
+   "sub": "Total international stocks",
+   "note": "no U.S. stocks",
+   "value": 22828.06,
+   "say": "V-X-U-S. Number seven. Stocks from all over, just none from America. You doubled your money, but it's a side dish, not the meal.",
+   "host": [
+    "think",
+    "curious"
+   ],
+   "react": [
+    "shrug",
+    "neutral"
+   ]
+  },
+  {
+   "name": "VGT",
+   "tier": 5,
+   "color": "#0E7C86",
+   "sub": "U.S. tech stocks",
+   "note": "most money, all tech",
+   "value": 76900.34,
+   "say": "V-G-T. Number five. And yeah, this one made the most. Almost seventy-seven thousand dollars. But it's all tech, and one sector is not a starter portfolio.",
+   "host": [
+    "celebrate",
+    "joy"
+   ],
+   "react": [
+    "stop",
+    "determined"
+   ]
+  },
+  {
+   "name": "QQQ",
+   "tier": 3,
+   "color": "#1B2FD0",
+   "sub": "Nasdaq-100",
+   "note": "fell 35% on the way",
+   "value": 60227.78,
+   "say": "Q-Q-Q. Number three. Sixty thousand dollars. Great second fund, if you can watch it drop thirty-five percent and do nothing.",
+   "host": [
+    "point",
+    "happy"
+   ],
+   "react": [
+    "fist",
+    "determined"
+   ]
+  },
+  {
+   "name": "VTI",
+   "tier": 2,
+   "color": "#7A1F3D",
+   "sub": "Total U.S. stock market",
+   "note": "whole U.S. market",
+   "value": 36027.19,
+   "say": "V-T-I. Number two. The whole U.S. market in one fund. Thirty-six thousand dollars, and nothing to pick.",
+   "host": [
+    "present",
+    "happy"
+   ],
+   "react": [
+    "fist",
+    "happy"
+   ]
+  },
+  {
+   "name": "VOO",
+   "tier": 1,
+   "color": "#A6192E",
+   "sub": "S&P 500",
+   "note": "$3 a year per $10K",
+   "value": 37905.41,
+   "say": "Which leaves V-O-O. Number one. Told you we'd come back. Five hundred big American companies. Almost thirty-eight thousand dollars. And it costs three bucks a year for every ten grand. Boring wins.",
+   "host": [
+    "present",
+    "smug"
+   ],
+   "react": [
+    "celebrate",
+    "joy"
+   ],
+   "popOn": "V-O-O"
+  }
+ ],
+ "outro": "So, what did I get wrong? Tell me in the comments.",
+ "footer": "Dec 19, 2016 → Dec 18, 2026, dividends reinvested, before taxes. Data: Yahoo Finance, Vanguard. Past returns don't predict future results. Not financial advice.",
+ "facts": [
+  {
+   "claim": "SCHD: $10,000 → $32,643 (12.56%/yr); worst drop 33.4% 2020-01-23 → 2020-03-23",
+   "source": "Yahoo Finance adjusted close, 2016-12-19 → 2026-12-18 (returns.json)"
+  },
+  {
+   "claim": "ARKK: $10,000 → $39,796 (14.82%/yr); worst drop 80.9% 2021-02-12 → 2022-12-28",
+   "source": "Yahoo Finance adjusted close, 2016-12-19 → 2026-12-18 (returns.json)"
+  },
+  {
+   "claim": "BND: $10,000 → $11,954 (1.8%/yr); worst drop 18.6% 2020-08-06 → 2022-10-20",
+   "source": "Yahoo Finance adjusted close, 2016-12-19 → 2026-12-18 (returns.json)"
+  },
+  {
+   "claim": "VXUS: $10,000 → $22,828 (8.61%/yr); worst drop 36.0% 2018-01-26 → 2020-03-23",
+   "source": "Yahoo Finance adjusted close, 2016-12-19 → 2026-12-18 (returns.json)"
+  },
+  {
+   "claim": "VGT: $10,000 → $76,900 (22.64%/yr); worst drop 35.1% 2021-12-27 → 2022-10-14",
+   "source": "Yahoo Finance adjusted close, 2016-12-19 → 2026-12-18 (returns.json)"
+  },
+  {
+   "claim": "QQQ: $10,000 → $60,228 (19.67%/yr); worst drop 35.1% 2021-12-27 → 2022-11-03",
+   "source": "Yahoo Finance adjusted close, 2016-12-19 → 2026-12-18 (returns.json)"
+  },
+  {
+   "claim": "VTI: $10,000 → $36,027 (13.68%/yr); worst drop 35.0% 2020-02-19 → 2020-03-23",
+   "source": "Yahoo Finance adjusted close, 2016-12-19 → 2026-12-18 (returns.json)"
+  },
+  {
+   "claim": "VOO: $10,000 → $37,905 (14.26%/yr); worst drop 34.0% 2020-02-19 → 2020-03-23",
+   "source": "Yahoo Finance adjusted close, 2016-12-19 → 2026-12-18 (returns.json)"
+  },
+  {
+   "claim": "VOO minus SCHD = $5,262",
+   "source": "computed from returns.json"
+  },
+  {
+   "claim": "VOO expense ratio 0.03% = $3/yr per $10,000",
+   "source": "Vanguard VOO profile page, fetched 2026-12-21 (0.03% as of 04/28/2026); its 12/18/2026 market price $670.70 matches the Yahoo close"
+  },
+  {
+   "claim": "ARKK 'basically tied' the S&P 500: 14.8%/yr vs 14.3%/yr (ahead by $1,891 on Dec 18, 2026; behind by about $940 on Nov 30, 2026)",
+   "source": "Yahoo adjusted close; ARK fund page confirms $76.70 close"
+  },
+  {
+   "claim": "VGT is all information technology; VXUS tracks an ex-US index",
+   "source": "Vanguard fund profile pages"
+  }
+ ]
+}

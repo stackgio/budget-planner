@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Countdown Ranking</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#1b1b1b;display:flex;justify-content:center;font-family:Inter,system-ui,sans-serif;color:#121316}
+.stage{width:1080px;height:1920px;position:relative;overflow:hidden;background:#F5F0E6;flex:none}
+/* top half: the host. Marcus stands on the seam; swap #host for a talking-head clip later */
+.top{position:absolute;left:0;right:0;top:0;height:700px;background:#F5F0E6;overflow:hidden}
+.floor{position:absolute;left:0;right:0;top:664px;height:36px;background:#ECE5D6;border-top:3px solid #E0D8C7}
+#host{position:absolute;inset:0}
+.title{position:absolute;left:470px;right:60px;top:180px;background:#1E9E57;color:#fff;border-radius:22px;padding:16px 22px 18px;text-align:center;font-family:Anton,Impact,sans-serif;font-size:52px;line-height:1.1;text-transform:uppercase}
+.title small{display:block;font-family:Inter;font-weight:800;font-size:27px;letter-spacing:0;text-transform:none;margin-top:6px}
+.cap{position:absolute;left:470px;right:60px;top:370px;height:270px;display:flex;flex-wrap:wrap;align-content:center;justify-content:center;gap:4px 18px;font-weight:900;font-size:70px;line-height:1.1;letter-spacing:-1.5px;text-transform:uppercase}
+.cap span.on{color:#13703C}.cap span.num{background:#121316;color:#fff;border-radius:14px;padding:0 16px}
+/* board */
+.board{position:absolute;left:40px;top:700px;width:1000px;height:880px;background:#121316;border-radius:0 0 30px 30px;overflow:hidden}
+.row{position:absolute;left:0;right:0;height:88px;border-bottom:2px solid #2A2E35}
+.lab{position:absolute;left:0;top:0;bottom:-2px;width:104px;display:flex;align-items:center;justify-content:center;font-family:Anton;font-size:54px;color:#121316}
+.flash{position:absolute;left:104px;right:0;top:0;bottom:0;opacity:0}
+.q{position:absolute;left:122px;top:12px;width:112px;height:64px;border:3px dashed #5A606B;border-radius:12px;color:#8A919C;display:flex;align-items:center;justify-content:center;font-family:Anton;font-size:38px}
+.amt{position:absolute;left:286px;top:0;bottom:0;display:flex;align-items:center;font-weight:900;font-size:40px;color:#fff;letter-spacing:-.5px;opacity:0;white-space:nowrap}
+.amt i{font-style:normal;font-weight:700;font-size:25px;color:#A9AFB9;letter-spacing:0;margin-left:18px}
+.card{position:absolute;left:0;top:0;width:600px;height:360px;border-radius:44px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;opacity:0;transform-origin:0 0}
+.card b{font-family:Anton;font-weight:400;font-size:190px;line-height:1;letter-spacing:3px}
+.card span{font-weight:800;font-size:36px;margin-top:10px;white-space:nowrap}
+.foot{position:absolute;left:60px;right:60px;top:1596px;text-align:center;font-weight:600;font-size:22px;line-height:1.4;color:#6B6455}
+</style></head><body>
+<div class="stage" id="stage">
+  <div class="top"><div class="floor"></div><div id="host"></div><div class="title" id="title"></div><div class="cap" id="cap"></div></div>
+  <div class="board" id="board"></div><div id="cards"></div><div class="foot" id="foot"></div>
+</div>
+<script>/*MARCUS*/</script>
+<script>
+const D = /*DATA*/null;
+const S = D.spec, TL = D.tl, $ = id => document.getElementById(id), FPS = 30, RH = 88, BX = 40, BY = 700;
+const COL = ['#2CD47A','#6FDB5B','#A8DE4A','#D8DD45','#F4D23F','#F8B73C','#F69A3C','#F27C40','#EC5F45','#E5484D'];
+const seg = (t,a,b) => Math.max(0, Math.min(1, (t-a)/(b-a)));
+const eOut = p => 1-Math.pow(1-p,3), eIO = p => p<.5 ? 4*p*p*p : 1-Math.pow(-2*p+2,3)/2;
+const eBack = p => 1+2.7*Math.pow(p-1,3)+1.7*Math.pow(p-1,2), mix = (a,b,p) => a+(b-a)*p;
+const esc = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const bare = w => w.replace(/[^a-z0-9'%-]/gi,'').toLowerCase();
+const spelled = w => w.replace(/^"|[.,!?;:"…]+$/g,'').replace(/^(?:[A-Z]-)+[A-Z]$/, m => m.replace(/-/g,''));
+
+const items = S.items.map((it,i) => {
+  const sg = TL.segments.find(s => s.kind==='item' && s.i===i), land = TL.lands[i];
+  // the card pops when the ticker is spoken; `gone` names the word on which a fake-out card is thrown off the board
+  const find = w => (TL.words.find(x => x.s >= sg.s-.01 && x.e <= sg.e+.01 && bare(x.w) === w.toLowerCase())||{}).s;
+  return {...it, i, tier:+it.tier, s:sg.s, e:sg.e, land, pop: it.popOn ? find(it.popOn) : sg.s, gone: it.gone ? find(it.gone) : null};
+});
+const outro = TL.segments.find(s => s.kind==='outro');
+const T = {end: TL.duration + 1.4};
+window.T = T;
+const FLY = .45;
+window.CUES = [['whoosh',.05,.35]].concat(...items.map(it => [['whoosh-soft',Math.max(0,it.pop-.08),.28],['thud',it.land+FLY-.05,.45],
+  ...(it.gone?[['whoosh',it.gone,.45]]:[]), ...(it.tier===1?[['chime',it.land+FLY,.45]]:[])]));
+
+$('title').innerHTML = esc(S.title) + (S.subtitle ? `<small>${esc(S.subtitle)}</small>` : '');
+$('foot').textContent = S.footer;
+$('board').innerHTML = COL.map((c,r) => `<div class="row" style="top:${r*RH}px"><div class="flash" id="fl${r+1}" style="background:${c}"></div><div class="lab" style="background:${c}">${r+1}</div>${r?'':'<div class="q" id="q">?</div>'}</div>`).join('')
+  + items.map(it => it.gone ? '' : `<div class="amt" id="a${it.i}" style="top:${(it.tier-1)*RH}px;height:${RH}px"><span></span><i>${esc(it.note||'')}</i></div>`).join('');
+$('cards').innerHTML = items.map(it => `<div class="card" id="c${it.i}" style="background:${it.color}"><b>${esc(it.name)}</b><span id="s${it.i}">${esc(it.sub||'')}</span></div>`).join('');
+
+// ---- Marcus: poses from the spec, mouth from the word timings
+const F = s => Math.round(s*FPS);
+const POSE = [{at:0, pose:'present', face:'smug'}];
+items.forEach(it => { const [a,b] = [it.host||['point','neutral'], it.react||['shrug','neutral']];
+  POSE.push({at:F(it.pop), pose:a[0], face:a[1]}, {at:F(it.land), pose:b[0], face:b[1]});
+  if (b[0]==='celebrate') POSE.push({at:F(it.land)+66, pose:'present', face:'happy'});   // a cheer is a beat, not a hold
+  if (it.gone) POSE.push({at:F(it.gone), pose:'stop', face:'happy'}, {at:F(it.gone)+45, pose:'shrug', face:'smug'}); });
+POSE.push({at:F(outro.s), pose:'present', face:'curious'});
+const MOUTH = [];
+TL.words.forEach(w => { const n = Math.max(1, Math.round((w.e-w.s)/.18));
+  for (let k=0;k<n;k++) { const a = w.s+(w.e-w.s)*k/n; MOUTH.push({at:F(a), o:7+((k*5+w.w.length*3)%5)}, {at:F(a+(w.e-w.s)/n*.6), o:1.6}); } });
+function host(f){
+  // keep only recent keys: everything older than 2s has settled
+  const base = POSE.filter(k => k.at <= f-60).pop() || POSE[0];
+  const recent = POSE.filter(k => k.at > f-60 && k.at <= f && k !== base);
+  const m = MOUTH.filter(k => k.at > f-24 && k.at <= f).map(k => ({at:k.at, face:{mouthOpen:k.o}, spring:'snappy'}));
+  drawMarcus($('host'), {x:235, y:672, scale:1.05, frame:f, track:[{...base, at:-999}, ...[...recent, ...m].sort((a,b)=>a.at-b.at)]});
+}
+
+// ---- captions
+const chunks = []; let cur = [];
+TL.words.forEach((w,k) => { cur.push(w); const nx = TL.words[k+1];
+  if (!nx || /[.,!?;:…]$/.test(w.w) || cur.length>=3 || nx.s-w.e>.3 || bare(nx.w)==='number') { chunks.push(cur); cur=[]; } });
+function caption(t){
+  const c = chunks.filter(c => c[0].s-.04 <= t).pop(), box = $('cap');
+  if (!c || t > c[c.length-1].e+.7) { box.innerHTML=''; return; }
+  const isNum = bare(c[0].w)==='number' && c.length>1;
+  box.innerHTML = c.map((w,j) => `<span class="${isNum&&j===1?'num':(t>=w.s-.02&&t<w.e+.05?'on':'')}">${esc(spelled(w.w))}</span>`).join('');
+  box.style.transform = `scale(${mix(.9,1,eBack(seg(t,c[0].s-.04,c[0].s+.12)))})`;
+}
+
+const money = v => '$'+Math.round(v).toLocaleString('en-US');
+function render(t){
+  $('title').style.transform = `scale(${mix(.94,1,eBack(seg(t,0,.35)))})`;
+  host(Math.round(t*FPS)); caption(t);
+  const glow = {};
+  items.forEach(it => {
+    const c = $('c'+it.i), a = $('a'+it.i);
+    const born = it.i===0 ? 1 : seg(t, it.pop-.1, it.pop+.22);
+    if (a) { const p = seg(t, it.land+FLY, it.land+FLY+.8); a.style.opacity = p?1:0;
+      a.firstChild.textContent = `$10K → ${money(mix(10000,it.value,eOut(p)))}`; }
+    if (!born || (it.gone && t > it.gone+.6)) { c.style.opacity = 0; return; }
+    c.style.opacity = 1; c.style.zIndex = t < it.land+FLY+.1 || it.gone ? 9 : 1;
+    // big card, centred on the board -> small chip in its row
+    const p = eIO(seg(t, it.land, it.land+FLY)), idle = Math.sin(t*3)*4*(1-p);
+    const s1 = 1.05, s2 = 64/360;
+    let x = mix(540-300*s1, BX+122, p), y = mix(960 + (1-eBack(born))*700 + idle, BY+(it.tier-1)*RH+12, p), s = mix(s1, s2, p), rot = mix(-3,0,p);
+    if (it.gone && t >= it.gone) { const g = seg(t, it.gone, it.gone+.55); x = mix(x, 1250, g); y = y - Math.sin(Math.PI*g)*420; s = mix(s,.75,eOut(Math.min(1,g*2))); rot = g*200; }
+    c.style.transform = `translate(${x}px,${y}px) rotate(${rot}deg) scale(${s})`;
+    $('s'+it.i).style.opacity = 1-p;
+    const f = seg(t, it.land+FLY-.05, it.land+FLY+.5); if (f>0&&f<1) glow[it.tier] = (1-f)*.6;
+  });
+  COL.forEach((_,r) => $('fl'+(r+1)).style.opacity = glow[r+1]||0);
+  const top = items.find(i => i.tier===1);
+  $('q').style.opacity = 1-seg(t, top.land+.2, top.land+.4); $('q').style.transform = `scale(${1+.05*Math.sin(t*4)})`;
+}
+window.render = render;
+const q = new URLSearchParams(location.search);
+document.fonts.ready.then(() => { window.ready = true;
+  if (q.has('frames')) render(0); else { let t0; requestAnimationFrame(function k(ts){ t0??=ts; render((ts-t0)/1000); if ((ts-t0)/1000<T.end) requestAnimationFrame(k); }); } });
+</script></body></html>
