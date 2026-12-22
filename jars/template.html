@@ -191,7 +191,7 @@ $('cta').children[0].textContent=S.cta||'Which jar is yours?'; $('foot').textCon
 const cards=[]; jars.forEach(j=>(j.cards||[]).forEach((c,n)=>{ const e=document.createElement('div'); e.className='card'; const add=(k,x)=>{const d=document.createElement('div');d.className=k;d.textContent=x;e.append(d);};
   if(c.big){add('big',c.big); add('sm',c.small||'');} else {add('ic emo',c.icon||''); add('tx',c.text||'');} $('cards').append(e); cards.push({...c,e,j,n}); }));
 // a number card makes way for what follows it; icon cards line up side by side
-cards.forEach(c=>{ const nx=cards.find(o=>o.j===c.j&&o.t>c.t&&(o.big||c.big)); c.end=Math.min(nx?nx.t:1e9,(jars[c.j.i+1]||{s:T.outro}).s-.05, ...shots.filter(s=>s.v==='close'&&s.t>c.t+.3).map(s=>s.t)); });
+cards.forEach(c=>{ const nx=cards.find(o=>o.j===c.j&&o.t>c.t&&(o.big||c.big)); c.end=Math.min(nx?nx.t:1e9,(jars[c.j.i+1]||{s:T.outro}).s-.05, ...shots.filter((s,k)=>s.t>c.t+.3&&(calm?k>1:s.v==='close')).map(s=>s.t)); });
 const chunks=[]; let cur=[]; TL.words.forEach((w,k)=>{cur.push(w); const n=TL.words[k+1]; if(!n||/[.,!?;:]$/.test(w.w)&&!/^U\.S\.$/.test(w.w)||cur.length>=3||cur.map(x=>x.w).join(' ').length>13||n.s-w.e>.3){chunks.push(cur);cur=[];}});
 let lc=-1; function caption(t){ let k=-1; chunks.forEach((c,n)=>{if(t>=c[0].s-.05)k=n;}); const b=$('cap'); if(k<0||t>chunks[k].at(-1).e+.45){b.replaceChildren();lc=-1;return;} const c=chunks[k];
   if(k!==lc){ b.replaceChildren(...c.map(w=>{const s=document.createElement('span'); s.textContent=/^U\.S\.$/.test(w.w)?w.w:w.w.replace(/[.,;:"]+$/,''); return s;})); lc=k; let f=66; b.style.fontSize=f+'px'; while([...b.children].reduce((a,e)=>a+e.offsetWidth+18,0)>980&&f>36) b.style.fontSize=(f-=3)+'px'; }
