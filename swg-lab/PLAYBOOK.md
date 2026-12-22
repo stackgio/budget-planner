@@ -128,7 +128,7 @@ style ~0.25, speed 1.0–1.05. Generate with timestamps. Run `transcribe.py`; li
 via Whisper diff + gaps + low-confidence words; regenerate only the bad lines
 (stitch at natural pauses with short crossfades). Master with FFmpeg: high-pass
 80 Hz, gentle de-ess, light compression, `loudnorm=I=-14:TP=-1.5:LRA=7`, trim
-dead air > 0.5 s. Background music only if properly licensed and ≥ 18 dB under voice.
+dead air > 0.5 s. **Don't use SSML `<break>` tags with the Stack voice:** they produced garbled sounds in Trial #1. If a take is clean but rushed, add 0.15–0.3 s pauses between sentences in post (cut at word-gap midpoints with 6 ms fades, then shift words.json). Background music only if properly licensed and ≥ 18 dB under voice.
 
 **Visuals.** Storyboard in `trials/NNN-slug/STORYBOARD.md` (scene, line, visual,
 on-screen text ≤ 6 words, cue word, transition reason). Visuals must explain the
