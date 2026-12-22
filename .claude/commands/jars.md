@@ -43,8 +43,8 @@ Every `at` is a phrase from that jar's `say`, with tickers joined (`VTI`, not `V
 Allow about 2.6s of speech after a pour cue, and 1.5s after a drop.
 
 ## Looks
-- **`"look": "studio"` (default for new videos):** matte black and green set, ray-traced glass, gliding camera, table reflections. Copy `jars/projects/roth-clear-water/spec.json`.
-- No `look`: the first version, a warm kitchen with a white table (`etf-jars`). `circle` only works here.
+- **Kitchen (default, the creator's pick):** leave `look` out. Warm kitchen, white table, colored sticky notes. Copy `jars/projects/etf-jars/spec.json`. `circle` only works here.
+- **Studio:** `"look": "studio"`, matte black and green with 3D glass (`roth-clear-water`). The creator did not like this version. Use it only if they ask for it.
 
 Studio extras:
 | field | meaning |
@@ -55,8 +55,6 @@ Studio extras:
 | `"color"` on a pour | the mixed color (blue + yellow = brand green) |
 | `"glow": true` on a pour | the set lights turn from white to green. Use once, on the payoff |
 | `shots[].view` | also `pour` |
-
-**Best structure so far:** open on the problem jar, build the colors, then pour the answer back into that first jar. One idea per video beats a list. Aim for 30–35s.
 
 The glass, set and coins are pre-rendered in `jars/plates/`. Only re-run `plates.py` (needs `pip install bpy`) and `plates_webp.sh` to change the look itself.
 
