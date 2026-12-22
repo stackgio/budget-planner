@@ -36,7 +36,8 @@ Start from an existing project's spec (see Looks). Never overwrite another proje
 | `reveal` | `{"at":"…","label":"…"}` flips the note |
 | `cards` | `{"at","big","small"}` for a number, `{"at","icon","text"}` for an emoji card |
 | `circle` | `{"at","jar"}` hand-drawn red circle, in wide shots |
-| `shots` | optional `{"at","view":"close"\|"wide"}` override. Otherwise the camera is automatic |
+| `camera` | leave out. The default is calm: opening close-up, one slow pull back, then still, with one gentle drift in for a pour. `"zoom"` brings back close-ups on every jar, which the creator found too much |
+| `shots` | kitchen look: only used with `"camera":"zoom"`. `{"at","view":"close"\|"wide"}` |
 | `outro`, `cta`, `footer`, `facts` | closing line, closing card, sources, fact log |
 
 Every `at` is a phrase from that jar's `say`, with tickers joined (`VTI`, not `V T I`). `build.py` stops with an error if it isn't found.
