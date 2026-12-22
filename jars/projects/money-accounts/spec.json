@@ -1,0 +1,213 @@
+{
+  "look": "studio",
+  "title": "5 money accounts, in jars",
+  "subtitle": "(where does your paycheck go?)",
+  "titleSeconds": 3.6,
+  "voice": {
+    "id": "xwJCF4OpyrvnHPQlIyZD",
+    "model": "eleven_multilingual_v2",
+    "speed": 1.08,
+    "gap": 0.2
+  },
+  "items": [
+    {
+      "label": "CHECKING",
+      "note": "white",
+      "start": 0.92,
+      "say": "Your paycheck lands in checking. And it just sits there. The average interest checking account pays zero point zero seven percent.",
+      "actions": [
+        {
+          "do": "coins",
+          "at": "paycheck",
+          "n": 5
+        }
+      ],
+      "shots": [
+        {
+          "at": "Your paycheck",
+          "view": "close"
+        },
+        {
+          "at": "The average",
+          "view": "wide"
+        }
+      ],
+      "cards": [
+        {
+          "at": "zero point",
+          "big": "0.07%",
+          "small": "average interest checking"
+        }
+      ]
+    },
+    {
+      "label": "HYSA",
+      "note": "white",
+      "start": 0,
+      "say": "So pour some into high-yield savings. That's your emergency money. The average savings account pays less than half a percent. But one online bank is paying three point seven five.",
+      "actions": [
+        {
+          "do": "pour",
+          "at": "pour some",
+          "from": [
+            "CHECKING"
+          ],
+          "color": "#1F6BFF"
+        }
+      ],
+      "cards": [
+        {
+          "at": "less than half",
+          "big": "0.43%",
+          "small": "average savings account"
+        },
+        {
+          "at": "three point",
+          "big": "3.75%",
+          "small": "one online bank, $400+ balance"
+        }
+      ],
+      "shots": [
+        {
+          "at": "So pour",
+          "view": "pour"
+        },
+        {
+          "at": "The average",
+          "view": "wide"
+        }
+      ]
+    },
+    {
+      "label": "401K",
+      "note": "white",
+      "start": 0.62,
+      "say": "But emergency money isn't retirement money. That's your 401k. If your job matches, you put in a dollar, and your boss puts some in too. Then it gets invested.",
+      "actions": [
+        {
+          "do": "coins",
+          "at": "you put",
+          "n": 3
+        },
+        {
+          "do": "coins",
+          "at": "your boss",
+          "n": 3
+        },
+        {
+          "do": "drop",
+          "at": "gets invested.",
+          "color": "#FFCB1F"
+        }
+      ],
+      "shots": [
+        {
+          "at": "But emergency",
+          "view": "wide"
+        },
+        {
+          "at": "If your",
+          "view": "close"
+        }
+      ]
+    },
+    {
+      "label": "ROTH IRA",
+      "note": "white",
+      "start": 0.95,
+      "say": "But with a traditional 401k, you usually pay tax when it comes out. A Roth I R A flips that. You pay the tax first. Follow the rules, and the growth comes out tax-free.",
+      "actions": [
+        {
+          "do": "drop",
+          "at": "Roth IRA",
+          "color": "#8A2BE2"
+        }
+      ],
+      "cards": [
+        {
+          "at": "You pay the",
+          "icon": "🧾",
+          "text": "Tax now"
+        },
+        {
+          "at": "the growth",
+          "icon": "🎉",
+          "text": "Tax-free later"
+        }
+      ],
+      "shots": [
+        {
+          "at": "you usually",
+          "view": "wide"
+        },
+        {
+          "at": "A Roth",
+          "view": "close"
+        },
+        {
+          "at": "You pay the",
+          "view": "wide"
+        }
+      ]
+    },
+    {
+      "label": "?",
+      "note": "green",
+      "start": 0.95,
+      "say": "So what's the last jar? A brokerage account. No yearly limit. No waiting for retirement. But there's a catch. You can owe taxes along the way.",
+      "reveal": {
+        "at": "brokerage",
+        "label": "BROKERAGE"
+      },
+      "actions": [
+        {
+          "do": "drop",
+          "at": "No yearly",
+          "color": "#16C95A"
+        }
+      ],
+      "shots": [
+        {
+          "at": "So what's",
+          "view": "close"
+        },
+        {
+          "at": "But there's",
+          "view": "wide"
+        }
+      ],
+      "cards": [
+        {
+          "at": "owe taxes",
+          "icon": "🧾",
+          "text": "Dividends + gains taxed"
+        }
+      ]
+    }
+  ],
+  "outro": "Same paycheck. Five jars. Which one's still empty?",
+  "cta": "Which jar is still empty?",
+  "footer": "FDIC national rates, 12/21/2026 · CIT Bank Platinum Savings, 12/22/2026 (rates change) · IRS · Fidelity. Roth IRAs have income limits. Investments can lose value. Not financial advice.",
+  "facts": [
+    {
+      "claim": "Average interest checking 0.07%, average savings 0.43%",
+      "source": "fdic.gov/national-rates-and-rate-caps, as of 12/21/2026"
+    },
+    {
+      "claim": "CIT Bank Platinum Savings pays 3.75% APY on balances of $400 or more (0.25% below that)",
+      "source": "cit.com/cit-bank/platinum-savings, read 12/22/2026"
+    },
+    {
+      "claim": "Employers may match 401(k) deferrals if the plan permits; traditional deferrals and gains are tax-deferred until distribution",
+      "source": "irs.gov/retirement-plans/plan-sponsor/401k-plan-overview, read 12/22/2026"
+    },
+    {
+      "claim": "Roth IRA contributions are not deductible; qualified distributions are tax-free; income limits apply",
+      "source": "irs.gov/retirement-plans/roth-iras; IR-2026-136, read 12/22/2026"
+    },
+    {
+      "claim": "Brokerage accounts have no contribution limit and allow withdrawals any time; dividends, interest and realized gains are taxable each year",
+      "source": "fidelity.com 'Roth IRA vs. brokerage account', read 12/22/2026"
+    }
+  ]
+}

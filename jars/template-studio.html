@@ -44,7 +44,7 @@ const by=l=>jars.find(j=>j.label===l), beats=S.items.map((it,i)=>({...it,i,s:seg
 let glowAt=1e9;
 beats.forEach(b=>(b.actions||[]).forEach(a=>{ const j=b.j; if(a.glow) glowAt=a.t+.9;
   if(a.do==='drop') j.ev.push({k:'drop',t:a.t,c:hex(a.color),b});
-  if(a.do==='coins') for(let n=0;n<(a.n||4);n++) j.cn.push({t:a.t-.4+n*.2,n});
+  if(a.do==='coins') for(let n=0;n<(a.n||4);n++) j.cn.push({t:a.t-.4+n*.2,n:j.cn.length});
   if(a.do==='pour'){ const src=a.from.map(by); j.ev.push({k:'pour',t:a.t,src,b,c:a.color&&hex(a.color)});
     src.forEach((s,n)=>s.pours.push({t:a.t,to:j,dir:src.length>1?(n%2?-1:1):(s.x>j.x?-1:1)})); } }));
 const P={up:.5,tiltA:.35,tiltB:.8,flowA:.72,flowB:1.95,back:2,end:2.75};
@@ -151,7 +151,7 @@ function drawJar(g,j,t){ const o=pose(j,t), lv=level(j,t), top=-FULL*lv, c=colou
       q=g.createLinearGradient(-84,0,84,0); [[0,.6],[.1,.12],[.3,0],[.7,0],[.9,.12],[1,.6]].forEach(([k,a])=>q.addColorStop(k,`rgba(4,8,6,${a})`)); g.fillStyle=q; g.fillRect(-90,-12,180,260);
       q=g.createLinearGradient(0,0,0,-top); q.addColorStop(0,'rgba(200,235,220,.20)'); q.addColorStop(.5,'rgba(200,235,220,.05)'); q.addColorStop(1,'rgba(220,245,232,.17)'); g.fillStyle=q; g.fillRect(-90,-12,180,260);
       g.save(); g.translate(0,-top); drawCoins(g,j,t,false); g.restore(); }
-    else { surf(); g.fillStyle='rgba(190,225,210,.18)'; g.fill(); }
+    else { surf(); g.fillStyle='rgba(190,225,210,.18)'; g.fill(); g.save(); g.rotate(o.r); g.translate(0,-top); drawCoins(g,j,t,false); g.restore(); }
     // colour, lit from behind
     const lit=(col,a)=>{ const L=mix(col,[255,255,255],.30), K=mix(col,[0,0,0],.42); const r=g.createRadialGradient(-8,-top*.42,8,0,-top*.5,150); r.addColorStop(0,rgba(L,a)); r.addColorStop(.55,rgba(col,a)); r.addColorStop(1,rgba(K,a)); return r; };
     let filled=null; const inkOn=(age,col)=>{ g.save(); surf(); g.clip(); g.imageSmoothingQuality='high'; g.drawImage(inkImage(age,col,null,j.i%2),-84,-4,168,FULL*Math.max(lv,.5)+18); g.restore(); };
