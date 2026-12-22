@@ -1,0 +1,41 @@
+{
+  "title": "Top ETFs to invest in",
+  "subtitle": "(so which one's the best?)",
+  "voice": {"id": "xwJCF4OpyrvnHPQlIyZD", "model": "eleven_multilingual_v2", "speed": 1.08, "gap": 0.18},
+  "intro": "",
+  "items": [
+    {"label": "VOO", "note": "yellow", "start": "water",
+     "say": "Drop your money in V O O, and you own about five hundred of America's biggest companies. The fee? About three dollars a year on ten thousand.",
+     "actions": [{"do": "drop", "at": "your money", "color": "#1657E0"}],
+     "cards": [{"at": "five hundred", "big": "500", "small": "big U.S. companies"}, {"at": "three dollars", "big": "$3", "small": "a year per $10,000"}]},
+    {"label": "SCHD", "note": "blue", "start": "water",
+     "say": "But maybe you want to get paid along the way. So this one's S C H D. About a hundred dividend companies, and it pays out every three months.",
+     "actions": [{"do": "drop", "at": "this one's", "color": "#14A44D"}],
+     "cards": [{"at": "a hundred", "big": "~100", "small": "dividend companies"}, {"at": "every three months", "icon": "💵", "text": "Paid quarterly"}]},
+    {"label": "QQQM", "note": "pink", "start": "water",
+     "say": "Q Q Q M is the spicy one. Heavy on big tech. But in twenty twenty-two, it fell about thirty-two percent. V O O fell eighteen.",
+     "actions": [{"do": "drop", "at": "the spicy", "color": "#F26A0A"}],
+     "cards": [{"at": "thirty-two percent", "big": "-32%", "small": "QQQM in 2022"}, {"at": "eighteen", "big": "-18%", "small": "VOO in 2022"}]},
+    {"label": "VXUS", "note": "green", "start": "water",
+     "say": "But all three of those are mostly America. So V X U S adds almost nine thousand companies from everywhere else.",
+     "actions": [{"do": "drop", "at": "VXUS adds", "color": "#E3174F"}],
+     "cards": [{"at": "nine thousand", "big": "8,800+", "small": "companies outside the U.S."}]},
+    {"label": "?", "note": "yellow", "start": "empty",
+     "say": "So which one's the best? None of them. It's the one you mix yourself. Say you pour V O O and V X U S together. Now you own big America, plus the rest of the world, in two funds. That's your mix. And the best mix is the one you can hold when it drops.",
+     "actions": [{"do": "pour", "at": "you pour", "from": ["VOO", "VXUS"]}],
+     "reveal": {"at": "your mix", "label": "YOUR MIX"},
+     "shots": [{"at": "So which", "view": "wide"}, {"at": "Say you", "view": "pour"}, {"at": "That's your", "view": "close"}],
+     "cards": [{"at": "big America", "big": "2 funds", "small": "big U.S. + the rest of the world"}]}
+  ],
+  "outro": "So what's in your jar?",
+  "cta": "What's in your jar?",
+  "footer": "Vanguard, 11/30/2026 · Schwab, 12/18/2026 · 2022 total returns from Yahoo Finance prices. Investments can lose value. Not financial advice.",
+  "facts": [
+    {"claim": "VOO holds 506 stocks and has a 0.03% expense ratio ($3 a year per $10,000)", "source": "investor.vanguard.com VOO profile, holdings as of 11/30/2026"},
+    {"claim": "SCHD holds 102 positions and tracks the Dow Jones U.S. Dividend 100 Index", "source": "schwabassetmanagement.com, as of 12/18/2026"},
+    {"claim": "SCHD pays quarterly (Mar, Jun, Sep, Dec 2026)", "source": "schwabassetmanagement.com distributions; stockanalysis.com"},
+    {"claim": "2022 total return: QQQM -32.5%, VOO -18.2%", "source": "Calculated from Yahoo Finance dividend-adjusted month-end closes, Dec 2021 to Dec 2022"},
+    {"claim": "VXUS holds 8,852 stocks, all ex-US", "source": "investor.vanguard.com VXUS profile, as of 11/30/2026"},
+    {"claim": "VOO + VXUS covers large U.S. companies plus international. U.S. small and mid caps are left out, so the script says 'big America'", "source": "Fund index definitions"}
+  ]
+}
