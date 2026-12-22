@@ -1,0 +1,42 @@
+{
+  "look": "studio",
+  "title": "Is your Roth IRA invested?",
+  "subtitle": "(check the color)",
+  "titleSeconds": 3.6,
+  "voice": {"id": "xwJCF4OpyrvnHPQlIyZD", "model": "eleven_multilingual_v2", "speed": 1.05, "gap": 0.22},
+  "items": [
+    {"label": "ROTH IRA", "note": "green", "start": 0.58,
+     "say": "You put money in your Roth I R A. But look closer. A year later, the water's still clear.",
+     "actions": [{"do": "coins", "at": "put money", "n": 5}],
+     "shots": [{"at": "You put", "view": "close"}]},
+    {"jar": "ROTH IRA",
+     "say": "Because a Roth I R A isn't an investment. It's just the jar. And Vanguard found more than half the people who put money straight into an I R A were still sitting in cash a year later.",
+     "shots": [{"at": "Because", "view": "wide"}],
+     "cards": [{"at": "just the jar", "icon": "🫙", "text": "Account, not investment"}, {"at": "more than half", "big": "55%", "small": "still in cash after 12 months"}]},
+    {"label": "VTI", "note": "white", "start": 0.95,
+     "say": "So where does the color come from? This is V T I. About thirty-five hundred U.S. companies.",
+     "actions": [{"do": "drop", "at": "This is", "color": "#1F6BFF"}],
+     "cards": [{"at": "thirty-five hundred", "big": "3,500", "small": "U.S. companies"}]},
+    {"label": "VXUS", "note": "white", "start": 0.95,
+     "say": "This is V X U S. Almost nine thousand more, from everywhere else.",
+     "actions": [{"do": "drop", "at": "This is", "color": "#FFCB1F"}],
+     "cards": [{"at": "nine thousand", "big": "8,800+", "small": "companies outside the U.S."}]},
+    {"label": "VT", "note": "white", "start": 0,
+     "say": "But if you don't want to pick? Pour them together. That's basically V T. The whole world, in one jar.",
+     "actions": [{"do": "pour", "at": "Pour them", "from": ["VTI", "VXUS"], "color": "#16C95A"}],
+     "cards": [{"at": "The whole world", "big": "1 jar", "small": "about 10,000 companies"}]},
+    {"jar": "ROTH IRA",
+     "say": "Now pour that into your Roth. Same jar. Same money. But now, it's actually invested.",
+     "actions": [{"do": "pour", "at": "pour that", "from": ["VT"], "glow": true}],
+     "shots": [{"at": "Now pour", "view": "pour"}, {"at": "Same jar", "view": "close"}]}
+  ],
+  "outro": "So go check yours. Clear? Or color?",
+  "cta": "Clear or color?",
+  "footer": "Vanguard fund pages, 11/30/2026. 55%: Vanguard sample of 2022 direct IRA contributions, all IRA types. Invested money can lose value. Not financial advice.",
+  "facts": [
+    {"claim": "55% of sampled investors who made direct contributions to Vanguard IRAs in 2022 were still in cash or cash equivalents after 12 months", "source": "investor.vanguard.com 'The sticky IRA cash trap', Aug 2, 2024. All IRA types, Vanguard customers only."},
+    {"claim": "VTI holds 3,486 stocks", "source": "investor.vanguard.com, as of 11/30/2026"},
+    {"claim": "VXUS holds 8,852 stocks, all ex-US", "source": "investor.vanguard.com, as of 11/30/2026"},
+    {"claim": "VT holds 10,142 stocks. 'VTI + VXUS' is an approximation: VT tracks FTSE Global All Cap", "source": "investor.vanguard.com, as of 11/30/2026"}
+  ]
+}

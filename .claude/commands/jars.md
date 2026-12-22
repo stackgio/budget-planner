@@ -14,16 +14,16 @@ Go from topic to a finished, checked MP4 without asking for editing instructions
 
 ## The format
 1. **Open on a close-up:** jar 1 gets its dye in the first second, with the title on screen. No spoken intro.
-2. **3–6 jars** (5 is best), each one idea. The final jar is labelled `?` in every shot until it is revealed. That is why people stay.
+2. **3–6 jars**, each one idea. Keep one question open until the end: an unrevealed `?` jar, or a problem jar that only gets fixed last.
 3. **The jar must show the point.** Drop = put money in. Pour two into one = a combination. Clear water = nothing happened. Same dye = same holdings. If the picture doesn't explain the line, rewrite the line.
 4. Link jars with BUT / SO, never "and then" (see the `stackgio-storytelling` skill).
-5. The last jar is the twist, then a short question for the comments. 35–50s in total, about 110–140 words.
+5. Use the `?` jar or the return-to-jar-one payoff, not both. End on the twist, then a short question for the comments. 35–50s in total, about 110–140 words.
 
 ## Facts
 Verify every number with a primary source from this month (fund company, IRS, FDIC, bank). Log it in `spec.facts` with source and date. Can't verify it? Remove it. The footer names the sources and says "Not financial advice."
 
 ## `jars/projects/<slug>/spec.json`
-Copy `jars/projects/etf-jars/spec.json` and change it. Never overwrite another project.
+Start from an existing project's spec (see Looks). Never overwrite another project.
 
 | field | meaning |
 |---|---|
@@ -41,6 +41,26 @@ Copy `jars/projects/etf-jars/spec.json` and change it. Never overwrite another p
 
 Every `at` is a phrase from that jar's `say`, with tickers joined (`VTI`, not `V T I`). `build.py` stops with an error if it isn't found.
 Allow about 2.6s of speech after a pour cue, and 1.5s after a drop.
+
+## Looks
+- **`"look": "studio"` (default for new videos):** matte black and green set, ray-traced glass, gliding camera, table reflections. Copy `jars/projects/roth-clear-water/spec.json`.
+- No `look`: the first version, a warm kitchen with a white table (`etf-jars`). `circle` only works here.
+
+Studio extras:
+| field | meaning |
+|---|---|
+| `items[].jar` | instead of `label`: the story returns to an earlier jar without adding a new one |
+| `items[].start` | a fill level from 0 to 1 (each pour moves 0.42 per source jar) |
+| `{"do":"coins","at","n"}` | gold coins fall in and stay at the bottom |
+| `"color"` on a pour | the mixed color (blue + yellow = brand green) |
+| `"glow": true` on a pour | the set lights turn from white to green. Use once, on the payoff |
+| `shots[].view` | also `pour` |
+
+**Best structure so far:** open on the problem jar, build the colors, then pour the answer back into that first jar. One idea per video beats a list. Aim for 30–35s.
+
+The glass, set and coins are pre-rendered in `jars/plates/`. Only re-run `plates.py` (needs `pip install bpy`) and `plates_webp.sh` to change the look itself.
+
+The creator is starting to use their own voice. Offer the script to record, and treat Stack voice as a stand-in.
 
 ## Make it
 ```bash

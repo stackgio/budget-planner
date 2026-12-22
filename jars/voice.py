@@ -71,7 +71,7 @@ def main():
     for kind, i, s0, s1 in offs:
         ws = join_tickers([w for w in words if s0 <= w["c"] < s1])
         seg_out.append({"kind": kind, "i": i, "s": ws[0]["s"], "e": ws[-1]["e"]}); allw += ws
-        print(f"  {ws[0]['s']:6.2f}-{ws[-1]['e']:6.2f}  {spec['items'][i]['label'] if kind == 'item' else kind}")
+        print(f"  {ws[0]['s']:6.2f}-{ws[-1]['e']:6.2f}  {(spec['items'][i].get('label') or spec['items'][i]['jar']) if kind == 'item' else kind}")
     json.dump({"sig": sig, "file": os.path.basename(out), "duration": round(rv.duration(out), 3), "words": allw, "segments": seg_out}, open(tlp, "w"), indent=1)
 
 

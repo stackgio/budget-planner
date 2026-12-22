@@ -4,8 +4,8 @@ import base64, json, pathlib, re, sys
 here = pathlib.Path(__file__).parent; proj = pathlib.Path(sys.argv[1])
 spec, tl = json.loads((proj / "spec.json").read_text()), json.loads((proj / "timeline.json").read_text())
 norm = lambda s: re.sub(r"[^a-z0-9]", "", s.lower().replace("’", "'"))
-labels = [it["label"] for it in spec["items"]]
-if not 3 <= len(labels) <= 6: sys.exit("use 3 to 6 jars")
+labels = [it.get("label") or it["jar"] for it in spec["items"]]
+if not 3 <= len(set(labels)) <= 6: sys.exit("use 3 to 6 jars")
 
 def cue(i, phrase):
     sg = next(s for s in tl["segments"] if s["kind"] == "item" and s["i"] == i)
@@ -24,8 +24,12 @@ for i, it in enumerate(spec["items"]):
             if f not in labels[:i]: sys.exit(f"{labels[i]}: can only pour from an earlier jar, not {f}")
     for c in it.get("circle", []):
         if c["jar"] not in labels: sys.exit(f"circle: no jar called {c['jar']}")
-html = (here / "template.html").read_text()
+studio = spec.get("look") == "studio"
+html = (here / ("template-studio.html" if studio else "template.html")).read_text()
 for f in ("anton", "gochi", "montserrat"):
     html = html.replace(f"%{f}%", base64.b64encode((here / f"fonts/{f}.woff2").read_bytes()).decode())
+if studio:   # inline the ray-traced plates so the page is one self-contained file
+    P = {f.stem: "data:image/webp;base64," + base64.b64encode(f.read_bytes()).decode() for f in sorted((here / "plates").glob("*.webp"))}
+    html = html.replace("/*PLATES*/null", json.dumps(P))
 data = json.dumps({"spec": spec, "tl": tl}, ensure_ascii=False).replace("</", "<\\/")
 (proj / "jars.html").write_text(html.replace("/*DATA*/null", data)); print("wrote", proj / "jars.html")
