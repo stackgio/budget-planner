@@ -3,3 +3,4 @@ projects/*/parts.txt
 projects/*/jars.silent.mp4
 projects/*/still_*.png
 __pycache__/
+plates/*.png
