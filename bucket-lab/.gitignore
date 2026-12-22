@@ -1,0 +1,7 @@
+node_modules/
+.cache/
+output/*/qc/
+output/**/*.draft.*
+output/**/*.guides.*
+assets/voice/**/*.bak
+

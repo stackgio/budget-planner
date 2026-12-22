@@ -1,0 +1,106 @@
+{
+  "title": "Index Funds vs Accounts vs Hype Tickers",
+  "topic": "Index Funds vs Accounts vs Hype Tickers",
+  "lens": "They aren't competitors. The account is the bucket, and the investment is what you pour in.",
+  "chip": "Accounts vs funds vs hype",
+  "brand": "Stack With Gio",
+  "disclaimer": "Educational only, not financial advice. Investing involves risk, including possible loss of money.",
+  "sfx": "minimal",
+  "wpm": 165,
+  "targetSec": [60, 90],
+  "buckets": [
+    {"id": "roth", "label": "Roth IRA", "icon": "umbrella", "color": "#3B6FD4", "level": 0},
+    {"id": "index", "label": "Index fund", "icon": "basket", "color": "#1E9E57", "level": 0.74},
+    {"id": "k401", "label": "401(k)", "icon": "briefcase", "color": "#7A5AC8", "level": 0},
+    {"id": "cash", "label": "Cash", "icon": "coin", "color": "#E2A72E", "level": 0.74},
+    {"id": "hype", "label": "Hype ticker", "icon": "flame", "color": "#D9472F", "level": 0.74}
+  ],
+  "beats": [
+    {
+      "id": "hook",
+      "role": "hook",
+      "say": "Your Roth IRA is not an investment. It's a bucket.",
+      "actions": [{"do": "focus", "buckets": ["roth"], "at": 0.7}],
+      "visuals": [
+        {"kind": "headline", "text": "Your Roth IRA is not an investment", "accent": "not"},
+        {"kind": "metaphor", "at": "It's a bucket", "left": {"icon": "umbrella", "label": "Roth IRA"}, "right": {"icon": "bucket", "label": "A bucket"}, "rightAt": "bucket"}
+      ]
+    },
+    {
+      "id": "mixup",
+      "say": "But online, these five get thrown around like they're all the same thing. So let's sort the shelf.",
+      "actions": [{"do": "reset"}, {"do": "swap", "buckets": ["index", "k401"], "at": "sort"}],
+      "visuals": [{"kind": "headline", "text": "Same thing? Nope.", "strike": "Same thing?"}]
+    },
+    {
+      "id": "sort",
+      "say": "Roth IRA, 401(k). Those are accounts. Empty buckets, with their own tax rules. Cash, index funds, hype tickers. That's the stuff you pour in.",
+      "actions": [{"do": "focus", "buckets": ["roth", "k401"]}, {"do": "focus", "buckets": ["cash", "index", "hype"], "at": "Cash"}],
+      "visuals": [
+        {"kind": "card", "title": "Accounts", "body": "They hold things. The tax rules live here.", "icon": "bucket", "color": "#3B6FD4"},
+        {"kind": "card", "at": "Cash", "title": "What goes inside", "body": "This part can grow, or shrink.", "icon": "coin", "color": "#1E9E57"}
+      ]
+    },
+    {
+      "id": "trap",
+      "say": "Here's the trap. You open a Roth, move some money in, and feel like an investor. But that money can land as cash, and just sit there until you pick something.",
+      "visuals": [
+        {"kind": "headline", "text": "Here's the trap", "accent": "trap"},
+        {"kind": "mix", "at": "You open", "into": "roth", "pours": [{"bucket": "cash", "amount": 0.45, "at": "move some"}]},
+        {"kind": "myth", "at": "But that money", "myth": "Money in = invested", "truth": "It can sit there as cash", "strikeAt": "land as cash", "truthAt": "just sit there"}
+      ],
+      "actions": [{"do": "focus", "buckets": ["roth"]}, {"do": "focus", "buckets": ["roth", "cash"], "at": "move some"}, {"do": "level", "buckets": ["roth"], "to": 0.4, "with": "cash", "at": "land as cash"}],
+      "callouts": [{"text": "Not invested yet", "bucket": "roth", "at": "just sit there"}]
+    },
+    {
+      "id": "rehook",
+      "role": "retention",
+      "say": "So what do you pour in? This is where it gets messy.",
+      "actions": [{"do": "reset"}, {"do": "level", "buckets": ["roth"], "to": 0}],
+      "visuals": [{"kind": "headline", "text": "So what do you pour in?", "accent": "pour in?"}]
+    },
+    {
+      "id": "index",
+      "say": "Pour in an index fund, and you get a tiny slice of a whole basket of companies. It can still drop. But no single company is the whole bucket.",
+      "visuals": [{"kind": "mix", "into": "roth", "pours": [{"bucket": "index", "amount": 0.72, "at": "index fund"}], "reaction": "blend", "result": "A whole basket"}],
+      "callouts": [{"text": "Can still lose value", "bucket": "index", "at": "still drop"}]
+    },
+    {
+      "id": "hype",
+      "say": "Now pour in a hype ticker instead. Same bucket. Same tax rules. But now you're riding on one company, and whatever the internet says about it this week.",
+      "visuals": [{"kind": "mix", "into": "roth", "pours": [{"bucket": "hype", "amount": 0.72, "at": "hype ticker"}], "reaction": "fizz", "result": "One company"}],
+      "callouts": [{"text": "Same bucket, same rules", "bucket": "roth", "at": "Same bucket"}]
+    },
+    {
+      "id": "split",
+      "say": "Some people pour both. Say ninety percent index, ten percent hype. That's an example, not a recipe. But the bigger that red slice gets, the more your bucket rides on one company.",
+      "visuals": [
+        {"kind": "mix", "into": "roth", "pours": [{"bucket": "index", "amount": 0.648, "at": "pour both"}, {"bucket": "hype", "amount": 0.072, "at": "ten percent"}], "reaction": "layers"},
+        {"kind": "split", "at": "That's an example", "left": "index", "right": "hype", "percent": 90, "steps": [{"at": "bigger", "percent": 45}], "note": "Example only, not a recommendation"}
+      ]
+    },
+    {
+      "id": "use-it",
+      "say": "So next time someone says, I've got a Roth, ask two things. Which bucket? And what's in it?",
+      "actions": [{"do": "reset"}, {"do": "focus", "buckets": ["roth", "k401"], "at": "Which bucket"}, {"do": "focus", "buckets": ["cash", "index", "hype"], "at": "what's in it"}],
+      "visuals": [{"kind": "checklist", "title": "Two questions", "items": [{"text": "Which bucket?", "at": "Which bucket"}, {"text": "What's in it?", "at": "what's in it"}]}]
+    },
+    {
+      "id": "cta",
+      "role": "cta",
+      "say": "The account is the bucket. What you pour in is the investment. Go check what's in yours.",
+      "visuals": [
+        {"kind": "metaphor", "left": {"icon": "bucket", "label": "The account"}, "right": {"icon": "basket", "label": "The investment"}, "link": "+", "rightAt": "What you pour in"},
+        {"kind": "headline", "at": "Go check", "text": "Go check what's in yours", "accent": "yours"}
+      ]
+    }
+  ],
+  "facts": [
+    {"claim": "IRAs are tax-advantaged investment accounts; Roth IRAs have their own tax rules", "source": "investor.gov, Individual Retirement Accounts; irs.gov/retirement-plans/roth-iras"},
+    {"claim": "An index fund is a mutual fund or ETF that seeks to track a market index, which measures a basket of securities", "source": "investor.gov, Index Funds"},
+    {"claim": "Index funds carry the same general risks as the securities they track, so they can lose value", "source": "investor.gov, Index Funds"},
+    {"claim": "A large share of a portfolio in one investment raises the risk of amplified losses (concentration risk)", "source": "finra.org, Concentrate on Concentration Risk"},
+    {"claim": "Short-term investing based on social media carries significant risk", "source": "investor.gov, Investor Alert: Thinking About Investing in the Latest Hot Stock?"},
+    {"claim": "90/10 is a made-up example for the split meter, not an allocation from any source", "source": "illustration, labelled on screen"}
+  ]
+}
