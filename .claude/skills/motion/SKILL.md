@@ -34,6 +34,7 @@ Everything runs from `video/` (the existing Remotion project; `cd "$(git rev-par
 | Historical data engine | `.claude/commands/graph.md` + `scripts/fetch_prices.py`, `scripts/compute.py` |
 
 Reference files for this skill. Read the ones the step needs:
+- [video/LIKED_VIDEOS.md](../../../video/LIKED_VIDEOS.md): styles the creator has approved, with files to copy. **Read every run.** When the creator names one of these styles, it overrides the default look in `style.md`.
 - [reference/style.md](reference/style.md): the Editorial Motion identity, Marcus rules, visual-variety rules, anti-patterns. **Read every run.**
 - [reference/modes.md](reference/modes.md): the 7 video modes, with scene recipes, durations and data rules
 - [reference/audio.md](reference/audio.md): the ElevenLabs audio-first workflow and its fallbacks
