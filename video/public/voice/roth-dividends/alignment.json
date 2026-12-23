@@ -1,0 +1,1094 @@
+{
+ "words": [
+  {
+   "text": "My",
+   "start": 0.08,
+   "end": 0.2
+  },
+  {
+   "text": "Roth",
+   "start": 0.3,
+   "end": 0.52
+  },
+  {
+   "text": "IRA",
+   "start": 0.6,
+   "end": 1.04
+  },
+  {
+   "text": "just",
+   "start": 1.14,
+   "end": 1.32
+  },
+  {
+   "text": "paid",
+   "start": 1.38,
+   "end": 1.6
+  },
+  {
+   "text": "me",
+   "start": 1.64,
+   "end": 1.72
+  },
+  {
+   "text": "for",
+   "start": 1.78,
+   "end": 1.9
+  },
+  {
+   "text": "doing",
+   "start": 1.94,
+   "end": 2.2
+  },
+  {
+   "text": "nothing.",
+   "start": 2.28,
+   "end": 2.66
+  },
+  {
+   "text": "Two",
+   "start": 3.12,
+   "end": 3.26
+  },
+  {
+   "text": "ETFs",
+   "start": 3.38,
+   "end": 3.86
+  },
+  {
+   "text": "I",
+   "start": 3.94,
+   "end": 4.019
+  },
+  {
+   "text": "own",
+   "start": 4.08,
+   "end": 4.3
+  },
+  {
+   "text": "just",
+   "start": 4.36,
+   "end": 4.54
+  },
+  {
+   "text": "paid",
+   "start": 4.6,
+   "end": 4.74
+  },
+  {
+   "text": "me",
+   "start": 4.76,
+   "end": 4.92
+  },
+  {
+   "text": "dividends",
+   "start": 4.96,
+   "end": 5.36
+  },
+  {
+   "text": "into",
+   "start": 5.4,
+   "end": 5.56
+  },
+  {
+   "text": "my",
+   "start": 5.6,
+   "end": 5.7
+  },
+  {
+   "text": "account.",
+   "start": 5.74,
+   "end": 6.14
+  },
+  {
+   "text": "VXUS",
+   "start": 6.54,
+   "end": 7.22
+  },
+  {
+   "text": "paid",
+   "start": 7.3,
+   "end": 7.46
+  },
+  {
+   "text": "me",
+   "start": 7.5,
+   "end": 7.64
+  },
+  {
+   "text": "$16.66,",
+   "start": 7.7,
+   "end": 9.58
+  },
+  {
+   "text": "and",
+   "start": 9.88,
+   "end": 10.0
+  },
+  {
+   "text": "VYM",
+   "start": 10.06,
+   "end": 10.66
+  },
+  {
+   "text": "paid",
+   "start": 10.76,
+   "end": 10.92
+  },
+  {
+   "text": "me",
+   "start": 10.96,
+   "end": 11.08
+  },
+  {
+   "text": "$3.10.",
+   "start": 11.16,
+   "end": 12.52
+  },
+  {
+   "text": "That's",
+   "start": 12.92,
+   "end": 13.14
+  },
+  {
+   "text": "$19.76",
+   "start": 13.22,
+   "end": 15.22
+  },
+  {
+   "text": "total,",
+   "start": 15.32,
+   "end": 15.66
+  },
+  {
+   "text": "and",
+   "start": 15.88,
+   "end": 15.94
+  },
+  {
+   "text": "I",
+   "start": 16.0,
+   "end": 16.079
+  },
+  {
+   "text": "didn't",
+   "start": 16.1,
+   "end": 16.3
+  },
+  {
+   "text": "sell",
+   "start": 16.36,
+   "end": 16.52
+  },
+  {
+   "text": "a",
+   "start": 16.58,
+   "end": 16.7
+  },
+  {
+   "text": "single",
+   "start": 16.78,
+   "end": 17.04
+  },
+  {
+   "text": "share.",
+   "start": 17.14,
+   "end": 17.46
+  },
+  {
+   "text": "Here's",
+   "start": 17.88,
+   "end": 18.08
+  },
+  {
+   "text": "why.",
+   "start": 18.14,
+   "end": 18.36
+  },
+  {
+   "text": "When",
+   "start": 18.8,
+   "end": 18.88
+  },
+  {
+   "text": "you",
+   "start": 18.92,
+   "end": 19.0
+  },
+  {
+   "text": "buy",
+   "start": 19.04,
+   "end": 19.18
+  },
+  {
+   "text": "a",
+   "start": 19.22,
+   "end": 19.3
+  },
+  {
+   "text": "stock,",
+   "start": 19.38,
+   "end": 19.7
+  },
+  {
+   "text": "you",
+   "start": 19.94,
+   "end": 20.02
+  },
+  {
+   "text": "own",
+   "start": 20.08,
+   "end": 20.2
+  },
+  {
+   "text": "a",
+   "start": 20.24,
+   "end": 20.3
+  },
+  {
+   "text": "tiny",
+   "start": 20.38,
+   "end": 20.68
+  },
+  {
+   "text": "piece",
+   "start": 20.78,
+   "end": 20.96
+  },
+  {
+   "text": "of",
+   "start": 21.0,
+   "end": 21.06
+  },
+  {
+   "text": "a",
+   "start": 21.1,
+   "end": 21.14
+  },
+  {
+   "text": "company,",
+   "start": 21.18,
+   "end": 21.54
+  },
+  {
+   "text": "and",
+   "start": 21.82,
+   "end": 21.9
+  },
+  {
+   "text": "some",
+   "start": 21.98,
+   "end": 22.16
+  },
+  {
+   "text": "companies",
+   "start": 22.2,
+   "end": 22.56
+  },
+  {
+   "text": "share",
+   "start": 22.6,
+   "end": 22.76
+  },
+  {
+   "text": "their",
+   "start": 22.8,
+   "end": 22.92
+  },
+  {
+   "text": "profits",
+   "start": 22.96,
+   "end": 23.32
+  },
+  {
+   "text": "with",
+   "start": 23.36,
+   "end": 23.48
+  },
+  {
+   "text": "you.",
+   "start": 23.52,
+   "end": 23.62
+  },
+  {
+   "text": "That's",
+   "start": 23.92,
+   "end": 24.1
+  },
+  {
+   "text": "called",
+   "start": 24.14,
+   "end": 24.44
+  },
+  {
+   "text": "a",
+   "start": 24.5,
+   "end": 24.62
+  },
+  {
+   "text": "dividend.",
+   "start": 24.66,
+   "end": 25.12
+  },
+  {
+   "text": "An",
+   "start": 25.48,
+   "end": 25.6
+  },
+  {
+   "text": "ETF",
+   "start": 25.66,
+   "end": 26.18
+  },
+  {
+   "text": "is",
+   "start": 26.26,
+   "end": 26.38
+  },
+  {
+   "text": "just",
+   "start": 26.46,
+   "end": 26.6
+  },
+  {
+   "text": "a",
+   "start": 26.64,
+   "end": 26.78
+  },
+  {
+   "text": "basket",
+   "start": 26.82,
+   "end": 27.18
+  },
+  {
+   "text": "of",
+   "start": 27.2,
+   "end": 27.28
+  },
+  {
+   "text": "those",
+   "start": 27.32,
+   "end": 27.46
+  },
+  {
+   "text": "stocks,",
+   "start": 27.54,
+   "end": 27.88
+  },
+  {
+   "text": "so",
+   "start": 28.18,
+   "end": 28.24
+  },
+  {
+   "text": "when",
+   "start": 28.28,
+   "end": 28.36
+  },
+  {
+   "text": "those",
+   "start": 28.4,
+   "end": 28.56
+  },
+  {
+   "text": "companies",
+   "start": 28.6,
+   "end": 28.98
+  },
+  {
+   "text": "pay",
+   "start": 29.04,
+   "end": 29.22
+  },
+  {
+   "text": "those",
+   "start": 29.26,
+   "end": 29.44
+  },
+  {
+   "text": "dividends,",
+   "start": 29.48,
+   "end": 29.92
+  },
+  {
+   "text": "my",
+   "start": 30.18,
+   "end": 30.36
+  },
+  {
+   "text": "ETF",
+   "start": 30.42,
+   "end": 30.86
+  },
+  {
+   "text": "shares",
+   "start": 30.94,
+   "end": 31.2
+  },
+  {
+   "text": "that",
+   "start": 31.26,
+   "end": 31.38
+  },
+  {
+   "text": "money",
+   "start": 31.42,
+   "end": 31.6
+  },
+  {
+   "text": "with",
+   "start": 31.64,
+   "end": 31.78
+  },
+  {
+   "text": "me.",
+   "start": 31.82,
+   "end": 32.02
+  },
+  {
+   "text": "VXUS",
+   "start": 32.479,
+   "end": 33.12
+  },
+  {
+   "text": "pays",
+   "start": 33.22,
+   "end": 33.4
+  },
+  {
+   "text": "me",
+   "start": 33.44,
+   "end": 33.54
+  },
+  {
+   "text": "from",
+   "start": 33.58,
+   "end": 33.7
+  },
+  {
+   "text": "companies",
+   "start": 33.76,
+   "end": 34.18
+  },
+  {
+   "text": "outside",
+   "start": 34.24,
+   "end": 34.7
+  },
+  {
+   "text": "the",
+   "start": 34.74,
+   "end": 34.82
+  },
+  {
+   "text": "US,",
+   "start": 34.88,
+   "end": 35.2
+  },
+  {
+   "text": "while",
+   "start": 35.48,
+   "end": 35.62
+  },
+  {
+   "text": "VYM",
+   "start": 35.68,
+   "end": 36.26
+  },
+  {
+   "text": "holds",
+   "start": 36.32,
+   "end": 36.54
+  },
+  {
+   "text": "US",
+   "start": 36.66,
+   "end": 36.9
+  },
+  {
+   "text": "companies",
+   "start": 36.98,
+   "end": 37.38
+  },
+  {
+   "text": "known",
+   "start": 37.42,
+   "end": 37.62
+  },
+  {
+   "text": "for",
+   "start": 37.66,
+   "end": 37.74
+  },
+  {
+   "text": "bigger",
+   "start": 37.84,
+   "end": 38.04
+  },
+  {
+   "text": "dividends.",
+   "start": 38.12,
+   "end": 38.58
+  },
+  {
+   "text": "Best",
+   "start": 39.0,
+   "end": 39.14
+  },
+  {
+   "text": "part?",
+   "start": 39.22,
+   "end": 39.4
+  },
+  {
+   "text": "Since",
+   "start": 39.8,
+   "end": 39.96
+  },
+  {
+   "text": "both",
+   "start": 40.06,
+   "end": 40.26
+  },
+  {
+   "text": "sit",
+   "start": 40.32,
+   "end": 40.46
+  },
+  {
+   "text": "inside",
+   "start": 40.5,
+   "end": 40.8
+  },
+  {
+   "text": "my",
+   "start": 40.84,
+   "end": 40.96
+  },
+  {
+   "text": "Roth",
+   "start": 41.02,
+   "end": 41.22
+  },
+  {
+   "text": "IRA,",
+   "start": 41.3,
+   "end": 41.68
+  },
+  {
+   "text": "I",
+   "start": 42.04,
+   "end": 42.12
+  },
+  {
+   "text": "don't",
+   "start": 42.16,
+   "end": 42.34
+  },
+  {
+   "text": "owe",
+   "start": 42.38,
+   "end": 42.5
+  },
+  {
+   "text": "taxes",
+   "start": 42.56,
+   "end": 42.92
+  },
+  {
+   "text": "on",
+   "start": 42.96,
+   "end": 43.02
+  },
+  {
+   "text": "those",
+   "start": 43.06,
+   "end": 43.22
+  },
+  {
+   "text": "payouts",
+   "start": 43.28,
+   "end": 43.58
+  },
+  {
+   "text": "as",
+   "start": 43.64,
+   "end": 43.72
+  },
+  {
+   "text": "they",
+   "start": 43.76,
+   "end": 43.84
+  },
+  {
+   "text": "grow.",
+   "start": 43.9,
+   "end": 44.14
+  },
+  {
+   "text": "Now,",
+   "start": 44.64,
+   "end": 44.8
+  },
+  {
+   "text": "I",
+   "start": 44.98,
+   "end": 45.02
+  },
+  {
+   "text": "could",
+   "start": 45.04,
+   "end": 45.2
+  },
+  {
+   "text": "easily",
+   "start": 45.28,
+   "end": 45.62
+  },
+  {
+   "text": "take",
+   "start": 45.66,
+   "end": 45.84
+  },
+  {
+   "text": "that",
+   "start": 45.88,
+   "end": 46.04
+  },
+  {
+   "text": "$19.76",
+   "start": 46.1,
+   "end": 47.88
+  },
+  {
+   "text": "and",
+   "start": 47.98,
+   "end": 48.06
+  },
+  {
+   "text": "go",
+   "start": 48.14,
+   "end": 48.22
+  },
+  {
+   "text": "buy",
+   "start": 48.28,
+   "end": 48.42
+  },
+  {
+   "text": "some",
+   "start": 48.48,
+   "end": 48.58
+  },
+  {
+   "text": "Chipotle,",
+   "start": 48.62,
+   "end": 49.12
+  },
+  {
+   "text": "but",
+   "start": 49.38,
+   "end": 49.46
+  },
+  {
+   "text": "instead,",
+   "start": 49.5,
+   "end": 49.92
+  },
+  {
+   "text": "I",
+   "start": 50.22,
+   "end": 50.26
+  },
+  {
+   "text": "have",
+   "start": 50.3,
+   "end": 50.5
+  },
+  {
+   "text": "DRIP",
+   "start": 50.56,
+   "end": 50.84
+  },
+  {
+   "text": "turned",
+   "start": 50.9,
+   "end": 51.12
+  },
+  {
+   "text": "on,",
+   "start": 51.2,
+   "end": 51.34
+  },
+  {
+   "text": "a",
+   "start": 51.62,
+   "end": 51.74
+  },
+  {
+   "text": "dividend",
+   "start": 51.78,
+   "end": 52.16
+  },
+  {
+   "text": "reinvestment",
+   "start": 52.26,
+   "end": 52.82
+  },
+  {
+   "text": "plan.",
+   "start": 52.9,
+   "end": 53.18
+  },
+  {
+   "text": "So",
+   "start": 53.58,
+   "end": 53.72
+  },
+  {
+   "text": "Robinhood",
+   "start": 53.78,
+   "end": 54.2
+  },
+  {
+   "text": "automatically",
+   "start": 54.38,
+   "end": 54.96
+  },
+  {
+   "text": "took",
+   "start": 55.02,
+   "end": 55.18
+  },
+  {
+   "text": "that",
+   "start": 55.24,
+   "end": 55.38
+  },
+  {
+   "text": "cash",
+   "start": 55.44,
+   "end": 55.74
+  },
+  {
+   "text": "and",
+   "start": 55.84,
+   "end": 55.92
+  },
+  {
+   "text": "bought",
+   "start": 55.98,
+   "end": 56.14
+  },
+  {
+   "text": "me",
+   "start": 56.16,
+   "end": 56.3
+  },
+  {
+   "text": "more",
+   "start": 56.38,
+   "end": 56.62
+  },
+  {
+   "text": "shares",
+   "start": 56.68,
+   "end": 57.0
+  },
+  {
+   "text": "of",
+   "start": 57.04,
+   "end": 57.12
+  },
+  {
+   "text": "those",
+   "start": 57.16,
+   "end": 57.28
+  },
+  {
+   "text": "exact",
+   "start": 57.32,
+   "end": 57.86
+  },
+  {
+   "text": "same",
+   "start": 57.94,
+   "end": 58.2
+  },
+  {
+   "text": "ETFs.",
+   "start": 58.26,
+   "end": 58.84
+  },
+  {
+   "text": "Now,",
+   "start": 59.26,
+   "end": 59.5
+  },
+  {
+   "text": "those",
+   "start": 59.74,
+   "end": 59.94
+  },
+  {
+   "text": "new",
+   "start": 59.98,
+   "end": 60.08
+  },
+  {
+   "text": "shares",
+   "start": 60.16,
+   "end": 60.44
+  },
+  {
+   "text": "earn",
+   "start": 60.52,
+   "end": 60.64
+  },
+  {
+   "text": "me",
+   "start": 60.68,
+   "end": 60.8
+  },
+  {
+   "text": "even",
+   "start": 60.86,
+   "end": 61.04
+  },
+  {
+   "text": "more",
+   "start": 61.18,
+   "end": 61.36
+  },
+  {
+   "text": "dividends",
+   "start": 61.44,
+   "end": 61.84
+  },
+  {
+   "text": "next",
+   "start": 61.9,
+   "end": 62.08
+  },
+  {
+   "text": "payout",
+   "start": 62.14,
+   "end": 62.48
+  },
+  {
+   "text": "without",
+   "start": 62.72,
+   "end": 63.02
+  },
+  {
+   "text": "another",
+   "start": 63.08,
+   "end": 63.44
+  },
+  {
+   "text": "dollar",
+   "start": 63.54,
+   "end": 63.82
+  },
+  {
+   "text": "coming",
+   "start": 63.9,
+   "end": 64.08
+  },
+  {
+   "text": "out",
+   "start": 64.12,
+   "end": 64.2
+  },
+  {
+   "text": "of",
+   "start": 64.22,
+   "end": 64.28
+  },
+  {
+   "text": "my",
+   "start": 64.3,
+   "end": 64.42
+  },
+  {
+   "text": "paycheck.",
+   "start": 64.459,
+   "end": 64.9
+  },
+  {
+   "text": "Sure,",
+   "start": 65.34,
+   "end": 65.58
+  },
+  {
+   "text": "$19",
+   "start": 65.82,
+   "end": 66.52
+  },
+  {
+   "text": "isn't",
+   "start": 66.64,
+   "end": 66.84
+  },
+  {
+   "text": "changing",
+   "start": 66.88,
+   "end": 67.16
+  },
+  {
+   "text": "my",
+   "start": 67.18,
+   "end": 67.3
+  },
+  {
+   "text": "life",
+   "start": 67.34,
+   "end": 67.52
+  },
+  {
+   "text": "today,",
+   "start": 67.58,
+   "end": 67.9
+  },
+  {
+   "text": "but",
+   "start": 68.18,
+   "end": 68.38
+  },
+  {
+   "text": "every",
+   "start": 68.46,
+   "end": 68.72
+  },
+  {
+   "text": "snowball",
+   "start": 68.84,
+   "end": 69.2
+  },
+  {
+   "text": "starts",
+   "start": 69.32,
+   "end": 69.56
+  },
+  {
+   "text": "small,",
+   "start": 69.66,
+   "end": 69.96
+  },
+  {
+   "text": "and",
+   "start": 70.22,
+   "end": 70.3
+  },
+  {
+   "text": "compounding",
+   "start": 70.4,
+   "end": 70.98
+  },
+  {
+   "text": "turns",
+   "start": 71.04,
+   "end": 71.28
+  },
+  {
+   "text": "those",
+   "start": 71.34,
+   "end": 71.5
+  },
+  {
+   "text": "small",
+   "start": 71.58,
+   "end": 71.76
+  },
+  {
+   "text": "payouts",
+   "start": 71.86,
+   "end": 72.28
+  },
+  {
+   "text": "into",
+   "start": 72.32,
+   "end": 72.5
+  },
+  {
+   "text": "bigger",
+   "start": 72.64,
+   "end": 72.84
+  },
+  {
+   "text": "checks",
+   "start": 72.96,
+   "end": 73.22
+  },
+  {
+   "text": "over",
+   "start": 73.26,
+   "end": 73.42
+  },
+  {
+   "text": "time.",
+   "start": 73.48,
+   "end": 73.78
+  },
+  {
+   "text": "Are",
+   "start": 74.16,
+   "end": 74.24
+  },
+  {
+   "text": "you",
+   "start": 74.28,
+   "end": 74.36
+  },
+  {
+   "text": "letting",
+   "start": 74.4,
+   "end": 74.6
+  },
+  {
+   "text": "your",
+   "start": 74.64,
+   "end": 74.74
+  },
+  {
+   "text": "dividends",
+   "start": 74.78,
+   "end": 75.18
+  },
+  {
+   "text": "reinvest",
+   "start": 75.26,
+   "end": 75.84
+  },
+  {
+   "text": "or",
+   "start": 76.1,
+   "end": 76.3
+  },
+  {
+   "text": "cashing",
+   "start": 76.36,
+   "end": 76.64
+  },
+  {
+   "text": "them",
+   "start": 76.66,
+   "end": 76.74
+  },
+  {
+   "text": "out",
+   "start": 76.78,
+   "end": 76.9
+  },
+  {
+   "text": "for",
+   "start": 76.92,
+   "end": 77.06
+  },
+  {
+   "text": "food?",
+   "start": 77.12,
+   "end": 77.36
+  }
+ ]
+}

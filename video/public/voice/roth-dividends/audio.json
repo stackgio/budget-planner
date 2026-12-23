@@ -1,0 +1,11 @@
+{
+ "durationSec": 77.558,
+ "codec": "mp3",
+ "sampleRate": 44100,
+ "channels": 1,
+ "container": "mp3",
+ "bitRate": "129789",
+ "file": "public/voice/roth-dividends/voice.mp3",
+ "source": "/root/.claude/uploads/7694795d-6b2e-5039-9f9a-9ebe2a9dee41/fbbdae37-ElevenLabs_2026-12-23T22_57_45_Stack_voice__gen_s50_sim75_v4.mp3",
+ "sha256": "23bb6531a8d2763596325de7472d8e8d368c563cacb080b82d9d397911bfd165"
+}
