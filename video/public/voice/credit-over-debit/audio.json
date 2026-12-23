@@ -1,0 +1,11 @@
+{
+ "durationSec": 86.361,
+ "codec": "mp3",
+ "sampleRate": 44100,
+ "channels": 1,
+ "container": "mp3",
+ "bitRate": "129607",
+ "file": "public/voice/credit-over-debit/voice.mp3",
+ "source": "/root/.claude/uploads/b0747313-1f71-5cbe-9869-9f074ec546cc/ef4eaea5-ElevenLabs_2026-12-23T00_03_04_Stack_voice__gen_s50_sim75_v4.mp3",
+ "sha256": "0a5ed57c663b77cc515813476236ae57d60a280fa407e27884c27705a75d5987"
+}
