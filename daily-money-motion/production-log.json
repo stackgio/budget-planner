@@ -668,6 +668,39 @@
       "engine": "B-narrated",
       "clarity_score": 9.5,
       "qc_score": 9.04
+    },
+    {
+      "id": "DMM-017",
+      "date": "2026-12-23",
+      "composition": "DMM017",
+      "pillar": "building-wealth",
+      "topic": "Fed SCF 2025: median family net worth $215,900; net worth = what you own minus what you owe; grow what you own, shrink what you owe",
+      "status": "READY_FOR_REVIEW",
+      "history": [
+        {
+          "at": "2026-12-23T09:49:16.927Z",
+          "status": "RESEARCHING"
+        },
+        {
+          "at": "2026-12-23T10:01:11.274Z",
+          "status": "READY_FOR_REVIEW",
+          "note": "auto-QC 0 FAIL (0 WARN), score 9, clarity 9"
+        }
+      ],
+      "published": [],
+      "hook": "YOUR PAYCHECK ISN'T YOUR WEALTH",
+      "layout": "balance-scale-own-vs-owe-with-net-worth-needle",
+      "metaphor": "a big balance scale: the OWN pan holds a house, a savings jar and a retirement box, the OWE pan holds loan weights; the beam's needle reads NET WORTH; the typical family's needle shows $215,900; then OWN gains a block and an OWE weight lifts off, the beam tips further and the needle climbs",
+      "visual_tags": [
+        "balance-scale",
+        "own-pan",
+        "owe-pan",
+        "needle-gauge",
+        "weights"
+      ],
+      "engine": "B-narrated",
+      "clarity_score": 9,
+      "qc_score": 9
     }
   ]
 }

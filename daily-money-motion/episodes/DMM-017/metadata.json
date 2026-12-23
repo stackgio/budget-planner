@@ -1,0 +1,40 @@
+{
+  "episode": "DMM-017",
+  "date": "2026-12-23",
+  "composition": "DMM017",
+  "pillar": "building-wealth",
+  "engine": "B-narrated",
+  "reference_ids": [],
+  "hook": "YOUR PAYCHECK ISN'T YOUR WEALTH",
+  "hook_pattern": "'you' statement that corrects a common belief + a balance scale on frame 0",
+  "layout": "balance-scale-own-vs-owe-with-net-worth-needle",
+  "metaphor": "a big balance scale: the OWN pan holds a house, a savings jar and a retirement box, the OWE pan holds loan weights; the beam's needle reads NET WORTH; the typical family's needle shows $215,900; then OWN gains a block and an OWE weight lifts off, the beam tips further and the needle climbs",
+  "final_render": "video/renders/daily/DMM-017/DMM-017_v02.mp4",
+  "cover": "daily-money-motion/episodes/DMM-017/cover.png",
+  "narration": {
+    "voice_name": "Stack voice ",
+    "voice_id": "xwJCF4OpyrvnHPQlIyZD",
+    "model_id": "eleven_multilingual_v2",
+    "cache_key": "0c27cc4e7ebd6b16c040",
+    "file": "video/public/daily/voice/DMM-017/voice.mp3",
+    "duration_sec": 10.79,
+    "offset_sec": 0.2,
+    "script": "Your paycheck isn't your wealth. Wealth is what you own minus what you owe. The typical American family has about two hundred sixteen thousand. Grow what you own. Shrink what you owe. Check your number and follow for more."
+  },
+  "cta": {
+    "spoken": "Check your number and follow for more.",
+    "on_screen": "FOLLOW STACK WITH GIO \u00b7 WORK OUT YOUR NUMBER TONIGHT"
+  },
+  "sources": [
+    "Federal Reserve Board, 'Changes in U.S. Family Finances from 2022 to 2025: Evidence from the Survey of Consumer Finances' (scf26.pdf): real median family net worth $215,900 in 2025 (mean $1,241,500)"
+  ],
+  "disclosures": [
+    "Source footnote 0-15 s",
+    "Scale is an illustration (no dollar values for the grow/shrink steps)",
+    "Not advice"
+  ],
+  "audio": "voice + subtle SFX, no music (creator adds music per platform)",
+  "sfx_track": "public/daily/audio/dmm017-sfx-v01.wav",
+  "publishing": "OFF",
+  "cover_frame": 420
+}

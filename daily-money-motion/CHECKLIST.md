@@ -63,3 +63,5 @@ Every episode follows this list. **When a problem shows up twice, it gets a line
 | Cover grabbed mid-animation (headline half in, counter not finished) | DMM-012, 013, 014 | `render.sh` now takes `metadata.json → cover_frame` (default 420); still look at the cover before delivery |
 | Spelling FAIL on a proper noun ("Americans") | DMM-014 | Add real words to `config.json → qc_thresholds.allowed_words`, never to hide a typo |
 | STT WARN on spoken number pairs ("one sixty" → 160, "nineteen fifty" → 1950) | DMM-014, 015 | `qc_episode.py` `collapse()` joins a 10+ number word after a small number with no hundred/thousand; re-verified on all saved transcripts |
+| Visual similarity near the 0.85 limit (template dominates the dHash: caption band, CTA, footnote, dark flat areas) | DMM-012 (0.847), DMM-017 (0.849) | Open: needs a template change or a QC change (hash only the scene area). Recolouring the background alone did not help (DMM-017 v02) |
+| Spelling FAIL on proper nouns ("Americans", "American") | DMM-014, DMM-017 | Add real words to `allowed_words`; consider a proper-noun list |

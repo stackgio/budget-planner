@@ -1,0 +1,224 @@
+{
+ "episode": "DMM-017",
+ "file": "/home/user/budget-planner/video/renders/daily/DMM-017/DMM-017_v02.mp4",
+ "results": [
+  {
+   "category": "export",
+   "check": "resolution",
+   "status": "PASS",
+   "detail": "1080x1920",
+   "value": null
+  },
+  {
+   "category": "export",
+   "check": "frame rate",
+   "status": "PASS",
+   "detail": "30/1",
+   "value": null
+  },
+  {
+   "category": "export",
+   "check": "duration",
+   "status": "PASS",
+   "detail": "450 frames = 15.00 s",
+   "value": 450
+  },
+  {
+   "category": "export",
+   "check": "codec",
+   "status": "PASS",
+   "detail": "h264 yuv420p",
+   "value": null
+  },
+  {
+   "category": "export",
+   "check": "audio stream",
+   "status": "PASS",
+   "detail": "aac",
+   "value": null
+  },
+  {
+   "category": "audio",
+   "check": "integrated loudness",
+   "status": "PASS",
+   "detail": "-18.0 LUFS (target -20..-14)",
+   "value": -18.0
+  },
+  {
+   "category": "audio",
+   "check": "true peak / clipping",
+   "status": "PASS",
+   "detail": "-4.3 dBFS (max -1.0)",
+   "value": -4.3
+  },
+  {
+   "category": "audio",
+   "check": "voice untouched",
+   "status": "PASS",
+   "detail": "correlation 0.9999, gain -0.01 dB vs the ElevenLabs file",
+   "value": {
+    "corr": 0.9999309182167053,
+    "gain_db": -0.010311840366732807
+   }
+  },
+  {
+   "category": "audio",
+   "check": "SFX under voice",
+   "status": "PASS",
+   "detail": "voice -17.6 dBFS RMS vs everything else -57.9 dBFS \u2192 40.3 dB below (min 20)",
+   "value": 40.27048873901367
+  },
+  {
+   "category": "audio",
+   "check": "SFX peak",
+   "status": "PASS",
+   "detail": "-33.9 dBFS (max -24)",
+   "value": -33.91236114501953
+  },
+  {
+   "category": "audio",
+   "check": "no background music",
+   "status": "PASS",
+   "detail": "89 SFX-silent 100 ms windows; 0 contain non-voice energy above -55 dBFS",
+   "value": {
+    "windows": 89,
+    "violations": 0
+   }
+  },
+  {
+   "category": "audio",
+   "check": "per-second level",
+   "status": "INFO",
+   "detail": "0s:-18.3 1s:-19.5 2s:-15.7 3s:-19.6 4s:-16.1 5s:-18.0 6s:-20.2 7s:-14.6 8s:-19.5 9s:-19.0 10s:-17.9 11s:-50.5 12s:-86.2 13s:-240.0 14s:-240.0",
+   "value": [
+    -18.3,
+    -19.5,
+    -15.7,
+    -19.6,
+    -16.1,
+    -18.0,
+    -20.2,
+    -14.6,
+    -19.5,
+    -19.0,
+    -17.9,
+    -50.5,
+    -86.2,
+    -240.0,
+    -240.0
+   ]
+  },
+  {
+   "category": "speech",
+   "check": "intelligibility (STT)",
+   "status": "PASS",
+   "detail": "36/36 words recognised in the final mix",
+   "value": 1.0
+  },
+  {
+   "category": "speech",
+   "check": "sync vs plan",
+   "status": "PASS",
+   "detail": "max |error| 0.065 s over 35 aligned words",
+   "value": 0.06499999999999995
+  },
+  {
+   "category": "speech",
+   "check": "STT audio events",
+   "status": "PASS",
+   "detail": "['[ding]']",
+   "value": null
+  },
+  {
+   "category": "captions",
+   "check": "captions = narration",
+   "status": "PASS",
+   "detail": "caption tokens come from the TTS alignment of the script",
+   "value": null
+  },
+  {
+   "category": "captions",
+   "check": "spelling",
+   "status": "PASS",
+   "detail": "27 distinct words OK",
+   "value": null
+  },
+  {
+   "category": "hook",
+   "check": "spoken hook (first sentence)",
+   "status": "PASS",
+   "detail": "\"Your paycheck isn't your wealth.\" (5 words; max 10)",
+   "value": null
+  },
+  {
+   "category": "hook",
+   "check": "spoken CTA (last sentence)",
+   "status": "PASS",
+   "detail": "\"Check your number and follow for more.\" \u2192 ['follow']",
+   "value": null
+  },
+  {
+   "category": "hook",
+   "check": "on-screen CTA declared",
+   "status": "PASS",
+   "detail": "FOLLOW STACK WITH GIO \u00b7 WORK OUT YOUR NUMBER TONIGHT",
+   "value": null
+  },
+  {
+   "category": "picture",
+   "check": "frame 0 not blank",
+   "status": "PASS",
+   "detail": "5.72% bright (text) pixels on frame 0",
+   "value": null
+  },
+  {
+   "category": "picture",
+   "check": "motion in first 2 s",
+   "status": "PASS",
+   "detail": "mean motion 0.79 (min 0.4; calibrated: static \u22480.08, active \u22650.3)",
+   "value": 0.7851208448410034
+  },
+  {
+   "category": "picture",
+   "check": "abrupt jumps",
+   "status": "PASS",
+   "detail": "none",
+   "value": []
+  },
+  {
+   "category": "picture",
+   "check": "static holds",
+   "status": "PASS",
+   "detail": "longest near-static stretch 1.4 s (max 1.5); stretches \u22651 s: [(12.333333333333334, 13.666666666666666)]",
+   "value": 1.3666666666666667
+  },
+  {
+   "category": "picture",
+   "check": "safe zones (bright content in UI bands)",
+   "status": "PASS",
+   "detail": "no bright content in top/bottom/right UI bands",
+   "value": []
+  },
+  {
+   "category": "original",
+   "check": "visual similarity to past episodes",
+   "status": "PASS",
+   "detail": "{'DMM-001': 0.729, 'DMM-002': 0.793, 'DMM-003': 0.833, 'DMM-004': 0.849, 'DMM-005': 0.767, 'DMM-006': 0.836, 'DMM-007': 0.816, 'DMM-008': 0.762, 'DMM-009': 0.849, 'DMM-010': 0.827, 'DMM-011': 0.795} (mean best-match; max 0.85)",
+   "value": {
+    "DMM-001": 0.729,
+    "DMM-002": 0.793,
+    "DMM-003": 0.833,
+    "DMM-004": 0.849,
+    "DMM-005": 0.767,
+    "DMM-006": 0.836,
+    "DMM-007": 0.816,
+    "DMM-008": 0.762,
+    "DMM-009": 0.849,
+    "DMM-010": 0.827,
+    "DMM-011": 0.795
+   }
+  }
+ ],
+ "fails": 0,
+ "warns": 0
+}

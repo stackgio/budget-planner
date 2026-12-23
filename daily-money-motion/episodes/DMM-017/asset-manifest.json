@@ -1,0 +1,12 @@
+{
+  "episode": "DMM-017",
+  "assets": [
+    {"asset": "video/public/daily/voice/DMM-017/voice.mp3", "type": "narration", "source": "ElevenLabs TTS (eleven_multilingual_v2), the creator's own saved voice 'Stack voice ' (xwJCF4OpyrvnHPQlIyZD), generated 2026-12-23; cache key 0c27cc4e7ebd6b16c040. No voice was created or cloned.", "license": "Governed by the creator's ElevenLabs plan. CONFIRM the plan allows commercial use before posting.", "verified": false},
+    {"asset": "video/public/daily/audio/dmm017-sfx-v01.wav", "type": "sfx only (no music)", "source": "Synthesized by video/scripts/daily/make_dmm017_sfx.py from the episode timing", "license": "Original work owned by Stack With Gio", "verified": true},
+    {"asset": "@fontsource/inter", "type": "font", "license": "SIL Open Font License 1.1", "verified": true},
+    {"asset": "Balance scale, pans, items, dial, captions", "type": "vector/motion", "source": "Drawn in code (video/src/daily/episodes/dmm017/Episode.tsx)", "license": "Original", "verified": true},
+    {"asset": "Statistic: median family net worth 2025 = $215,900", "type": "data", "source": "Federal Reserve Board, Changes in U.S. Family Finances from 2022 to 2025, https://www.federalreserve.gov/publications/files/scf26.pdf", "license": "U.S. government publication; cited on screen", "verified": true}
+  ],
+  "music": "none (creator adds music per platform)",
+  "third_party_footage": "none"
+}
