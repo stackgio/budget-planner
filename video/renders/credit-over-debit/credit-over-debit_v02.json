@@ -1,0 +1,10 @@
+{
+ "file": "renders/credit-over-debit/credit-over-debit_v02_final-voice.mp4",
+ "composition": "CreditOverDebit",
+ "mode": "education",
+ "title": "Credit Card Instead of Debit",
+ "narration": "aligned",
+ "durationSec": 87.5,
+ "props": "public/voice/credit-over-debit/props.json",
+ "renderedAt": "2026-12-23T00:20:32.717Z"
+}
