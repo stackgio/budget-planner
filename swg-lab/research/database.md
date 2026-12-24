@@ -108,3 +108,31 @@ Medians use the Dec 2026 posts in the same pull (pinned 2025 videos excluded).
 - https://www.tiktok.com/@networthandchill/video/7719916284988771597 · 7,235 plays · 17.8× (median ~407; low absolute reach)
 - Caption: explains what the unemployment rate is (podcast clip). Car-leasing (2,703, 6.6×) and car-buying (2,950, 7.2×) clips also beat their generic tips (~300).
 - Lesson: "what this number in the news actually means" beats generic money tips. Matches the Humphrey timely-news pattern (2026-12-18). The creator's overall reach is low, so deprioritize them.
+
+## 2026-12-24 research pass (Firecrawl scrapecreators TikTok, 3 credits)
+Medians use Dec 2026 posts by the creator in the same pull (pinned older videos and cross-posts excluded).
+
+### emandalio: "If I were starting over at 18, I'd start my credit journey with one of these cards" · 2026-12-22
+- https://www.tiktok.com/@emandalio/video/7722269589089930509 · 88,971 plays · 270 shares · 2,701 saves (30/1K) · 85 comments · ~81 s
+- Outlier: 10.1× (median ~8.8K over 5 Dec posts)
+- Format: "starting over at 18" list of beginner products. Lesson: the "if I were starting over at [age]" frame plus a short list of concrete products. Transferable to ETFs ("if I were 18 with $100…"), with no product endorsement beyond fund facts.
+- Caution: Gio's own credit-vs-debit reel (IG 2026-12-23) got 209 views and a 0.797 skip rate. Credit topics are not proven on his account.
+
+### emandalio: "4 hard truths" (update) · 2026-12-16
+- https://www.tiktok.com/@emandalio/video/7719698728017349902 · now 32,970 plays · **2,952 shares (90/1K)** · 862 saves. The share-ratio pattern from 12-20 holds as the post ages.
+
+### humphreytalks: "The IRS just raised the 401(k) contribution limit for 2027" · 2026-12-23
+- https://www.tiktok.com/@humphreytalks/video/7722571158775663886 · 46,746 plays at under 1 day · 259 comments (5.5/1K, high for him) · 525 saves
+- Median ~63K (8 Dec posts). Not an outlier yet, but the comment rate stands out: a timely limit-change post asks for opinions.
+- Seed: "2027 contribution limits in one receipt/table". It must be verified on IRS.gov before any use. Humphrey's claim is not a source.
+
+### humphreytalks: Fed-rate explainer and credit-card would/wouldn't (updates)
+- Fed rates (2026-12-09): 210,712 plays (3.3×). Credit cards would/wouldn't (2026-12-16): 140,654 (2.2×), 2,004 saves. Both patterns are already logged (12-18). This confirms they last.
+
+### yourrichbff: "You can get PAID for hanging out with cats??" · 2026-12-20
+- https://www.tiktok.com/@yourrichbff/video/7721464020804357407 · 23,871 plays (~4.9× over a mostly-sponsored recent feed, median ~4.9K) · 959 saves (40/1K)
+- Lesson: a surprising-income reveal. Low relevance to Gio's investing niche. Note: her recent feed is mostly sponsored, so outlier math is noisy. Deprioritize until her organic posts return.
+
+## Gio's own signal (Windsor IG, 2026-12-24)
+- 2026-12-22 "ranked ETFs for beginners" (tier-style ranking): 3,217 views at about 2 days · **skip 0.435** (median 0.600) · **27.0 s average watch** (median 13.1) · 21.8 saves/1K.
+  - This matches the 12-08 tier list (skip 0.407, 33 s watch). Ranking formats are the account's retention leaders.

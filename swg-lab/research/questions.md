@@ -11,3 +11,8 @@
 - Seed: wrap an investing concept in a life moment ("your first paycheck: where each dollar could go"), because anissaayla's lifestyle framing beats her bare investing clips.
 - Seed: "What the unemployment rate actually measures" as a timely-number explainer (BLS definitions). Check the news calendar before picking it.
 - Gio's FB: the $1,000 four-ETF portfolio reel reached 30,057 plays and 166 followers in about 2.5 days. Another "what you're buying" ETF breakdown win on FB.
+
+## 2026-12-24 additions
+- Seed (Trial #2 candidate): "If I were 18 with $100 to invest" as a ranking/tier format. It combines Gio's best retention format (tier/ranking: skip around 0.41–0.44, watch 27–33 s) with Eman's "starting over at 18" outlier (10×).
+- Seed: "2027 retirement-account limits" as a receipt or table. It is timely in January, and Humphrey's limit post drew 5.5 comments/1K. Verify every number on IRS.gov.
+- Watch: credit-card topics are not working on Gio's IG (credit vs debit: 209 views, 0.797 skip), even though they do well for other creators.
