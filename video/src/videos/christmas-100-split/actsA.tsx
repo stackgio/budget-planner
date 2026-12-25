@@ -88,7 +88,7 @@ export const Strip: React.FC<{t: number; c: Cues}> = ({t, c}) => {
 	return (
 		<G o={o}>
 			{/* movable label */}
-			{cur === 0 && <G o={1 - span(t, at[0], at[0] + 0.25)} ><g opacity={span(t, s0 - 0.1, s0 + 0.15)}><T x={L} y={450} s={96} w={900}><tspan fill={C.green}>$100</tspan> to invest</T></g></G>}
+			{cur === 0 && <G o={1 - span(t, at[0], at[0] + 0.25)} ><g opacity={span(t, s0 - 0.1, s0 + 0.15)}><T x={CX} y={450} s={96} w={900} a="middle"><tspan fill={C.green}>$100</tspan> to invest</T></g></G>}
 			{cur > 0 && <T x={R} y={456} s={60} w={800} a="end" f={C.gray} o={1 - span(t, at[cur], at[cur] + 0.2)}>${prev} left</T>}
 			<T x={lerp(R - 120, R, q)} y={456} s={60} w={800} a="end" o={span(t, at[cur] + 0.2, at[cur] + 0.45)}>${left} left</T>
 			{ETFS.map((e, g) => Array.from({length: e.segs}, (_, j) => {
@@ -103,14 +103,14 @@ export const Strip: React.FC<{t: number; c: Cues}> = ({t, c}) => {
 				return <rect key={i} x={L + i * PITCH} y={STRIP.y - lift} width={w + (last ? 0 : sw * 2)} height={STRIP.h} rx={lerp(8, 0, sw)} fill={taken ? '#2C9557' : C.green} opacity={taken ? 1 : dim} />;
 			}))}
 			{ETFS.slice(0, cur).map((e, g) => <T key={e.ticker} x={L + START[g] * PITCH + (e.segs * PITCH - STRIP.gap) / 2} y={STRIP.y + 77} s={46} w={900} a="middle" f={C.bg}>{e.ticker}</T>)}
-			{cur === 0 && <T x={L} y={680} s={46} w={600} f={C.gray} o={win(t, s0 + 0.2, at[0] + 0.1, 0.25, 0.2)}>$10 each</T>}
+			{cur === 0 && <T x={CX} y={680} s={46} w={600} a="middle" f={C.gray} o={win(t, s0 + 0.2, at[0] + 0.1, 0.25, 0.2)}>$10 each</T>}
 			<G o={bal}>
 				<T x={L} y={890} s={56} w={600} f={C.gray}>Starting balance</T>
 				<T x={R} y={904} s={130} w={900} a="end">$0</T>
 			</G>
 			{/* hero allocation */}
 			<T x={L} y={890} s={136} w={900} o={tk}>{ETFS[cur].ticker}</T>
-			<T x={lerp(L, R - 312, mv)} y={896} s={170} w={900} f={C.green} o={span(t, at[cur] + 0.05, at[cur] + 0.25)}>${ETFS[cur].amount.value}</T>
+			<T x={lerp(CX - 156, R - 312, mv)} y={896} s={170} w={900} f={C.green} o={span(t, at[cur] + 0.05, at[cur] + 0.25)}>${ETFS[cur].amount.value}</T>
 		</G>
 	);
 };
@@ -239,14 +239,15 @@ export const Tech: React.FC<{t: number; c: Cues}> = ({t, c}) => {
 	const a = c.which - 0.25, z = c.dropsEnd - 0.02;
 	if (t < a || t > z + 0.3) return null;
 	const o = 1 - span(t, z, z + 0.25), g = span(t, a, a + 0.55);
-	const chip = lr({x: L + 8 * PITCH, y: STRIP.y, w: 2 * PITCH - STRIP.gap, h: STRIP.h}, {x: 122, y: 610, w: 240, h: 240}, g), pins = span(t, a + 0.4, a + 0.8);
+	const chip = lr({x: L + 8 * PITCH - 34, y: STRIP.y, w: 2 * PITCH - STRIP.gap, h: STRIP.h}, {x: 122, y: 610, w: 240, h: 240}, g), pins = span(t, a + 0.4, a + 0.8);
 	return (
 		<G o={o}>
-			<T x={L} y={318} s={80} w={900} o={span(t, c.more, c.more + 0.25)}>More tech exposure</T>
+			<T x={CX} y={318} s={80} w={900} a="middle" o={span(t, c.more, c.more + 0.25)}>More tech exposure</T>
+			<g transform="translate(34 0)">
 			{/* idle traces, both the same weight */}
 			<path d={dOf(part([O, S0], pins))} stroke="#55615A" strokeWidth={6} />
 			<path d={dOf(part(UP, pins))} fill="none" stroke="#55615A" strokeWidth={6} strokeLinejoin="round" /><path d={dOf(part(DN, pins))} fill="none" stroke="#55615A" strokeWidth={6} strokeLinejoin="round" />
-			{[-78, -39, 0, 39, 78].map((v) => <path key={v} d={`M${242 + v} ${610 - 34 * pins}V610M${242 + v} 850V${850 + 34 * pins}M${122 - 34 * pins} ${730 + v}H122M362 ${730 + v}H${362 + 30 * pins}`} stroke={C.gray} strokeWidth={9} strokeLinecap="round" />)}
+			{[-78, -39, 0, 39, 78].map((v) => <path key={v} d={`M${242 + v} ${610 - 34 * pins}V610M${242 + v} 850V${850 + 34 * pins}M${122 - 34 * pins} ${730 + v}H122M362 ${730 + v}H${362 + 30 * pins}`} stroke={C.gray} strokeWidth={9} strokeLinecap="round" opacity={span(g, 0.9, 1)} />)}
 			<Trace p={UP} u={span(t, c.faster - 0.15, c.faster + 0.5)} f={C.green} dir={1} />
 			<Trace p={DN} u={span(t, c.bigger - 0.15, c.bigger + 0.38)} f={C.white} dir={-1} />
 			<Box r={chip} f={lerp(0, 1, g) > 0.5 ? '#1B221E' : C.green} st={C.green} sw={6} rx={lerp(4, 22, g)} />
@@ -254,8 +255,9 @@ export const Tech: React.FC<{t: number; c: Cues}> = ({t, c}) => {
 			<T x={chip.x + chip.w / 2} y={chip.y + chip.h / 2 + 18} s={52} w={900} a="middle" f={g > 0.5 ? C.white : C.bg}>QQQM</T>
 			<path d={dOf([O, S0])} stroke={C.white} strokeWidth={16} strokeLinecap="round" opacity={span(t, c.faster - 0.3, c.faster - 0.1)} />
 			{t > c.faster - 0.15 && <circle cx={S0[0]} cy={S0[1]} r={19} fill={C.white} stroke={C.bg} strokeWidth={6} />}
-			<T x={R} y={428} s={54} w={800} a="end" f={C.green} o={span(t, c.faster, c.faster + 0.25)}>More upside potential</T>
-			<T x={R} y={1072} s={54} w={800} a="end" o={span(t, c.bigger, c.bigger + 0.25)}>Bigger drops possible</T>
+			</g>
+			<T x={CX} y={428} s={54} w={800} a="middle" f={C.green} o={span(t, c.faster, c.faster + 0.25)}>More upside potential</T>
+			<T x={CX} y={1072} s={54} w={800} a="middle" o={span(t, c.bigger, c.bigger + 0.25)}>Bigger drops possible</T>
 		</G>
 	);
 };
@@ -271,9 +273,9 @@ export const Recap: React.FC<{t: number; c: Cues; D: number}> = ({t, c, D}) => {
 	return (
 		<G o={1 - out} k={lerp(1, 0.55, out)} cx={CX} cy={700}>
 			<G o={tx}>
-				<T x={L} y={330} s={98} w={900} o={1 - q}>My <tspan fill={C.green}>$100</tspan> split</T>
-				<T x={L} y={280} s={84} w={900} o={q}>Which would</T>
-				<T x={L} y={366} s={84} w={900} o={q}>you buy first?</T>
+				<T x={CX} y={326} s={84} w={900} a="middle" o={1 - q}>My <tspan fill={C.green}>$100</tspan> split</T>
+				<T x={CX} y={280} s={84} w={900} a="middle" o={q}>Which would</T>
+				<T x={CX} y={366} s={84} w={900} a="middle" o={q}>you buy first?</T>
 			</G>
 			{bm > 0 && <path d="M812 236H884V350L848 318L812 350Z" fill={C.green} fillOpacity={bm * 0.18} stroke={C.green} strokeWidth={8} strokeLinejoin="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - bm} />}
 			{ETFS.map((e, i) => {

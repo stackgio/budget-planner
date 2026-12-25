@@ -34,6 +34,8 @@ export const Christmas100Split: React.FC<NarratedProps> = (props) => {
 		<AbsoluteFill style={{background: C.bg}}>
 			<svg viewBox="0 0 1080 1920" width={1080} height={1920}>
 				<Defs />
+				{/* layout is drawn around CX=493; this centres it on the 1080 px screen */}
+				<g transform={`translate(${540 - CX} 40)`}>
 				<Gift t={t} c={c} D={D} />
 				<LoopHook t={t} D={D} />
 				<Strip t={t} c={c} />
@@ -52,6 +54,7 @@ export const Christmas100Split: React.FC<NarratedProps> = (props) => {
 					</T>
 				))}
 				{props.narration?.source !== 'aligned' && <T x={CX} y={1580} s={40} a="middle" f={C.gray}>DRAFT · provisional timing</T>}
+				</g>
 			</svg>
 			{props.voiceAudio && <Html5Audio src={staticFile(props.voiceAudio)} volume={props.voiceVolume} />}
 		</AbsoluteFill>

@@ -1,4 +1,4 @@
-/** Shared geometry (px on the 1080×1920 canvas). Essential content stays in x 86–900, y 210–1500. */
+/** Shared geometry (px on the 1080×1920 canvas). Video.tsx then shifts it +47/+40 px so it is centred on screen (x 133–947). */
 export const L = 86, R = 900, CX = (L + R) / 2, W = R - L;
 export const C = {bg: '#090B0A', white: '#F7F8F5', green: '#45F58A', gray: '#98A19C', line: '#3A433E', deep: '#143524'};
 export type Rect = {x: number; y: number; w: number; h: number};
