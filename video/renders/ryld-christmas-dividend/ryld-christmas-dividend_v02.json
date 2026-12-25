@@ -1,0 +1,10 @@
+{
+ "file": "renders/ryld-christmas-dividend/ryld-christmas-dividend_v02_final-voice.mp4",
+ "composition": "RyldChristmasDividend",
+ "mode": "dividend",
+ "title": "Best Christmas Gift? RYLD Dividend",
+ "narration": "aligned",
+ "durationSec": 53.7,
+ "props": "public/voice/ryld-christmas-dividend/props.json",
+ "renderedAt": "2026-12-25T16:22:06.476Z"
+}
