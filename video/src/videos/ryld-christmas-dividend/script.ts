@@ -5,10 +5,10 @@ import type {SceneDef} from '../../story/lib/sceneTimeline';
 export const META: VideoMeta = {
 	compositionId: 'RyldChristmasDividend',
 	slug: 'ryld-christmas-dividend',
-	title: 'Best Christmas Gift? RYLD Dividend',
+	title: 'Robinhood Just Paid Me on Christmas',
 	mode: 'dividend',
 	looks: ['matte black + emerald snow (creator-specified)'],
-	hookStyle: 'question + gift box splitting open into the real notification',
+	hookStyle: 'bold claim + gift box splitting open into the real notification',
 	signatureMoves: ['gift box bursts into notification', 'spotlight walks down the real dividend screen', 'sandwich gets the red X', '107→108 slot counter', 'snowball rolls and grows', 'gift box closes for the outro'],
 };
 

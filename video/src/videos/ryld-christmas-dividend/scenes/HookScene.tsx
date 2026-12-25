@@ -22,9 +22,9 @@ export const HookScene: React.FC = () => {
 	return (
 		<>
 			<Snow glowY={900} strength={1.4} />
-			<At y={305}><T size={94}>BEST CHRISTMAS</T></At>
-			<At y={412}><T size={124} color={P.accent} style={{textShadow: GLOW}}>GIFT?</T></At>
-			<At y={510} s={s(15, 'snappy')}><T size={40} weight={800}>NOT FROM SANTA. <span style={{color: P.accent}}>FROM MY PORTFOLIO.</span></T></At>
+			<At y={290}><T size={92}>ROBINHOOD JUST</T></At>
+			<At y={402}><T size={122}>PAID ME ON</T></At>
+			<At y={528} s={1 + 0.09 * Math.sin(Math.PI * prog(frame, 13, 11))}><T size={136} color={P.accent} style={{textShadow: GLOW}}>CHRISTMAS</T></At>
 			<div style={{position: 'absolute', inset: 0, transform: `translate(${k.x}px,${k.y}px)`}}>
 				{split < 1 && <At y={930} s={zoom} r={split > 0 ? 0 : rattle}><Gift split={split} /></At>}
 				<Burst at={tGift} y={930} r={430} n={22} color={P.accent} />
