@@ -1,0 +1,999 @@
+{
+ "words": [
+  {
+   "text": "If",
+   "start": 0.08,
+   "end": 0.18
+  },
+  {
+   "text": "you",
+   "start": 0.22,
+   "end": 0.28
+  },
+  {
+   "text": "got",
+   "start": 0.32,
+   "end": 0.42
+  },
+  {
+   "text": "$100",
+   "start": 0.6,
+   "end": 1.26
+  },
+  {
+   "text": "as",
+   "start": 1.32,
+   "end": 1.38
+  },
+  {
+   "text": "a",
+   "start": 1.42,
+   "end": 1.46
+  },
+  {
+   "text": "Christmas",
+   "start": 1.5,
+   "end": 1.86
+  },
+  {
+   "text": "gift,",
+   "start": 1.94,
+   "end": 2.16
+  },
+  {
+   "text": "here's",
+   "start": 2.48,
+   "end": 2.66
+  },
+  {
+   "text": "exactly",
+   "start": 2.7,
+   "end": 3.32
+  },
+  {
+   "text": "how",
+   "start": 3.38,
+   "end": 3.5
+  },
+  {
+   "text": "I'd",
+   "start": 3.54,
+   "end": 3.64
+  },
+  {
+   "text": "invest",
+   "start": 3.66,
+   "end": 4.019
+  },
+  {
+   "text": "it",
+   "start": 4.059,
+   "end": 4.14
+  },
+  {
+   "text": "if",
+   "start": 4.2,
+   "end": 4.28
+  },
+  {
+   "text": "I",
+   "start": 4.34,
+   "end": 4.38
+  },
+  {
+   "text": "were",
+   "start": 4.4,
+   "end": 4.48
+  },
+  {
+   "text": "starting",
+   "start": 4.54,
+   "end": 4.8
+  },
+  {
+   "text": "from",
+   "start": 4.84,
+   "end": 4.96
+  },
+  {
+   "text": "zero.",
+   "start": 5.08,
+   "end": 5.42
+  },
+  {
+   "text": "$60",
+   "start": 5.9,
+   "end": 6.56
+  },
+  {
+   "text": "into",
+   "start": 6.66,
+   "end": 6.86
+  },
+  {
+   "text": "VOO,",
+   "start": 7.0,
+   "end": 7.72
+  },
+  {
+   "text": "giving",
+   "start": 8.039,
+   "end": 8.24
+  },
+  {
+   "text": "me",
+   "start": 8.28,
+   "end": 8.34
+  },
+  {
+   "text": "exposure",
+   "start": 8.4,
+   "end": 8.92
+  },
+  {
+   "text": "to",
+   "start": 8.96,
+   "end": 9.04
+  },
+  {
+   "text": "about",
+   "start": 9.1,
+   "end": 9.4
+  },
+  {
+   "text": "500",
+   "start": 9.44,
+   "end": 10.1
+  },
+  {
+   "text": "of",
+   "start": 10.14,
+   "end": 10.2
+  },
+  {
+   "text": "America's",
+   "start": 10.24,
+   "end": 10.68
+  },
+  {
+   "text": "largest",
+   "start": 10.8,
+   "end": 11.12
+  },
+  {
+   "text": "companies",
+   "start": 11.2,
+   "end": 11.66
+  },
+  {
+   "text": "in",
+   "start": 11.7,
+   "end": 11.86
+  },
+  {
+   "text": "one",
+   "start": 11.96,
+   "end": 12.08
+  },
+  {
+   "text": "fund.",
+   "start": 12.22,
+   "end": 12.48
+  },
+  {
+   "text": "$20",
+   "start": 12.92,
+   "end": 13.52
+  },
+  {
+   "text": "into",
+   "start": 13.62,
+   "end": 13.86
+  },
+  {
+   "text": "SCHD,",
+   "start": 13.98,
+   "end": 15.54
+  },
+  {
+   "text": "which",
+   "start": 15.82,
+   "end": 15.96
+  },
+  {
+   "text": "focuses",
+   "start": 16.02,
+   "end": 16.46
+  },
+  {
+   "text": "on",
+   "start": 16.5,
+   "end": 16.56
+  },
+  {
+   "text": "established",
+   "start": 16.6,
+   "end": 17.14
+  },
+  {
+   "text": "U.S.",
+   "start": 17.22,
+   "end": 17.42
+  },
+  {
+   "text": "companies",
+   "start": 17.5,
+   "end": 17.9
+  },
+  {
+   "text": "that",
+   "start": 17.94,
+   "end": 18.04
+  },
+  {
+   "text": "pay",
+   "start": 18.08,
+   "end": 18.2
+  },
+  {
+   "text": "dividends",
+   "start": 18.3,
+   "end": 18.78
+  },
+  {
+   "text": "and",
+   "start": 18.92,
+   "end": 19.0
+  },
+  {
+   "text": "typically",
+   "start": 19.08,
+   "end": 19.44
+  },
+  {
+   "text": "pays",
+   "start": 19.48,
+   "end": 19.64
+  },
+  {
+   "text": "investors",
+   "start": 19.68,
+   "end": 20.16
+  },
+  {
+   "text": "every",
+   "start": 20.32,
+   "end": 20.52
+  },
+  {
+   "text": "three",
+   "start": 20.6,
+   "end": 20.74
+  },
+  {
+   "text": "months.",
+   "start": 20.84,
+   "end": 21.12
+  },
+  {
+   "text": "And",
+   "start": 21.58,
+   "end": 21.8
+  },
+  {
+   "text": "$20",
+   "start": 22.04,
+   "end": 22.66
+  },
+  {
+   "text": "into",
+   "start": 22.76,
+   "end": 22.98
+  },
+  {
+   "text": "QQQM,",
+   "start": 23.08,
+   "end": 24.54
+  },
+  {
+   "text": "which",
+   "start": 24.84,
+   "end": 24.98
+  },
+  {
+   "text": "gives",
+   "start": 25.02,
+   "end": 25.16
+  },
+  {
+   "text": "me",
+   "start": 25.2,
+   "end": 25.32
+  },
+  {
+   "text": "more",
+   "start": 25.4,
+   "end": 25.54
+  },
+  {
+   "text": "exposure",
+   "start": 25.58,
+   "end": 26.08
+  },
+  {
+   "text": "to",
+   "start": 26.12,
+   "end": 26.2
+  },
+  {
+   "text": "technology",
+   "start": 26.24,
+   "end": 26.72
+  },
+  {
+   "text": "companies",
+   "start": 26.8,
+   "end": 27.22
+  },
+  {
+   "text": "with",
+   "start": 27.44,
+   "end": 27.52
+  },
+  {
+   "text": "the",
+   "start": 27.54,
+   "end": 27.62
+  },
+  {
+   "text": "potential",
+   "start": 27.64,
+   "end": 28.06
+  },
+  {
+   "text": "for",
+   "start": 28.08,
+   "end": 28.24
+  },
+  {
+   "text": "faster",
+   "start": 28.3,
+   "end": 28.6
+  },
+  {
+   "text": "growth,",
+   "start": 28.7,
+   "end": 29.06
+  },
+  {
+   "text": "but",
+   "start": 29.22,
+   "end": 29.44
+  },
+  {
+   "text": "also",
+   "start": 29.54,
+   "end": 29.78
+  },
+  {
+   "text": "bigger",
+   "start": 29.88,
+   "end": 30.06
+  },
+  {
+   "text": "drops.",
+   "start": 30.14,
+   "end": 30.52
+  },
+  {
+   "text": "And",
+   "start": 30.94,
+   "end": 31.02
+  },
+  {
+   "text": "you",
+   "start": 31.06,
+   "end": 31.18
+  },
+  {
+   "text": "don't",
+   "start": 31.24,
+   "end": 31.38
+  },
+  {
+   "text": "even",
+   "start": 31.42,
+   "end": 31.56
+  },
+  {
+   "text": "need",
+   "start": 31.6,
+   "end": 31.72
+  },
+  {
+   "text": "to",
+   "start": 31.76,
+   "end": 31.88
+  },
+  {
+   "text": "buy",
+   "start": 31.92,
+   "end": 32.08
+  },
+  {
+   "text": "a",
+   "start": 32.119,
+   "end": 32.22
+  },
+  {
+   "text": "full",
+   "start": 32.28,
+   "end": 32.42
+  },
+  {
+   "text": "share.",
+   "start": 32.52,
+   "end": 32.86
+  },
+  {
+   "text": "Apps",
+   "start": 33.3,
+   "end": 33.5
+  },
+  {
+   "text": "like",
+   "start": 33.54,
+   "end": 33.7
+  },
+  {
+   "text": "Robinhood",
+   "start": 33.76,
+   "end": 34.28
+  },
+  {
+   "text": "and",
+   "start": 34.3,
+   "end": 34.38
+  },
+  {
+   "text": "Fidelity",
+   "start": 34.46,
+   "end": 34.96
+  },
+  {
+   "text": "let",
+   "start": 35.06,
+   "end": 35.18
+  },
+  {
+   "text": "you",
+   "start": 35.2,
+   "end": 35.28
+  },
+  {
+   "text": "start",
+   "start": 35.34,
+   "end": 35.5
+  },
+  {
+   "text": "investing",
+   "start": 35.54,
+   "end": 36.02
+  },
+  {
+   "text": "with",
+   "start": 36.06,
+   "end": 36.14
+  },
+  {
+   "text": "as",
+   "start": 36.2,
+   "end": 36.3
+  },
+  {
+   "text": "little",
+   "start": 36.36,
+   "end": 36.58
+  },
+  {
+   "text": "as",
+   "start": 36.62,
+   "end": 36.86
+  },
+  {
+   "text": "$1",
+   "start": 36.92,
+   "end": 37.52
+  },
+  {
+   "text": "through",
+   "start": 37.58,
+   "end": 37.76
+  },
+  {
+   "text": "fractional",
+   "start": 37.8,
+   "end": 38.18
+  },
+  {
+   "text": "shares.",
+   "start": 38.26,
+   "end": 38.64
+  },
+  {
+   "text": "Now,",
+   "start": 39.2,
+   "end": 39.38
+  },
+  {
+   "text": "a",
+   "start": 39.74,
+   "end": 39.796
+  },
+  {
+   "text": "hundred",
+   "start": 39.796,
+   "end": 40.02
+  },
+  {
+   "text": "bucks",
+   "start": 40.1,
+   "end": 40.34
+  },
+  {
+   "text": "won't",
+   "start": 40.56,
+   "end": 40.74
+  },
+  {
+   "text": "make",
+   "start": 40.78,
+   "end": 40.92
+  },
+  {
+   "text": "you",
+   "start": 40.96,
+   "end": 41.04
+  },
+  {
+   "text": "rich",
+   "start": 41.08,
+   "end": 41.24
+  },
+  {
+   "text": "overnight,",
+   "start": 41.3,
+   "end": 41.7
+  },
+  {
+   "text": "but",
+   "start": 42.02,
+   "end": 42.1
+  },
+  {
+   "text": "if",
+   "start": 42.14,
+   "end": 42.2
+  },
+  {
+   "text": "you",
+   "start": 42.24,
+   "end": 42.32
+  },
+  {
+   "text": "turned",
+   "start": 42.38,
+   "end": 42.58
+  },
+  {
+   "text": "that",
+   "start": 42.62,
+   "end": 42.74
+  },
+  {
+   "text": "Christmas",
+   "start": 42.78,
+   "end": 43.12
+  },
+  {
+   "text": "gift",
+   "start": 43.2,
+   "end": 43.4
+  },
+  {
+   "text": "into",
+   "start": 43.44,
+   "end": 43.62
+  },
+  {
+   "text": "a",
+   "start": 43.68,
+   "end": 43.74
+  },
+  {
+   "text": "habit",
+   "start": 43.8,
+   "end": 44.16
+  },
+  {
+   "text": "and",
+   "start": 44.26,
+   "end": 44.32
+  },
+  {
+   "text": "invested",
+   "start": 44.36,
+   "end": 44.74
+  },
+  {
+   "text": "$100",
+   "start": 44.94,
+   "end": 45.62
+  },
+  {
+   "text": "every",
+   "start": 45.82,
+   "end": 46.02
+  },
+  {
+   "text": "month",
+   "start": 46.12,
+   "end": 46.32
+  },
+  {
+   "text": "for",
+   "start": 46.36,
+   "end": 46.48
+  },
+  {
+   "text": "20",
+   "start": 46.56,
+   "end": 46.88
+  },
+  {
+   "text": "years,",
+   "start": 46.98,
+   "end": 47.34
+  },
+  {
+   "text": "assuming",
+   "start": 47.68,
+   "end": 48.0
+  },
+  {
+   "text": "an",
+   "start": 48.02,
+   "end": 48.16
+  },
+  {
+   "text": "8%",
+   "start": 48.24,
+   "end": 48.76
+  },
+  {
+   "text": "annual",
+   "start": 48.84,
+   "end": 49.08
+  },
+  {
+   "text": "return",
+   "start": 49.14,
+   "end": 49.52
+  },
+  {
+   "text": "compounded",
+   "start": 49.62,
+   "end": 50.08
+  },
+  {
+   "text": "monthly,",
+   "start": 50.16,
+   "end": 50.5
+  },
+  {
+   "text": "you",
+   "start": 50.86,
+   "end": 50.92
+  },
+  {
+   "text": "could",
+   "start": 50.94,
+   "end": 51.06
+  },
+  {
+   "text": "end",
+   "start": 51.1,
+   "end": 51.22
+  },
+  {
+   "text": "up",
+   "start": 51.28,
+   "end": 51.38
+  },
+  {
+   "text": "with",
+   "start": 51.4,
+   "end": 51.5
+  },
+  {
+   "text": "around",
+   "start": 51.54,
+   "end": 51.84
+  },
+  {
+   "text": "$59,000.",
+   "start": 51.92,
+   "end": 53.52
+  },
+  {
+   "text": "And",
+   "start": 53.96,
+   "end": 54.04
+  },
+  {
+   "text": "the",
+   "start": 54.08,
+   "end": 54.14
+  },
+  {
+   "text": "crazy",
+   "start": 54.22,
+   "end": 54.54
+  },
+  {
+   "text": "part?",
+   "start": 54.62,
+   "end": 54.82
+  },
+  {
+   "text": "Only",
+   "start": 55.26,
+   "end": 55.48
+  },
+  {
+   "text": "$24,000",
+   "start": 55.72,
+   "end": 56.94
+  },
+  {
+   "text": "came",
+   "start": 57.02,
+   "end": 57.14
+  },
+  {
+   "text": "out",
+   "start": 57.16,
+   "end": 57.24
+  },
+  {
+   "text": "of",
+   "start": 57.28,
+   "end": 57.34
+  },
+  {
+   "text": "your",
+   "start": 57.38,
+   "end": 57.52
+  },
+  {
+   "text": "own",
+   "start": 57.58,
+   "end": 57.72
+  },
+  {
+   "text": "pocket.",
+   "start": 57.8,
+   "end": 58.18
+  },
+  {
+   "text": "The",
+   "start": 58.52,
+   "end": 58.64
+  },
+  {
+   "text": "other",
+   "start": 58.72,
+   "end": 58.88
+  },
+  {
+   "text": "$35,000",
+   "start": 58.96,
+   "end": 59.78
+  },
+  {
+   "text": "came",
+   "start": 59.88,
+   "end": 60.04
+  },
+  {
+   "text": "from",
+   "start": 60.08,
+   "end": 60.16
+  },
+  {
+   "text": "investment",
+   "start": 60.2,
+   "end": 60.64
+  },
+  {
+   "text": "growth.",
+   "start": 60.7,
+   "end": 60.98
+  },
+  {
+   "text": "That's",
+   "start": 61.48,
+   "end": 61.76
+  },
+  {
+   "text": "the",
+   "start": 61.8,
+   "end": 61.92
+  },
+  {
+   "text": "power",
+   "start": 61.98,
+   "end": 62.34
+  },
+  {
+   "text": "of",
+   "start": 62.42,
+   "end": 62.5
+  },
+  {
+   "text": "compounding.",
+   "start": 62.56,
+   "end": 63.12
+  },
+  {
+   "text": "Remember,",
+   "start": 63.56,
+   "end": 63.92
+  },
+  {
+   "text": "returns",
+   "start": 64.22,
+   "end": 64.68
+  },
+  {
+   "text": "aren't",
+   "start": 64.84,
+   "end": 65.04
+  },
+  {
+   "text": "guaranteed.",
+   "start": 65.08,
+   "end": 65.62
+  },
+  {
+   "text": "This",
+   "start": 66.0,
+   "end": 66.16
+  },
+  {
+   "text": "isn't",
+   "start": 66.22,
+   "end": 66.46
+  },
+  {
+   "text": "financial",
+   "start": 66.5,
+   "end": 66.88
+  },
+  {
+   "text": "advice,",
+   "start": 66.92,
+   "end": 67.32
+  },
+  {
+   "text": "so",
+   "start": 67.58,
+   "end": 67.84
+  },
+  {
+   "text": "always",
+   "start": 67.94,
+   "end": 68.24
+  },
+  {
+   "text": "do",
+   "start": 68.28,
+   "end": 68.38
+  },
+  {
+   "text": "your",
+   "start": 68.42,
+   "end": 68.5
+  },
+  {
+   "text": "own",
+   "start": 68.54,
+   "end": 68.66
+  },
+  {
+   "text": "research.",
+   "start": 68.72,
+   "end": 69.14
+  },
+  {
+   "text": "Save",
+   "start": 69.62,
+   "end": 69.8
+  },
+  {
+   "text": "this",
+   "start": 69.84,
+   "end": 69.96
+  },
+  {
+   "text": "for",
+   "start": 70.0,
+   "end": 70.1
+  },
+  {
+   "text": "later,",
+   "start": 70.14,
+   "end": 70.38
+  },
+  {
+   "text": "and",
+   "start": 70.66,
+   "end": 70.74
+  },
+  {
+   "text": "let",
+   "start": 70.78,
+   "end": 70.86
+  },
+  {
+   "text": "me",
+   "start": 70.9,
+   "end": 70.96
+  },
+  {
+   "text": "know",
+   "start": 71.0,
+   "end": 71.08
+  },
+  {
+   "text": "in",
+   "start": 71.12,
+   "end": 71.16
+  },
+  {
+   "text": "the",
+   "start": 71.2,
+   "end": 71.26
+  },
+  {
+   "text": "comments",
+   "start": 71.32,
+   "end": 71.68
+  },
+  {
+   "text": "which",
+   "start": 71.84,
+   "end": 72.08
+  },
+  {
+   "text": "ETF",
+   "start": 72.12,
+   "end": 72.58
+  },
+  {
+   "text": "you'd",
+   "start": 72.62,
+   "end": 72.74
+  },
+  {
+   "text": "buy",
+   "start": 72.76,
+   "end": 72.96
+  },
+  {
+   "text": "first.",
+   "start": 73.02,
+   "end": 73.36
+  }
+ ]
+}

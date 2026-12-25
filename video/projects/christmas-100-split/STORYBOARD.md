@@ -1,0 +1,19 @@
+# Got $100 for Christmas? — scene plan
+
+Narration 73.36 s · picture 74.31 s · 30 fps · timings come from cues.ts (word-aligned). Faceless, no music, no sound effects.
+
+| Scene | Start | End | Spoken cue | Composition | Assets | Animation | Transition out | Screen copy |
+|---|---|---|---|---|---|---|---|---|
+| 01 Gift | 0.00 | 2.93 | If you got $100 as a Christmas gift | Hook text over a part-open black envelope; three empty slots below | paper-grain.png, envelope, ribbon, insert (code) | Ribbon pulls free 0.03–0.75; insert slides up at 0.60; slots appear 1.25–1.9 | Insert and ribbon flatten into the strip | Got $100 for Christmas? / Here's my 3-ETF split. |
+| 02 Strip | 2.93 | 5.90 | here's exactly how … starting from zero | Ten equal segments, label above, slots below | strip | Unfolds; balance shows at 4.54 | Same strip continues | $100 to invest · $10 each · Starting balance $0 |
+| 03 VOO | 5.90 | 12.92 | $60 into VOO … about 500 … one fund | Strip + hero amount → 25×20 mosaic in one outline | tile icons | Six sweep at 5.90; fan at 9.10; icons at 10.24; gather at 11.70 | Unit drops into slot 1 | VOO $60 · $40 left · ≈500 large U.S. companies |
+| 04 SCHD | 12.92 | 21.58 | $20 into SCHD … every three months | Companies above, fund middle, 12-month calendar below | buildings, calendar | Buildings 16.60; cash dots 18.08; calendar 19.08; months 3/6/9/12 from 20.32 | Calendar folds into slot 2 | SCHD $20 · $20 left · Typically every 3 months |
+| 05 QQQM | 21.58 | 30.52 | And $20 into QQQM … bigger drops | Chip close-up, two equal traces from one point | chip | Lock at 22.04; chip 24.84; up path 28.30; down path 29.88 | Slots grow into recap rows | QQQM $20 · $0 left · More tech exposure · More upside potential · Bigger drops possible |
+| 05b Recap | 30.52 | 32.18 | And you don't even need to buy a | Three rows, bars exactly 3:1:1 | recap | Bars settle, then hold still | VOO bar opens into one share | My $100 split · VOO $60 Large U.S. companies · SCHD $20 Dividends · QQQM $20 More tech exposure |
+| 06 Share | 32.18 | 38.85 | full share … fractional shares | White square; names; From $1 | share square | Names 33.76/34.46; From $1 at 36.36; piece slides at 37.80 | Green piece grows into the gift insert | 1 share · Robinhood · Fidelity · From $1 · Eligible stocks and ETFs |
+| 07 Habit | 38.85 | 44.49 | Now, a hundred bucks … into a habit | Gift insert alone, still | insert | Only the small words change, at 43.44 | Insert becomes deposit 1 | $100 once → $100 every month |
+| 08a Timeline | 44.49 | 47.58 | $100 every month for 20 years | Ribbon timeline | ribbon | Three deposits, then compress from 46.07 | Ribbon drops to become the chart axis | How much would I put in? · +$100 ×3 · Deposit N of 240 |
+| 08b Chart | 47.58 | 54.12 | 8% … around $59,000 | Two lines from zero, one linear scale 0–70k | monthly values | Lines draw 48.84–51.92; total lands 51.92 | Freeze | Hypothetical example · $100/month · 20 years · 8% annual return, compounded monthly · Money invested · Projected balance · ≈$59,000 |
+| 09 Split | 54.12 | 63.36 | And the crazy part? … compounding | Total anchored, bar 40.75/59.25, two rows | chart shapes | White line → bar 55.72; green area → bar 58.72; compounding steps 61.48 | Example recedes | You put in $24,000 · Projected growth ≈$35,000 · Growth can earn growth |
+| 10 Disclaimer | 63.36 | 69.47 | Remember … your own research | Example smaller above, large type below | none | Lines at 64.22 and 68.28 | Recap returns | Returns aren't guaranteed. · Do your own research. |
+| 11 CTA + loop | 69.47 | 74.31 | Save this for later … buy first | Exact recap with bookmark | recap, envelope | Heading changes at 71.84; envelope rises and ribbon ties 73.26–74.31 | Last frame matches frame 0 | My $100 split → Which would you buy first? |
