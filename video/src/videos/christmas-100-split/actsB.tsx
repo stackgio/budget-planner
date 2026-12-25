@@ -40,7 +40,7 @@ export const Share: React.FC<{t: number; c: Cues}> = ({t, c}) => {
 const TY = 860, AXIS = 1130;
 export const Habit: React.FC<{t: number; c: Cues}> = ({t, c}) => {
 	const a = c.now + 0.12, z = c.dep - 0.4;
-	if (t < a || t > c.assuming + 0.6) return null;
+	if (t < a || t > c.annual) return null;
 	const sw = span(t, c.into, c.into + 0.3), mv = span(t, z, c.dep + 0.02);
 	// timeline: px per month shrinks smoothly from three visible deposits to all 240
 	const q = span(t, c.everyM + 0.3, c.yearsEnd - 0.3), ppm = Math.exp(lerp(Math.log(228), Math.log(XW / MONTHS), q));
@@ -68,7 +68,7 @@ export const Habit: React.FC<{t: number; c: Cues}> = ({t, c}) => {
 						const p = m === 1 ? (mv >= 1 ? 1 : 0) : span(t, dep[k] - 0.05, dep[k] + 0.2), r = chip(m);
 						return p <= 0 || chO <= 0 ? null : <G key={m} o={p * chO} y={(1 - p) * -40}><path d={`M${X(m)} ${TY - 62}V${TY - 10}`} stroke={C.green} strokeWidth={5} /><Box r={r} f={C.green} rx={16} /><T x={X(m)} y={r.y + r.h * 0.67} s={r.h * 0.54} w={900} a="middle" f={C.bg}>+$100</T></G>;
 					})}
-					{[0, 5, 10, 15, 20].map((yr) => <T key={yr} x={yr === 20 ? R : X(yr * 12)} y={y + 60} s={42} w={600} f="#C3CBC6" a={yr === 20 ? 'end' : 'middle'} o={span(q, 0.8, 1) * (1 - span(t, c.assuming + 0.2, c.assuming + 0.45))}>{yr === 20 ? '20 yrs' : yr}</T>)}
+					{[0, 5, 10, 15, 20].map((yr) => <T key={yr} x={yr === 20 ? R : X(yr * 12)} y={y + 60} s={42} w={600} f="#C3CBC6" a={yr === 20 ? 'end' : 'middle'} o={span(q, 0.985, 1) * (1 - span(t, c.assuming + 0.2, c.assuming + 0.45))}>{yr === 20 ? '20 yrs' : yr}</T>)}
 					{shown > 0 && <T x={CX} y={1030} s={60} w={700} a="middle" f="#C3CBC6" o={out}>Deposit <tspan fill={C.white} fontWeight={900}>{shown}</tspan> of 240</T>}
 				</g>
 			)}
@@ -90,7 +90,7 @@ export const Chart: React.FC<{t: number; c: Cues}> = ({t, c}) => {
 	const cut = L + W * OWN_SHARE, mid = SPLIT.y + SPLIT.h / 2, n = seen.length - 1;
 	const whiteBar: P[] = seen.map((_, i) => [lerp(L, cut, i / n), mid]);
 	const gTop: P[] = seen.map((_, i) => [lerp(cut, R, i / n), SPLIT.y]), gLow: P[] = seen.map((_, i) => [lerp(cut, R, i / n), SPLIT.y + SPLIT.h]);
-	const axes = span(t, a, a + 0.5) * (1 - span(t, c.own - 0.6, c.own - 0.3)), rest = lerp(1, 0.2, dim), fadeMini = 1 - 0.65 * mini;
+	const axes = span(t, a + 0.42, a + 0.7) * (1 - span(t, c.own - 0.6, c.own - 0.3)), rest = lerp(1, 0.2, dim), fadeMini = 1 - 0.65 * mini;
 	const land = span(t, c.total - 0.05, c.total + 0.35), pw = c.power;
 	const rec = span(t, c.remember - 0.2, c.remember + 0.35), step = span(t, pw - 0.1, pw + 0.25) * (1 - span(t, c.remember - 0.35, c.remember - 0.1));
 	const b0 = 390, keep = 330, g1 = 80;
@@ -123,8 +123,8 @@ export const Chart: React.FC<{t: number; c: Cues}> = ({t, c}) => {
 				</G>
 				<T x={R} y={Y(0) - 32} s={44} w={800} a="end" o={span(m, 200, 214) * (1 - span(t, c.own - 0.6, c.own - 0.35))}>Money invested</T>
 				{/* breakdown rows */}
-				<G o={span(t, c.own, c.own + 0.25)}><T x={L} y={850} s={52} w={700}>You put in</T><T x={R} y={854} s={82} w={900} a="end">{SHOWN.own}</T></G>
-				<G o={span(t, c.thirtyFive, c.thirtyFive + 0.25)}><T x={L} y={960} s={52} w={700} f={C.green}>Projected growth</T><T x={R} y={964} s={82} w={900} a="end" f={C.green}>{SHOWN.growth}</T></G>
+				<G o={span(t, c.own + 0.28, c.own + 0.48)}><T x={L} y={850} s={52} w={700}>You put in</T><T x={R} y={854} s={82} w={900} a="end">{SHOWN.own}</T></G>
+				<G o={span(t, c.thirtyFive + 0.2, c.thirtyFive + 0.42)}><T x={L} y={960} s={52} w={700} f={C.green}>Projected growth</T><T x={R} y={964} s={82} w={900} a="end" f={C.green}>{SHOWN.growth}</T></G>
 			</G>
 			{/* compounding: last month's growth is part of next month's start */}
 			<G o={step}>

@@ -16,7 +16,7 @@ const HookText: React.FC<{o: number}> = ({o}) => (
 );
 
 const insertAt = (lift: number): Rect => { const k = lerp(1, 1.05, lift); return {x: CX - 240 * k, y: lerp(646, 582, lift), w: 480 * k, h: 300 * k}; };
-const fillTimes = (c: Cues) => [c.fundEnd + 0.12, c.monthsEnd + 0.3, c.dropsEnd - 0.05];
+const fillTimes = (c: Cues) => [c.fundEnd + 0.12, c.monthsEnd + 0.3, c.dropsEnd - 0.22];
 
 /** 01 gift → 02 strip. Also closes the loop: k is the "cover" state (1 = frame 0). */
 export const Gift: React.FC<{t: number; c: Cues; D: number}> = ({t, c, D}) => {
@@ -51,7 +51,7 @@ export const LoopHook: React.FC<{t: number; D: number}> = ({t, D}) => (t < D - 0
 
 /** running recap slots under every ETF beat */
 export const Slots: React.FC<{t: number; c: Cues}> = ({t, c}) => {
-	const F = fillTimes(c), m = c.dropsEnd + 0.12;
+	const F = fillTimes(c), m = c.dropsEnd + 0.22;
 	if (t > m) return null;
 	return (
 		<g>
@@ -83,7 +83,7 @@ export const Strip: React.FC<{t: number; c: Cues}> = ({t, c}) => {
 	const [a, b] = shows[cur];
 	const o = cur === 0 ? 1 - span(t, b - 0.3, b) : win(t, a, b, 0.25, 0.3);
 	const q = span(t, at[cur], at[cur] + 0.5), left = [40, 20, 0][cur], prev = [100, 40, 20][cur];
-	const tk = span(t, name[cur], name[cur] + 0.35);
+	const mv = span(t, name[cur] - 0.2, name[cur] + 0.12), tk = span(t, name[cur] + 0.05, name[cur] + 0.27); // the amount makes room, then the ticker lands
 	const bal = cur === 0 ? win(t, c.starting, c.sixty, 0.25, 0.2) : 0;
 	return (
 		<G o={o}>
@@ -110,7 +110,7 @@ export const Strip: React.FC<{t: number; c: Cues}> = ({t, c}) => {
 			</G>
 			{/* hero allocation */}
 			<T x={L} y={890} s={136} w={900} o={tk}>{ETFS[cur].ticker}</T>
-			<T x={lerp(L, R, tk)} y={lerp(896, 896, tk)} s={170} w={900} f={C.green} a={tk > 0.5 ? 'end' : 'start'} o={span(t, at[cur] + 0.05, at[cur] + 0.25) * (tk > 0 && tk < 1 ? Math.abs(tk - 0.5) * 2 : 1)}>${ETFS[cur].amount.value}</T>
+			<T x={lerp(L, R - 312, mv)} y={896} s={170} w={900} f={C.green} o={span(t, at[cur] + 0.05, at[cur] + 0.25)}>${ETFS[cur].amount.value}</T>
 		</G>
 	);
 };
@@ -135,7 +135,7 @@ export const Mosaic: React.FC<{t: number; c: Cues}> = ({t, c}) => {
 	const out = lr(lr(lr(block, frame, push), unit, gather), slot(0), fly);
 	const txt = win(t, c.about, g0 + 0.25, 0.2, 0.25);
 	const n = Math.round(lerp(1, 500, span(t, c.about + 0.05, c.americas - 0.1)));
-	const solid = Math.max(1 - span(t, a + 0.25, a + 0.6), span(t, g0 + 0.35, g0 + 0.6));
+	const solid = Math.max(1 - span(t, a + 0.05, a + 0.35), span(t, g0 + 0.35, g0 + 0.6));
 	return (
 		<g>
 			<T x={CX} y={352} s={150} w={900} a="middle" f={C.green} o={txt}>{n >= 500 ? '≈500' : n}</T>
@@ -244,7 +244,8 @@ export const Tech: React.FC<{t: number; c: Cues}> = ({t, c}) => {
 		<G o={o}>
 			<T x={L} y={318} s={80} w={900} o={span(t, c.more, c.more + 0.25)}>More tech exposure</T>
 			{/* idle traces, both the same weight */}
-			<path d={dOf(part(UP, pins))} fill="none" stroke={C.line} strokeWidth={6} strokeLinejoin="round" /><path d={dOf(part(DN, pins))} fill="none" stroke={C.line} strokeWidth={6} strokeLinejoin="round" />
+			<path d={dOf(part([O, S0], pins))} stroke="#55615A" strokeWidth={6} />
+			<path d={dOf(part(UP, pins))} fill="none" stroke="#55615A" strokeWidth={6} strokeLinejoin="round" /><path d={dOf(part(DN, pins))} fill="none" stroke="#55615A" strokeWidth={6} strokeLinejoin="round" />
 			{[-78, -39, 0, 39, 78].map((v) => <path key={v} d={`M${242 + v} ${610 - 34 * pins}V610M${242 + v} 850V${850 + 34 * pins}M${122 - 34 * pins} ${730 + v}H122M362 ${730 + v}H${362 + 30 * pins}`} stroke={C.gray} strokeWidth={9} strokeLinecap="round" />)}
 			<Trace p={UP} u={span(t, c.faster - 0.15, c.faster + 0.5)} f={C.green} dir={1} />
 			<Trace p={DN} u={span(t, c.bigger - 0.15, c.bigger + 0.38)} f={C.white} dir={-1} />
@@ -261,7 +262,7 @@ export const Tech: React.FC<{t: number; c: Cues}> = ({t, c}) => {
 
 /* ── recap (twice) ───────────────────────────────────────────────────── */
 export const Recap: React.FC<{t: number; c: Cues; D: number}> = ({t, c, D}) => {
-	const m0 = c.dropsEnd + 0.12, x0 = c.full - 0.1, e0 = c.save - 0.2;
+	const m0 = c.dropsEnd + 0.22, x0 = c.full - 0.1, e0 = c.save - 0.2;
 	const first = t >= m0 && t < x0 + 0.3, second = t >= e0;
 	if (!first && !second) return null;
 	const m = first ? span(t, m0, m0 + 0.42) : 1, tx = first ? span(t, m0 + 0.2, m0 + 0.45) * (1 - span(t, x0, x0 + 0.22)) : span(t, e0, e0 + 0.3);
@@ -280,7 +281,8 @@ export const Recap: React.FC<{t: number; c: Cues; D: number}> = ({t, c, D}) => {
 				const r = lr(slot(i), bar, m), hide = first && i === 0 && t >= x0;
 				return (
 					<g key={e.ticker}>
-						{!hide && <><Box r={r} rx={lerp(18, 8, m)} f={C.deep} o={first ? 1 - m : tx} /><Box r={r} rx={lerp(18, 8, m)} f={C.green} o={(first ? m * (i ? 1 - span(t, x0, x0 + 0.22) : 1) : tx)} /></>}
+						{!hide && <><Box r={r} rx={lerp(18, 8, m)} f={C.deep} o={first && !(t >= x0) ? 1 : 0} /><Box r={r} rx={lerp(18, 8, m)} f={C.green} o={(first ? m * (i ? 1 - span(t, x0, x0 + 0.22) : 1) : tx)} /></>}
+						{first && <G o={1 - span(m, 0, 0.35)}><T x={r.x + r.w / 2} y={r.y + 54} s={44} w={800} a="middle">{e.ticker}</T><T x={r.x + r.w / 2} y={r.y + 108} s={52} w={900} a="middle" f={C.green}>${e.amount.value}</T></G>}
 						<G o={tx}>
 							<T x={L} y={y} s={84} w={900}>{e.ticker}</T>
 							<T x={R} y={y} s={92} w={900} a="end" f={C.green}>${e.amount.value}</T>
