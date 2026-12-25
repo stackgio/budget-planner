@@ -136,3 +136,13 @@ Medians use Dec 2026 posts by the creator in the same pull (pinned older videos 
 ## Gio's own signal (Windsor IG, 2026-12-24)
 - 2026-12-22 "ranked ETFs for beginners" (tier-style ranking): 3,217 views at about 2 days · **skip 0.435** (median 0.600) · **27.0 s average watch** (median 13.1) · 21.8 saves/1K.
   - This matches the 12-08 tier list (skip 0.407, 33 s watch). Ranking formats are the account's retention leaders.
+
+## 2026-12-25 research pass (Firecrawl scrapecreators TikTok, 2 credits)
+### mikeycaloca: "What y'all thinking?? Townhome or condo??" (update) · 2026-12-15
+- https://www.tiktok.com/@mikeycaloca/video/7719622191075036429 · 86,204 plays (~7× his Dec median ~12K). The follow-up "should we go look at the condo??" (12-18) got only 15.8K. **Lesson:** the original either/or question is what spreads; follow-ups don't carry the outlier.
+- Recent Dec posts are lifestyle or Christmas (median ~12K). No new money outlier.
+
+### anissaayla: first-apartment series · 2026-12-18/19
+- https://www.tiktok.com/@anissaayla/video/7721144598050917645 · 66,887 plays (~11× her recent median ~6K). The grocery companion (7720763590080204062) got 43,747.
+- Her 10–12 s investing and stock-market clips stay at 4–10K. **Lesson:** her outliers are milestone or lifestyle money stories, not investing explainers. Weak fit for faceless Stack With Gio, apart from the "first X" framing.
+- "50 goals for each month in 2027" (12-22): 3,487 plays, a weak list format for her.

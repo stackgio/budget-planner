@@ -16,3 +16,7 @@
 - Seed (Trial #2 candidate): "If I were 18 with $100 to invest" as a ranking/tier format. It combines Gio's best retention format (tier/ranking: skip around 0.41–0.44, watch 27–33 s) with Eman's "starting over at 18" outlier (10×).
 - Seed: "2027 retirement-account limits" as a receipt or table. It is timely in January, and Humphrey's limit post drew 5.5 comments/1K. Verify every number on IRS.gov.
 - Watch: credit-card topics are not working on Gio's IG (credit vs debit: 209 views, 0.797 skip), even though they do well for other creators.
+
+## 2026-12-25 additions
+- Trial #1 early signal (FB 12.9K plays in 17h, replays 2× median): a follow-up "receipt" (e.g. VTI, SCHD, QQQ) is a strong candidate. The FB caption asked "Which ETF should I make a receipt for next?", so check those comments for demand (Gio can see them; Windsor gives counts only).
+- Either/or question hooks (Mikey's "townhome or condo", 7×) are a cheap engagement test for a caption or the end card.
