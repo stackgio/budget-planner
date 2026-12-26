@@ -1,0 +1,40 @@
+{
+  "episode": "DMM-018",
+  "date": "2026-12-26",
+  "composition": "DMM018",
+  "pillar": "spending-habits",
+  "engine": "B-narrated",
+  "reference_ids": [],
+  "hook": "YOUR DRAWER: $244?",
+  "hook_pattern": "'you' + a specific dollar amount hiding at home, posed as a question, on frame 0",
+  "layout": "front-view-drawer-opens-cards-fan-then-checkout-cash-vs-card",
+  "metaphor": "a front-view dresser drawer slides open and fans out labelled GIFT CARD cards while the drawer front counts to $244; then a checkout split: CASH stays in the wallet while a GIFT CARD pays an EXAMPLE $40 grocery bill",
+  "final_render": "video/renders/daily/DMM-018/DMM-018_v02.mp4",
+  "cover": "daily-money-motion/episodes/DMM-018/cover.png",
+  "narration": {
+    "voice_name": "Stack voice ",
+    "voice_id": "xwJCF4OpyrvnHPQlIyZD",
+    "model_id": "eleven_multilingual_v2",
+    "cache_key": "c43e5c1da2298f487342",
+    "file": "video/public/daily/voice/DMM-018/voice.mp3",
+    "duration_sec": 10.15,
+    "offset_sec": 0.2,
+    "script": "Your drawer might hold two hundred forty four dollars. That's the average unused gift card balance for people who have one. Use it instead of cash on things you need. Check your drawer today and follow for more."
+  },
+  "cta": {
+    "spoken": "Check your drawer today and follow for more.",
+    "on_screen": "FOLLOW STACK WITH GIO \u00b7 CHECK YOUR DRAWER TODAY"
+  },
+  "sources": [
+    "Bankrate press release, 23 Sep 2024, 'Over 2 in 5 U.S. Adults Have at Least One Unused Gift Card, Totaling About $27 Billion' (YouGov for Bankrate, n=2,373 U.S. adults, fieldwork 19-21 Aug 2024): 43% have at least one unused gift card, voucher or store credit; among them the average amount is $244 per person. https://www.bankrate.com/f/102997/x/c53caa68d4/gift-card-survey-press-release.pdf"
+  ],
+  "disclosures": [
+    "Source footnote 0-15 s",
+    "$40 grocery bill labelled EXAMPLE",
+    "Not advice"
+  ],
+  "audio": "voice + subtle SFX, no music (creator adds music per platform)",
+  "sfx_track": "public/daily/audio/dmm018-sfx-v01.wav",
+  "publishing": "OFF",
+  "cover_frame": 420
+}

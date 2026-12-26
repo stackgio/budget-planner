@@ -535,7 +535,8 @@
       ],
       "engine": "B-narrated",
       "clarity_score": 9.5,
-      "qc_score": 9
+      "qc_score": 9,
+      "final_render": "video/renders/daily/DMM-012/DMM-012_v01.mp4"
     },
     {
       "id": "DMM-013",
@@ -568,7 +569,8 @@
       ],
       "engine": "B-narrated",
       "clarity_score": 9.5,
-      "qc_score": 9
+      "qc_score": 9,
+      "final_render": "video/renders/daily/DMM-013/DMM-013_v02.mp4"
     },
     {
       "id": "DMM-014",
@@ -601,7 +603,8 @@
       ],
       "engine": "B-narrated",
       "clarity_score": 9.5,
-      "qc_score": 9
+      "qc_score": 9,
+      "final_render": "video/renders/daily/DMM-014/DMM-014_v01.mp4"
     },
     {
       "id": "DMM-015",
@@ -634,7 +637,8 @@
       ],
       "engine": "B-narrated",
       "clarity_score": 9,
-      "qc_score": 9
+      "qc_score": 9,
+      "final_render": "video/renders/daily/DMM-015/DMM-015_v01.mp4"
     },
     {
       "id": "DMM-016",
@@ -667,7 +671,8 @@
       ],
       "engine": "B-narrated",
       "clarity_score": 9.5,
-      "qc_score": 9.04
+      "qc_score": 9.04,
+      "final_render": "video/renders/daily/DMM-016/DMM-016_v01.mp4"
     },
     {
       "id": "DMM-017",
@@ -700,7 +705,41 @@
       ],
       "engine": "B-narrated",
       "clarity_score": 9,
-      "qc_score": 9
+      "qc_score": 9,
+      "final_render": "video/renders/daily/DMM-017/DMM-017_v02.mp4"
+    },
+    {
+      "id": "DMM-018",
+      "date": "2026-12-26",
+      "composition": "DMM018",
+      "pillar": "spending-habits",
+      "topic": "Unused gift cards: the $244 sitting in a drawer",
+      "status": "READY_FOR_REVIEW",
+      "history": [
+        {
+          "at": "2026-12-26T09:50:16.770Z",
+          "status": "RESEARCHING"
+        },
+        {
+          "at": "2026-12-26T10:01:59.565Z",
+          "status": "READY_FOR_REVIEW",
+          "note": "auto-QC 0 FAIL (0 WARN), score 9.04, clarity 9.5"
+        }
+      ],
+      "published": [],
+      "hook": "YOUR DRAWER: $244?",
+      "metaphor": "a front-view dresser drawer slides open and fans out labelled GIFT CARD cards that sum to $244; then a checkout split: CASH stays in the wallet while a GIFT CARD pays the bill",
+      "layout": "front-view-drawer-opens-cards-fan-then-checkout-cash-vs-card",
+      "visual_tags": [
+        "drawer",
+        "gift-cards-fan",
+        "card-counter",
+        "checkout-terminal",
+        "wallet-cash-stays"
+      ],
+      "final_render": "video/renders/daily/DMM-018/DMM-018_v02.mp4",
+      "clarity_score": 9.5,
+      "qc_score": 9.04
     }
   ]
 }

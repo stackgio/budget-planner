@@ -313,9 +313,15 @@ log = json.load(open(os.path.join(DMM, "production-log.json")))
 mine = hashes(MP4)
 sims = {}
 for e in log["episodes"]:
-    if e["id"] == EP or not e.get("final_render"):
+    if e["id"] == EP:
         continue
-    pth = os.path.join(ROOT, e["final_render"])
+    fr_ = e.get("final_render")
+    if not fr_:  # the log is not always updated; the episode package records its final render too
+        mp = os.path.join(DMM, "episodes", e["id"], "metadata.json")
+        fr_ = json.load(open(mp)).get("final_render") if os.path.exists(mp) else None
+    if not fr_:
+        continue
+    pth = os.path.join(ROOT, fr_)
     if not os.path.exists(pth):
         continue
     other = hashes(pth)

@@ -1,0 +1,41 @@
+{
+ "episode": "DMM-018",
+ "assets": [
+  {
+   "asset": "video/public/daily/voice/DMM-018/voice.mp3",
+   "type": "narration",
+   "source": "ElevenLabs TTS (eleven_multilingual_v2), the creator's own saved voice 'Stack voice ' (xwJCF4OpyrvnHPQlIyZD), generated 2026-12-26; cache key c43e5c1da2298f487342. No voice was created or cloned.",
+   "license": "Governed by the creator's ElevenLabs plan. CONFIRM the plan allows commercial use before posting.",
+   "verified": false
+  },
+  {
+   "asset": "video/public/daily/audio/dmm018-sfx-v01.wav",
+   "type": "sfx only (no music)",
+   "source": "Synthesized by video/scripts/daily/make_dmm018_sfx.py from the episode timing",
+   "license": "Original work owned by Stack With Gio",
+   "verified": true
+  },
+  {
+   "asset": "@fontsource/inter",
+   "type": "font",
+   "license": "SIL Open Font License 1.1",
+   "verified": true
+  },
+  {
+   "asset": "Dresser, gift cards, wallet, terminal, captions",
+   "type": "vector/motion",
+   "source": "Drawn in code (video/src/daily/episodes/dmm018/Episode.tsx)",
+   "license": "Original",
+   "verified": true
+  },
+  {
+   "asset": "Statistic: average unused gift card balance among holders = $244 (Aug 2024)",
+   "type": "data",
+   "source": "Bankrate press release 23 Sep 2024, https://www.bankrate.com/f/102997/x/c53caa68d4/gift-card-survey-press-release.pdf",
+   "license": "Fact cited on screen",
+   "verified": true
+  }
+ ],
+ "music": "none (creator adds music per platform)",
+ "third_party_footage": "none"
+}
