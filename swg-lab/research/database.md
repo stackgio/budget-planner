@@ -146,3 +146,13 @@ Medians use Dec 2026 posts by the creator in the same pull (pinned older videos 
 - https://www.tiktok.com/@anissaayla/video/7721144598050917645 · 66,887 plays (~11× her recent median ~6K). The grocery companion (7720763590080204062) got 43,747.
 - Her 10–12 s investing and stock-market clips stay at 4–10K. **Lesson:** her outliers are milestone or lifestyle money stories, not investing explainers. Weak fit for faceless Stack With Gio, apart from the "first X" framing.
 - "50 goals for each month in 2027" (12-22): 3,487 plays, a weak list format for her.
+
+## 2026-12-26 research pass (Firecrawl scrapecreators TikTok, 1 credit)
+### networthandchill: no new outliers
+- Dec median ~300 plays. The 12-16 unemployment-rate explainer is still the only standout (7,689). The holiday-relationship money clips stay flat. Deprioritize for weekly pulls; recheck in January.
+
+## Gio's own FB signal (Windsor, 2026-12-26)
+- 12-22 ETF ranking (92 s): FB 28,544 plays, 55 followers, 23.5 s avg watch. The ranking format wins on both platforms.
+- 12-21 $10K VOO vs savings battle (23 s): FB 18,268 plays, 32 followers. Battles are weak on IG but strong on FB.
+- 12-23 credit vs debit (88 s): FB 933 plays, 1 follower. Confirms that credit topics underperform on both platforms.
+- Trial #1 receipt (27.8 s): FB 25,235 plays / 106 followers at 41 h, the best follower count of the week. IG is lagging (997).
