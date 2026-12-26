@@ -1,0 +1,10 @@
+{
+ "file": "renders/retirement-track/retirement-track_v03_final-voice.mp4",
+ "composition": "RetirementTrack",
+ "mode": "education",
+ "title": "Behind on Retirement?",
+ "narration": "aligned",
+ "durationSec": 15,
+ "props": "public/voice/retirement-track/props.json",
+ "renderedAt": "2026-12-26T12:39:30.281Z"
+}
