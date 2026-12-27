@@ -156,3 +156,12 @@ Medians use Dec 2026 posts by the creator in the same pull (pinned older videos 
 - 12-21 $10K VOO vs savings battle (23 s): FB 18,268 plays, 32 followers. Battles are weak on IG but strong on FB.
 - 12-23 credit vs debit (88 s): FB 933 plays, 1 follower. Confirms that credit topics underperform on both platforms.
 - Trial #1 receipt (27.8 s): FB 25,235 plays / 106 followers at 41 h, the best follower count of the week. IG is lagging (997).
+
+## 2026-12-27 research pass (Firecrawl scrapecreators TikTok, 1 credit)
+### emandalio: "All the money apps that can set you up for financial success" · 2026-12-26
+- https://www.tiktok.com/@emandalio/video/7723762926246546701 · 44,308 plays in about 1 day (~5× median ~8.8K) · 2,046 saves (46/1K) · ~79 s
+- Lesson: a toolkit list ("all the X that…") is very savable. Fits a faceless format (app-category grid). It must stay brand-neutral or rest on verified fee and feature facts.
+### emandalio: "starting over at 18" credit cards (update)
+- Now 136,352 plays (15.5×), 4,913 saves. Still growing at 5 days.
+### emandalio: "five index funds I'd look into on Charles Schwab" · 2026-12-24
+- 5,841 plays (0.7×). **A named-fund list underperformed for Eman** even though it's on-niche. Useful contrast: framing (starting over / toolkit) beats a plain fund list.
