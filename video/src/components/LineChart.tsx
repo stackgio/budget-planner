@@ -3,7 +3,7 @@ import {interpolate, Easing} from 'remotion';
 import type {Spec} from '../schema';
 import type {Timeline} from '../lib/timeline';
 import {valueAt} from '../lib/timeline';
-import {formatCompact, formatDate, formatMoney, parseISO} from '../lib/format';
+import {formatCompact, formatDate, formatMoney, monthName, parseISO} from '../lib/format';
 import {seriesColor, theme} from '../theme';
 import {EventCallout} from './EventCallout';
 import {TipTags, investedText, type Tag} from './TipTags';
@@ -82,7 +82,7 @@ export const LineChart: React.FC<Props> = ({spec, tl, frame}) => {
 		}
 	} else {
 		stepWeights.forEach((w, s) => {
-			for (let v = 0; v <= dMax * 1.0001; v += s) {
+			for (let v = Math.ceil(dMin / s) * s; v <= dMax * 1.0001; v += s) {
 				const ex = ticks.find((t) => Math.abs(t.v - v) < s * 1e-6);
 				if (ex) ex.o = Math.min(1, ex.o + w);
 				else ticks.push({v, o: w});
@@ -102,12 +102,43 @@ export const LineChart: React.FC<Props> = ({spec, tl, frame}) => {
 		if (t <= t0 || t > t1) continue;
 		years.push({label: String(yr), x: PAD.l + ((t - t0) / (t1 - t0)) * PW, t});
 	}
+	// Under ~2 years there are too few year marks to read the time axis: label months instead.
+	if (years.length < 2) {
+		years.length = 0;
+		const m0 = new Date(t0).getUTCMonth();
+		const months = span * 12 + new Date(t1).getUTCMonth() - m0 + 1;
+		const step = Math.max(1, Math.ceil(months / 6));
+		for (let i = 0; i < months; i += step) {
+			const t = Math.max(t0, Date.UTC(y0, m0 + i, 1));
+			const d = new Date(t);
+			const label = i > 0 && d.getUTCMonth() === 0 ? String(d.getUTCFullYear()) : monthName(d.getUTCMonth());
+			years.push({label, x: PAD.l + ((t - t0) / (t1 - t0)) * PW, t});
+		}
+	}
 	const tipX = xAt(p);
+	/** Vertical extent [top, bottom] of every line between two x positions (null when no data there). */
+	const lineExtent = (xa: number, xb: number): [number, number] | null => {
+		const a = Math.max(xa, xs[0]);
+		const b = Math.min(xb, xs[n - 1]);
+		if (a >= b) return null;
+		let lo = Infinity;
+		let hi = -Infinity;
+		for (let i = 0; i < n; i++) {
+			if (xs[i] < a - 8 || xs[i] > b + 8) continue;
+			for (const s of spec.series) {
+				const v = y(s.values[i]);
+				lo = Math.min(lo, v);
+				hi = Math.max(hi, v);
+			}
+		}
+		return lo <= hi ? [lo, hi] : null;
+	};
 
 	// --- camera: subtle drift + push-in on events
 	let zoom = interpolate(frame, [0, tl.durationInFrames], [1, 1.025]);
 	let focusX = tipX;
 	let focusY = PAD.t + PH / 2;
+	let yLabelOpacity = 1;
 	for (const ev of tl.events) {
 		const env =
 			interpolate(frame, [ev.frame - 20, ev.frame, ev.holdEnd, ev.holdEnd + 26], [0, 1, 1, 0], {
@@ -121,7 +152,9 @@ export const LineChart: React.FC<Props> = ({spec, tl, frame}) => {
 			// pull the origin halfway to the nearest edge so axis labels are not cropped
 			const px = xs[ev.index];
 			focusX = px < CHART.w / 2 ? px * 0.5 : px + (CHART.w - px) * 0.5;
-			focusY = 0.5 * y(s.values[ev.index]) + 0.5 * (PAD.t + PH);
+			// 'fit' charts keep the time axis in frame; right-side push-ins move the y labels out, so fade them cleanly.
+			focusY = spec.yBase === 'fit' ? PAD.t + PH : 0.5 * y(s.values[ev.index]) + 0.5 * (PAD.t + PH);
+			if (px >= CHART.w / 2 && ev.event.zoom > 1.03) yLabelOpacity = Math.min(yLabelOpacity, Math.max(0, 1 - env * 4));
 		}
 	}
 	const endDim = interpolate(frame, [tl.resultFrame - 4, tl.resultFrame + 12], [1, 0.14], {
@@ -201,6 +234,7 @@ export const LineChart: React.FC<Props> = ({spec, tl, frame}) => {
 								fontSize={26}
 								fontWeight={700}
 								fill={theme.charcoal}
+								opacity={yLabelOpacity}
 								style={{fontVariantNumeric: 'tabular-nums'}}
 							>
 								{formatCompact(t.v)}
@@ -225,6 +259,7 @@ export const LineChart: React.FC<Props> = ({spec, tl, frame}) => {
 							fontSize={26}
 							fontWeight={700}
 							fill={yr.x <= tipX ? theme.ink : theme.faint}
+							opacity={yr.x < PAD.l + 20 ? yLabelOpacity : 1}
 						>
 							{yr.label}
 						</text>
@@ -322,6 +357,7 @@ export const LineChart: React.FC<Props> = ({spec, tl, frame}) => {
 					plotTop={PAD.t}
 					plotBottom={PAD.t + PH}
 					opacity={tagOpacity}
+					lineExtent={lineExtent}
 				/>
 
 				{tl.events.map((ev, k) => {
@@ -339,6 +375,7 @@ export const LineChart: React.FC<Props> = ({spec, tl, frame}) => {
 							plotTop={PAD.t}
 							plotLeft={PAD.l}
 							plotBottom={PAD.t + PH}
+							lineExtent={lineExtent}
 							dateLabel={formatDate(spec.series[0].dates[ev.index], 'long')}
 						/>
 					);

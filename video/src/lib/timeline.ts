@@ -156,6 +156,12 @@ export const buildTimeline = (spec: Spec, fps: number): Timeline => {
 			domainMin[fr] = globalMin * 0.8;
 			continue;
 		}
+		if (spec.yBase === 'fit') {
+			const range = Math.max(globalMax - globalMin, globalMax * 0.02);
+			domainMin[fr] = Math.max(0, globalMin - range * 0.15);
+			domainMax[fr] = globalMax + range * 0.22;
+			continue;
+		}
 		domainMin[fr] = 0;
 		if (!spec.dynamicY) {
 			domainMax[fr] = globalMax * 1.12;

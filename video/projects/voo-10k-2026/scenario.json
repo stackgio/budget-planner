@@ -1,0 +1,1 @@
+{"mode":"lump_sum","assets":[{"ticker":"VOO","label":"Vanguard S&P 500 ETF","data":"data/VOO.json"}],"amount":10000,"start":"2026-01-02","end":"2026-12-24","dividends":"reinvest"}

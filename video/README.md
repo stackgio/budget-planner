@@ -36,6 +36,8 @@ If Remotion can't download its own headless browser, set `REMOTION_BROWSER_EXECU
 Formats: `money money2 compact price pct pctabs x date month year shares num num1 int`.
 Literal `$`, `%` or `x` numbers that aren't scenario inputs are flagged `UNVERIFIED` by `build_spec.py`.
 
+Set `"yBase": "fit"` in `story.json` for short periods with small moves: the y-axis frames the data instead of starting at $0, and the footnote says so.
+
 ## Components (`src/`)
 
 - `GraphVideo.tsx`: composition (one per video, driven by `spec.json`)

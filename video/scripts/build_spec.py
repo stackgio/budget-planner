@@ -117,7 +117,7 @@ def main():
         return TOKEN.sub(resolve, text)
 
     # ---- assemble spec
-    spec = {k: story[k] for k in ("durationSec", "background", "colorMode", "yScale", "dynamicY", "timing", "brand") if k in story}
+    spec = {k: story[k] for k in ("durationSec", "background", "colorMode", "yScale", "yBase", "dynamicY", "timing", "brand") if k in story}
     spec["slug"] = os.path.basename(proj)
     spec["hook"] = {
         "lines": [render(l, "hook") for l in story["hook"]["lines"]],
@@ -200,6 +200,8 @@ def main():
         div = {"none": "price only, dividends excluded", "reinvest": "dividends reinvested", "cash": "dividends as cash"}[scen.get("dividends", "none")]
         how = "monthly buys at first trading day close" if scen["mode"] == "dca" else "daily closes"
         spec["footnote"] = f"Data: {', '.join(srcs)} · split-adjusted {how}, {div}. Hypothetical, not financial advice."
+        if story.get("yBase") == "fit":
+            spec["footnote"] += " Y-axis does not start at $0."
     else:
         spec["footnote"] = render(story["footnote"], "footnote")
 

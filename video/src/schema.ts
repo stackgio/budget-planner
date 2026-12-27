@@ -44,6 +44,8 @@ export const specSchema = z.object({
 	yScale: z.enum(['linear', 'log']).default('linear'),
 	/** If true the y-axis grows with the line (dramatic); if false it is fixed to the full range. */
 	dynamicY: z.boolean().default(true),
+	/** 'zero' starts the y-axis at $0. 'fit' frames the data range, for short periods with small moves (disclosed in the footnote). */
+	yBase: z.enum(['zero', 'fit']).default('zero'),
 	hook: z.object({
 		lines: z.array(z.string()).min(1).max(3), // big opening text, line by line
 		highlight: z.string().optional(), // substring rendered in accent colour

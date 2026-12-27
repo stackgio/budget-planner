@@ -14,12 +14,14 @@ type Props = {
 	plotLeft: number;
 	plotBottom: number;
 	dateLabel: string;
+	lineExtent: (xa: number, xb: number) => [number, number] | null;
 };
 
-const CARD_W = 470;
+const MAX_CARD_W = 470;
+const MIN_CARD_W = 270;
 
 /** Editorial callout: leader line + white card. Lives inside the zoomed chart layer. */
-export const EventCallout: React.FC<Props> = ({ev, frame, until, px, py, chartW, plotTop, plotLeft, plotBottom, dateLabel}) => {
+export const EventCallout: React.FC<Props> = ({ev, frame, until, px, py, chartW, plotTop, plotLeft, plotBottom, dateLabel, lineExtent}) => {
 	const appear = ev.frame - 4;
 	if (frame < appear || frame > until + 12) return null;
 	const inP = interpolate(frame, [appear, appear + 12], [0, 1], {
@@ -29,6 +31,9 @@ export const EventCallout: React.FC<Props> = ({ev, frame, until, px, py, chartW,
 	const outP = interpolate(frame, [until, until + 12], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
 	const o = Math.min(inP, outP);
 
+	// Card hugs its text (Inter averages ~0.6em per character) so it hides as little of the line as possible.
+	const textW = Math.max(ev.event.title.length * 36 * 0.6, (ev.event.subtitle ?? '').length * 26 * 0.6, 22 + dateLabel.length * 24 * 0.72);
+	const CARD_W = Math.min(MAX_CARD_W, Math.max(MIN_CARD_W, textW + 52));
 	const mid = (plotTop + plotBottom) / 2;
 	const above = py > mid; // point low -> card above it
 	const cardH = ev.event.subtitle ? 128 : 84;
@@ -48,6 +53,18 @@ export const EventCallout: React.FC<Props> = ({ev, frame, until, px, py, chartW,
 		// beside the point, nudged away from the line's vertical position
 		cardTop = Math.max(plotTop - 10, Math.min(plotBottom - cardH, above ? py - cardH - 30 : py + 30));
 		cardLeft = side === 'right' ? px + 36 : px - 36 - CARD_W;
+		// Prefer the nearest spot that leaves the line visible.
+		const ext = lineExtent(cardLeft, cardLeft + CARD_W);
+		if (ext) {
+			const h = cardH + 18; // rendered height incl. borders
+			const below = Math.max(ext[1] + 22, py - h / 2);
+			const over = Math.min(ext[0] - 22 - h, py - h / 2);
+			const spots = [
+				...(below + h <= plotBottom - 10 ? [below] : []),
+				...(over >= plotTop - 20 ? [over] : []),
+			].sort((a, b) => Math.abs(a + h / 2 - py) - Math.abs(b + h / 2 - py));
+			if (spots.length) cardTop = spots[0];
+		}
 		lx1 = side === 'right' ? px + 14 : px - 14;
 		ly1 = py;
 		lx2 = side === 'right' ? cardLeft : cardLeft + CARD_W;

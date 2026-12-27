@@ -89,7 +89,7 @@ export const Counter: React.FC<{spec: Spec; tl: Timeline; frame: number}> = ({sp
 						{formatMoney(r.v)}
 					</div>
 				</div>
-				<div style={{display: 'flex', alignItems: 'center', gap: 14, marginTop: 4}}>
+				<div style={{display: 'flex', alignItems: 'center', gap: 14, marginTop: 12}}>
 					{dateChip}
 					<div style={{fontSize: 32, fontWeight: 800, color: r.color, fontVariantNumeric: 'tabular-nums'}}>
 						{formatPct(r.pct)}

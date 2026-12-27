@@ -16,7 +16,8 @@ export const TipTags: React.FC<{
 	plotTop: number;
 	plotBottom: number;
 	opacity: number;
-}> = ({tags, tipX, chartW, plotTop, plotBottom, opacity}) => {
+	lineExtent: (xa: number, xb: number) => [number, number] | null;
+}> = ({tags, tipX, chartW, plotTop, plotBottom, opacity, lineExtent}) => {
 	if (opacity <= 0 || tags.length === 0) return null;
 	// Stack top-to-bottom without overlaps, kept inside the plot.
 	const sorted = [...tags].sort((a, b) => a.y - b.y).map((t) => ({...t}));
@@ -29,6 +30,16 @@ export const TipTags: React.FC<{
 
 	const widest = Math.max(...sorted.map((t) => t.text.length * FS * 0.62 + 36));
 	const right = tipX + 26 + widest < chartW - 8;
+	if (!right) {
+		// Flipped over the drawn line: sit just below it when there is room.
+		const ext = lineExtent(tipX - 26 - widest, tipX - 26);
+		if (ext) {
+			const moved = sorted.map((t) => t.y);
+			moved[0] = Math.max(moved[0], ext[1] + 14 + H / 2);
+			for (let i = 1; i < moved.length; i++) moved[i] = Math.max(moved[i], moved[i - 1] + H + GAP);
+			if (moved[moved.length - 1] + H / 2 <= plotBottom - 6) sorted.forEach((t, i) => (t.y = moved[i]));
+		}
+	}
 	return (
 		<div style={{position: 'absolute', inset: 0, opacity, pointerEvents: 'none'}}>
 			{sorted.map((t, i) => (
