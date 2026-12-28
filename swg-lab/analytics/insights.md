@@ -1,5 +1,24 @@
 # Account insights — 2026-12-21 update (below), 2026-12-17 baseline
 
+## Week-over-week update — 2026-12-28 (Windsor last 30 days: 35 IG Reels, 34 FB Reels)
+Medians (mature posts only): IG 1,895 views (was 1,725), shares/1K 4.2, saves/1K 14.7, skip 0.573, average watch 13.1 s. FB 1,756 plays (was 1,194), followers/1K 2.72, shares/1K 2.09, replays/play 0.22.
+- **The platforms split hard this week.**
+  - FB rewarded the reference/battle/ranking posts: receipt 31.6K, ETF ranking 31.1K, VOO vs savings 21.4K, 2026 VOO path 7.4K at under 1 day.
+  - IG gave the same posts 1.0–3.3K. IG's breakouts are still taxonomy/breakdown explainers: the 5 tickers post (77.5K, 48 saves/1K) and stocks vs bonds vs ETFs vs mutual funds (17.3K, 17 shares/1K, 33 saves/1K).
+- **Trial #1 receipt (~88 h):**
+  - FB: 31,621 plays (18× median), **145 followers (4.6/1K)**, 9 comments, replays 0.37/play (p90), 44% watched.
+  - IG: 1,006 views (0.53×), 0 shares, 5.0 saves/1K, skip 0.560 (better than median).
+  - Read: the hook stops people on both platforms (skip is fine) but IG didn't distribute it, and it got no shares there. The receipt is a strong FB format. Hypothesis (saves ≥ 26/1K on IG) **missed**.
+- **Personal-portfolio posts (dividends paid, RYLD) are weak on both platforms:** IG 234–1.4K, FB 0.9–1.8K, ≤ 2 followers.
+- **Credit topics confirmed weak:** credit vs debit got IG 251 / FB 948.
+- **Ranking/tier formats still lead IG retention** (skip 0.40–0.44, 27–33 s watch).
+- **Updated keep / stop / try:**
+  - Keep: holding-level and taxonomy explainers. Use the receipt as an FB-first format.
+  - Stop: personal dividend payout posts and credit topics (as primary posts).
+  - Try: IG-native "what's the difference" taxonomy with a sorting/reference visual. It's the cross-platform winner (12-14 post: IG 9.1×, FB 140K and 1,858 followers).
+
+---
+
 ## Week-over-week update — 2026-12-21 (Windsor last 30 days: 36 IG Reels, 35 FB Reels)
 Medians now: IG 1,725 views (unchanged), saves/1K 14.5 (was 12.4), shares/1K 4.8, skip 0.600 (was 0.572 because some low-skip Nov posts rolled off). FB 1,194 plays, 2.82 followers/1K.
 - **The engine still holds on FB.** $1,000 first portfolio (VOO/SCHD/VGT/VXUS): 36.1K plays and 205 followers (5.67/1K, above p75).

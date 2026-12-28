@@ -11,3 +11,5 @@ trial,platform,checkin,checked_at,age_hours,views_or_plays,shares,saves,follower
 1,fb,41h interim,2026-12-26T16:21Z,41,25235,20,,106,11.9,,"21x median plays (p90 32,736); followers/1K 4.2 (median 2.82, p75 5.29); shares/1K 0.8; replays/play 0.36 (median 0.18); 43% watched; comments 5. Still growing (+12.4K in 24h)."
 1,ig,72h (early),2026-12-27T16:21Z,65,1004,0,5,,11.1,0.559,"0.58x median views; plateaued (+7 views in 24h). shares 0; saves/1K 5.0 (median 14.5); skip 0.559 (median 0.600); comments 0."
 1,fb,72h (early),2026-12-27T16:21Z,65,29932,27,,135,12.2,,"25x median plays (p90 32,736); followers/1K 4.5 (median 2.82); shares/1K 0.9 (median 3.32); replays/play 0.37 (median 0.18); 44% watched; comments 8. Slowing (+4.7K in 24h)."
+1,ig,72h (late),2026-12-28T15:25Z,88,1006,0,5,,11.1,0.560,"Monday snapshot. 0.53x median (1,895); flat since 41h. Hypothesis (saves >= 26/1K) missed on IG."
+1,fb,72h (late),2026-12-28T15:25Z,88,31621,27,,145,12.3,,"18x median plays (1,756); followers/1K 4.6 (median 2.72, p75 5.69); replays/play 0.37 (p90); 44% watched; comments 9. Plateauing (+1.7K in 23h)."
