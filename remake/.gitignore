@@ -1,0 +1,6 @@
+node_modules
+dist
+dist-private
+dist-single
+# Real financial figures live here and must never be committed.
+personal
