@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tier Ranking</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F3F1EA;--card:#FFFFFF;--ink:#0E0F12;--body:#2B2F36;--muted:#6B7280;--win:#1F7A3F;--winSoft:#DDEFE2;--board:#15171C;--rowline:#23262D;
+ --S:#2FBF71;--A:#9BD93C;--B:#F2D43D;--C:#F5A33B;--D:#EF7A3A;--F:#E5484D;}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#1b1b1b}
+body{display:flex;justify-content:center;font-family:Inter,system-ui,sans-serif;color:var(--ink)}
+.stage{width:1080px;height:1920px;background:var(--bg);position:relative;overflow:hidden;transform-origin:top center;flex:none}
+.emo{font-family:"Noto Color Emoji","Apple Color Emoji",sans-serif;line-height:1}
+.brand{position:absolute;top:92px;left:0;right:0;text-align:center;font-weight:800;letter-spacing:.18em;font-size:26px;color:var(--muted)}
+.title{position:absolute;top:142px;left:60px;right:60px;display:flex;justify-content:center}
+.pill{background:var(--ink);color:#fff;border-radius:26px;padding:22px 38px 24px;text-align:center;font-family:Anton,Impact,sans-serif;font-size:64px;line-height:1.08;letter-spacing:.5px;text-transform:uppercase;max-width:960px}
+.pill .tl{color:#7CE0A3}
+/* spotlight */
+.spot{position:absolute;top:350px;left:110px;right:110px;height:380px;background:var(--card);border-radius:40px;box-shadow:0 2px 0 rgba(0,0,0,.04),0 24px 60px -34px rgba(0,0,0,.35);overflow:hidden}
+.item{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 40px;opacity:0}
+.item .ic{font-size:104px;margin-bottom:4px}
+.item .nm{font-family:Anton,Impact,sans-serif;font-size:76px;line-height:1.02;text-align:center;text-transform:uppercase;white-space:nowrap}
+.item .st{margin-top:12px;font-weight:900;font-size:38px;letter-spacing:-.5px;padding:10px 26px;border-radius:18px;background:var(--ink);color:#fff;opacity:0;white-space:nowrap}
+.item .sb{margin-top:8px;font-weight:600;font-size:26px;color:var(--muted);opacity:0;text-align:center}
+.stamp{position:absolute;top:20px;right:22px;width:112px;height:112px;border-radius:24px;display:flex;align-items:center;justify-content:center;font-family:Anton,Impact,sans-serif;font-size:88px;color:var(--ink);opacity:0;box-shadow:0 14px 30px -14px rgba(0,0,0,.5)}
+.hook{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0}
+.hook .q{font-family:Anton,Impact,sans-serif;font-size:200px;line-height:1;color:var(--ink)}
+.hook .t{font-weight:900;font-size:50px;letter-spacing:-.5px;text-align:center;margin-top:8px}
+.hook .t b{color:var(--win)}
+/* captions */
+.cap{position:absolute;top:742px;left:40px;right:40px;height:110px;display:flex;align-items:center;justify-content:center;gap:18px;font-weight:900;font-size:68px;letter-spacing:-1px;text-transform:uppercase;white-space:nowrap}
+.cap span{color:var(--ink)}
+.cap span.on{color:var(--win)}
+.cap span.tier{color:#fff;border-radius:14px;padding:0 16px}
+/* board */
+.board{position:absolute;top:870px;left:40px;right:40px;height:900px;background:var(--board);border-radius:30px}
+.row:first-child .lab{border-top-left-radius:30px}.row:nth-child(6) .lab{border-bottom-left-radius:30px}.row:first-child .flash{border-top-right-radius:30px}.row:nth-child(6) .flash{border-bottom-right-radius:30px}
+.row{position:absolute;left:0;right:0;height:150px;border-bottom:3px solid var(--rowline)}
+.row:nth-child(6){border-bottom:0}
+.lab{position:absolute;left:0;top:0;bottom:0;width:150px;display:flex;align-items:center;justify-content:center;font-family:Anton,Impact,sans-serif;font-size:96px;color:var(--ink)}
+.flash{position:absolute;left:150px;right:0;top:0;bottom:0;opacity:0}
+.mystery{position:absolute;left:176px;top:20px;height:110px;width:110px;border-radius:18px;border:4px dashed #4B5160;color:#7B8191;display:flex;align-items:center;justify-content:center;font-family:Anton,Impact,sans-serif;font-size:54px}
+.chip{position:absolute;height:112px;border-radius:22px;background:#fff;display:flex;align-items:center;gap:12px;padding:0 26px 0 18px;font-weight:900;font-size:42px;white-space:nowrap;opacity:0;box-shadow:0 8px 18px -10px rgba(0,0,0,.6);transform-origin:center center}
+.chip .emo{font-size:66px}
+.foot{position:absolute;bottom:68px;left:70px;right:70px;text-align:center;font-weight:600;font-size:21px;line-height:1.45;color:var(--muted)}
+.cta{position:absolute;top:350px;left:110px;right:110px;height:380px;border-radius:40px;background:var(--ink);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0}
+.cta .emo{font-size:96px}
+.cta .t{font-family:Anton,Impact,sans-serif;font-size:72px;text-transform:uppercase;text-align:center;line-height:1.04;margin-top:18px;padding:0 40px}
+.cta .s{font-weight:800;font-size:36px;color:#7CE0A3;margin-top:16px;letter-spacing:.04em}
+</style>
+</head>
+<body>
+<div class="stage" id="stage">
+  <div class="brand" id="brand">STACK WITH GIO</div>
+  <div class="title" id="title"><div class="pill" id="pill"></div></div>
+  <div class="spot" id="spot"><div class="hook" id="hook"><div class="q">?</div><div class="t" id="hookt"></div></div><div class="stamp" id="stamp"></div></div>
+  <div class="cta" id="cta"><div class="emo">💬</div><div class="t" id="ctat"></div><div class="s">COMMENT BELOW</div></div>
+  <div class="cap" id="cap"></div>
+  <div class="board" id="board"></div>
+  <div class="foot" id="foot"></div>
+</div>
+<script>
+const D = {"spec":{"title":"Ranking brokerage accounts for beginners in 2027","voice":{"id":"xwJCF4OpyrvnHPQlIyZD","model":"eleven_multilingual_v2","speed":1.05},"intro":"Ranking brokerage accounts for beginners in 2027. Your first app probably isn't number one.","hook":"Where does <b>yours</b> rank?","items":[{"name":"Robinhood","short":"Robinhood","icon":"📱","tier":"D","stat":"0% on idle cash","sub":"Regular account, without Gold ($5/mo)","say":"Robinhood. D tier. Yeah, I said it. In a regular account, your idle cash earns nothing unless you pay five dollars a month for Gold."},{"name":"Acorns","short":"Acorns","icon":"🌰","tier":"F","stat":"$48 a year","sub":"Cheapest plan: $4/mo · 9.6% of $500","say":"Acorns. F tier. Four dollars a month sounds tiny. But if you've only got five hundred dollars in there, that's almost ten percent a year. In fees."},{"name":"Vanguard","short":"Vanguard","icon":"⛵","tier":"B","stat":"$25 a year","sub":"Account fee · waived if you go paperless","say":"Vanguard. B tier. Legendary index funds. But you can only buy slices of Vanguard's own ETFs, and it's twenty-five bucks a year unless you go paperless."},{"name":"Cash App","short":"Cash App","icon":"💸","tier":"D","stat":"No Roth IRA","sub":"Individual taxable accounts only","say":"Cash App. D tier. You can start with one dollar, which is great. But there's no Roth IRA, so you'll outgrow it fast."},{"name":"SoFi Invest","short":"SoFi","icon":"🎓","tier":"C","stat":"1% IRA match","sub":"But $25 fee per 6 months without a login","say":"SoFi. C tier. They'll match one percent of what you put in an IRA. But don't log in for six months, and that's a twenty-five dollar fee."},{"name":"Charles Schwab","short":"Schwab","icon":"🏛️","tier":"A","stat":"Start with $1","sub":"But idle cash earns just 0.01%","say":"Schwab. A tier. One dollar now buys a slice of most U.S. stocks and ETFs. The catch? Your idle cash earns zero point zero one percent."},{"name":"Fidelity","short":"Fidelity","icon":"🧭","tier":"S","stat":"3.79% on idle cash","sub":"$1 slices · $0 minimum · 7-day yield, Dec 23","say":"Fidelity. S tier. No minimum, one dollar slices, Roth IRA, and your idle cash earns around three point eight percent automatically. No subscription."}],"outro":"Which one would you move? Tell me in the comments.","cta":"Which one would you move?","footer":"Fees and yields as of Dec 2026, from each broker's own site. Yields change. Tiers are my opinion. Not financial advice.","facts":[{"claim":"Robinhood: self-directed individual accounts need the High-Yield Cash Program (Gold, $5/mo) to earn interest; 3.75% APY with Gold as of Dec 10, 2026","source":"robinhood.com/us/en/support/articles/what-does-it-mean-to-earn-more-interest and /cash-program-interest-rate"},{"claim":"Acorns' cheapest plan is $4/mo","source":"acorns.com/pricing (live, Dec 29, 2026)"},{"claim":"$4 x 12 = $48; $48 / $500 = 9.6%","source":"computed"},{"claim":"Vanguard $25 annual account fee, avoided with electronic delivery; Vanguard ETFs from $1, other investments at market price","source":"personal.vanguard.com brokerage account page; vanguard.com/pdf/v414.pdf"},{"claim":"Cash App Investing: individual brokerage accounts only, all other account types unsupported; start with $1","source":"cash.app/help/5003-opening-an-investing-account; cash.app/stocks"},{"claim":"SoFi 1% IRA deposit match, ongoing (deposits must stay 5 years; 2% promo Nov 23, 2026 - Jan 11, 2027)","source":"support.sofi.com Invest promotions summary; sofi.com/iramatchterms"},{"claim":"SoFi $25 inactivity fee per account for every 6 months without a login","source":"SoFi Invest fee schedule, updated 12/10/2026"},{"claim":"Schwab fractional trading covers most U.S. stocks and ETFs, $1 minimum","source":"Schwab press release, Jun 2, 2026; schwab.com/fractional-shares"},{"claim":"Schwab uninvested brokerage cash earns 0.01% APY","source":"schwab.com/cash-investments (live, Dec 29, 2026)"},{"claim":"Fidelity: no minimum to open, fractional shares from $1, offers Roth IRA","source":"fidelity.com; fidelity.com/trading/account-fidelity"},{"claim":"Fidelity puts uninvested cash of new retail brokerage accounts in SPAXX by default; 7-day yield 3.79% on Dec 23, 2026","source":"fidelity.com/go/manage-cash-rising-costs; fidelity.com/investing/cash-management"}]},"tl":{"sig":"dbb7f1ee00b1670e","duration":56.424,"words":[{"w":"Ranking","s":0.0,"e":0.337},{"w":"brokerage","s":0.372,"e":0.755},{"w":"accounts","s":0.778,"e":1.045},{"w":"for","s":1.08,"e":1.173},{"w":"beginners","s":1.231,"e":1.567},{"w":"in","s":1.602,"e":1.66},{"w":"2027.","s":1.718,"e":2.705},{"w":"Your","s":2.763,"e":2.926},{"w":"first","s":2.984,"e":3.204},{"w":"app","s":3.251,"e":3.39},{"w":"probably","s":3.448,"e":3.843},{"w":"isn't","s":3.889,"e":4.087},{"w":"number","s":4.122,"e":4.319},{"w":"one.","s":4.4,"e":4.656},{"w":"Robinhood.","s":5.168,"e":5.772},{"w":"D","s":5.818,"e":5.934},{"w":"tier.","s":6.05,"e":6.329},{"w":"Yeah,","s":6.364,"e":6.608},{"w":"I","s":6.654,"e":6.689},{"w":"said","s":6.805,"e":6.979},{"w":"it.","s":7.014,"e":7.13},{"w":"In","s":7.153,"e":7.258},{"w":"a","s":7.293,"e":7.316},{"w":"regular","s":7.374,"e":7.688},{"w":"account,","s":7.722,"e":8.036},{"w":"your","s":8.082,"e":8.222},{"w":"idle","s":8.291,"e":8.512},{"w":"cash","s":8.547,"e":8.802},{"w":"earns","s":8.872,"e":9.081},{"w":"nothing","s":9.174,"e":9.51},{"w":"unless","s":9.58,"e":9.835},{"w":"you","s":9.87,"e":9.94},{"w":"pay","s":9.998,"e":10.126},{"w":"five","s":10.195,"e":10.404},{"w":"dollars","s":10.427,"e":10.694},{"w":"a","s":10.729,"e":10.753},{"w":"month","s":10.799,"e":10.962},{"w":"for","s":11.008,"e":11.101},{"w":"Gold.","s":11.159,"e":11.53},{"w":"Acorns.","s":11.938,"e":12.461},{"w":"F","s":12.519,"e":12.658},{"w":"tier.","s":12.716,"e":13.006},{"w":"Four","s":13.076,"e":13.273},{"w":"dollars","s":13.32,"e":13.552},{"w":"a","s":13.587,"e":13.61},{"w":"month","s":13.645,"e":13.819},{"w":"sounds","s":13.854,"e":14.086},{"w":"tiny.","s":14.132,"e":14.446},{"w":"But","s":14.469,"e":14.585},{"w":"if","s":14.608,"e":14.666},{"w":"you've","s":14.69,"e":14.841},{"w":"only","s":14.875,"e":15.003},{"w":"got","s":15.05,"e":15.177},{"w":"five","s":15.224,"e":15.398},{"w":"hundred","s":15.421,"e":15.618},{"w":"dollars","s":15.642,"e":15.909},{"w":"in","s":15.944,"e":15.99},{"w":"there,","s":16.025,"e":16.222},{"w":"that's","s":16.257,"e":16.443},{"w":"almost","s":16.466,"e":16.687},{"w":"ten","s":16.733,"e":16.872},{"w":"percent","s":16.919,"e":17.197},{"w":"a","s":17.232,"e":17.255},{"w":"year.","s":17.314,"e":17.581},{"w":"In","s":17.604,"e":17.743},{"w":"fees.","s":17.813,"e":18.138},{"w":"Vanguard.","s":18.557,"e":19.068},{"w":"B","s":19.092,"e":19.173},{"w":"tier.","s":19.289,"e":19.544},{"w":"Legendary","s":19.579,"e":20.02},{"w":"index","s":20.078,"e":20.357},{"w":"funds.","s":20.403,"e":20.705},{"w":"But","s":20.729,"e":20.845},{"w":"you","s":20.868,"e":20.938},{"w":"can","s":20.972,"e":21.065},{"w":"only","s":21.1,"e":21.239},{"w":"buy","s":21.286,"e":21.402},{"w":"slices","s":21.448,"e":21.808},{"w":"of","s":21.855,"e":21.901},{"w":"Vanguard's","s":21.959,"e":22.423},{"w":"own","s":22.481,"e":22.667},{"w":"ETFs,","s":22.714,"e":23.166},{"w":"and","s":23.201,"e":23.306},{"w":"it's","s":23.352,"e":23.468},{"w":"twenty-five","s":23.515,"e":23.968},{"w":"bucks","s":24.002,"e":24.211},{"w":"a","s":24.246,"e":24.269},{"w":"year","s":24.339,"e":24.513},{"w":"unless","s":24.595,"e":24.827},{"w":"you","s":24.862,"e":24.931},{"w":"go","s":24.989,"e":25.082},{"w":"paperless.","s":25.14,"e":25.721},{"w":"Cash","s":26.106,"e":26.419},{"w":"App.","s":26.489,"e":26.732},{"w":"D","s":26.767,"e":26.907},{"w":"tier.","s":26.999,"e":27.243},{"w":"You","s":27.278,"e":27.383},{"w":"can","s":27.429,"e":27.522},{"w":"start","s":27.557,"e":27.731},{"w":"with","s":27.754,"e":27.87},{"w":"one","s":27.928,"e":28.102},{"w":"dollar,","s":28.137,"e":28.509},{"w":"which","s":28.532,"e":28.706},{"w":"is","s":28.741,"e":28.799},{"w":"great.","s":28.845,"e":29.136},{"w":"But","s":29.159,"e":29.287},{"w":"there's","s":29.31,"e":29.507},{"w":"no","s":29.542,"e":29.623},{"w":"Roth","s":29.705,"e":29.937},{"w":"IRA,","s":30.006,"e":30.378},{"w":"so","s":30.413,"e":30.494},{"w":"you'll","s":30.541,"e":30.715},{"w":"outgrow","s":30.75,"e":31.063},{"w":"it","s":31.121,"e":31.179},{"w":"fast.","s":31.237,"e":31.632},{"w":"SoFi.","s":32.017,"e":32.528},{"w":"C","s":32.551,"e":32.713},{"w":"tier.","s":32.829,"e":33.073},{"w":"They'll","s":33.096,"e":33.294},{"w":"match","s":33.329,"e":33.503},{"w":"one","s":33.572,"e":33.724},{"w":"percent","s":33.759,"e":34.037},{"w":"of","s":34.072,"e":34.119},{"w":"what","s":34.153,"e":34.258},{"w":"you","s":34.304,"e":34.386},{"w":"put","s":34.444,"e":34.583},{"w":"in","s":34.629,"e":34.687},{"w":"an","s":34.734,"e":34.792},{"w":"IRA.","s":34.862,"e":35.303},{"w":"But","s":35.326,"e":35.465},{"w":"don't","s":35.523,"e":35.721},{"w":"log","s":35.756,"e":35.941},{"w":"in","s":35.988,"e":36.057},{"w":"for","s":36.104,"e":36.208},{"w":"six","s":36.255,"e":36.429},{"w":"months,","s":36.499,"e":36.731},{"w":"and","s":36.754,"e":36.847},{"w":"that's","s":36.893,"e":37.079},{"w":"a","s":37.114,"e":37.137},{"w":"twenty-five","s":37.184,"e":37.59},{"w":"dollar","s":37.613,"e":37.845},{"w":"fee.","s":37.903,"e":38.17},{"w":"Schwab.","s":38.567,"e":39.031},{"w":"A","s":39.078,"e":39.147},{"w":"tier.","s":39.229,"e":39.542},{"w":"One","s":39.577,"e":39.786},{"w":"dollar","s":39.809,"e":40.053},{"w":"now","s":40.111,"e":40.216},{"w":"buys","s":40.285,"e":40.471},{"w":"a","s":40.506,"e":40.541},{"w":"slice","s":40.575,"e":40.842},{"w":"of","s":40.866,"e":40.924},{"w":"most","s":40.993,"e":41.202},{"w":"U.S.","s":41.272,"e":41.597},{"w":"stocks","s":41.62,"e":41.98},{"w":"and","s":42.038,"e":42.247},{"w":"ETFs.","s":42.363,"e":42.967},{"w":"The","s":42.99,"e":43.095},{"w":"catch?","s":43.13,"e":43.466},{"w":"Your","s":43.501,"e":43.652},{"w":"idle","s":43.71,"e":43.896},{"w":"cash","s":43.919,"e":44.175},{"w":"earns","s":44.221,"e":44.43},{"w":"zero","s":44.546,"e":44.929},{"w":"point","s":44.999,"e":45.219},{"w":"zero","s":45.266,"e":45.51},{"w":"one","s":45.579,"e":45.719},{"w":"percent.","s":45.753,"e":46.148},{"w":"Fidelity.","s":46.521,"e":47.067},{"w":"S","s":47.09,"e":47.23},{"w":"tier.","s":47.299,"e":47.578},{"w":"No","s":47.613,"e":47.752},{"w":"minimum,","s":47.822,"e":48.17},{"w":"one","s":48.216,"e":48.402},{"w":"dollar","s":48.437,"e":48.669},{"w":"slices,","s":48.704,"e":49.134},{"w":"Roth","s":49.203,"e":49.482},{"w":"IRA,","s":49.552,"e":50.004},{"w":"and","s":50.028,"e":50.167},{"w":"your","s":50.213,"e":50.33},{"w":"idle","s":50.399,"e":50.655},{"w":"cash","s":50.689,"e":50.956},{"w":"earns","s":51.014,"e":51.212},{"w":"around","s":51.235,"e":51.432},{"w":"three","s":51.49,"e":51.699},{"w":"point","s":51.746,"e":51.943},{"w":"eight","s":51.99,"e":52.141},{"w":"percent","s":52.175,"e":52.489},{"w":"automatically.","s":52.535,"e":53.186},{"w":"No","s":53.232,"e":53.36},{"w":"subscription.","s":53.418,"e":53.987},{"w":"Which","s":54.36,"e":54.557},{"w":"one","s":54.604,"e":54.708},{"w":"would","s":54.731,"e":54.871},{"w":"you","s":54.906,"e":54.975},{"w":"move?","s":55.033,"e":55.289},{"w":"Tell","s":55.312,"e":55.474},{"w":"me","s":55.509,"e":55.567},{"w":"in","s":55.602,"e":55.649},{"w":"the","s":55.683,"e":55.753},{"w":"comments.","s":55.788,"e":56.392}],"segments":[{"kind":"intro","i":-1,"s":0.0,"e":4.656},{"kind":"item","i":0,"s":5.168,"e":11.53},{"kind":"item","i":1,"s":11.938,"e":18.138},{"kind":"item","i":2,"s":18.557,"e":25.721},{"kind":"item","i":3,"s":26.106,"e":31.632},{"kind":"item","i":4,"s":32.017,"e":38.17},{"kind":"item","i":5,"s":38.567,"e":46.148},{"kind":"item","i":6,"s":46.521,"e":53.987},{"kind":"outro","i":-1,"s":54.36,"e":56.392}],"lands":[5.818,12.519,19.092,26.767,32.551,39.078,47.09],"voice":"tts"}};
+const S = D.spec, TL = D.tl;
+const $ = id => document.getElementById(id);
+const TIERS = ['S','A','B','C','D','F'];
+const ROWH = 150;
+const clamp = v => Math.max(0, Math.min(1, v));
+const seg = (t,a,b) => clamp((t-a)/(b-a));
+const eOut = p => 1-Math.pow(1-p,3);
+const eInOut = p => p<.5 ? 4*p*p*p : 1-Math.pow(-2*p+2,3)/2;
+const eBack = p => { const c=1.7; return 1+(c+1)*Math.pow(p-1,3)+c*Math.pow(p-1,2); };
+const esc = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+
+const items = S.items.map((it,i) => {
+  const sg = TL.segments.find(s => s.kind==='item' && s.i===i);
+  return {...it, i, tier: it.tier.toUpperCase(), s: sg.s, e: sg.e, land: TL.lands[i]};
+});
+const outro = TL.segments.find(s => s.kind==='outro');
+const lastLand = Math.max(...items.map(it=>it.land));
+const T = {end: Math.max(TL.duration, (outro?outro.e:lastLand)) + 1.8, outro: outro ? outro.s : lastLand + 2};
+
+// ---------- static markup ----------
+$('pill').innerHTML = esc(S.title) + ' <span class="tl">· TIER LIST</span>';
+$('hookt').innerHTML = S.hook || 'Where does <b>yours</b> rank?';
+$('ctat').textContent = S.cta || 'Which one would you move?';
+$('foot').textContent = S.footer || '';
+let bh = '';
+TIERS.forEach((t,r) => {
+  bh += `<div class="row" style="top:${r*ROWH}px"><div class="flash" id="fl${t}" style="background:var(--${t})"></div><div class="lab" style="background:var(--${t})">${t}</div>${t==='S'?'<div class="mystery" id="mys">?</div>':''}</div>`;
+});
+items.forEach(it => { bh += `<div class="chip" id="c${it.i}"><span class="emo">${it.icon||''}</span>${esc(it.short||it.name)}</div>`; });
+$('board').innerHTML = bh;
+items.forEach(it => {
+  const el = document.createElement('div'); el.className='item'; el.id='it'+it.i;
+  el.innerHTML = `<div class="ic emo">${it.icon||''}</div><div class="nm">${esc(it.name)}</div>${it.stat?`<div class="st" id="st${it.i}">${esc(it.stat)}</div>`:''}${it.sub?`<div class="sb" id="sb${it.i}">${esc(it.sub)}</div>`:''}`;
+  $('spot').insertBefore(el, $('stamp'));
+});
+
+// ---------- captions: 1–3 word chunks, break on punctuation or pauses ----------
+const W = TL.words.map(w => ({...w}));
+const chunks = []; let cur = [];
+W.forEach((w,k) => {
+  cur.push(w);
+  const nx = W[k+1];
+  const brk = !nx || /[.,!?;:]$/.test(w.w) || cur.length >= 3 || (nx.s - w.e) > 0.3 || /^[SABCDF]$/i.test(nx.w) && /tier/i.test((W[k+2]||{}).w||'');
+  if (brk) { chunks.push(cur); cur = []; }
+});
+chunks.forEach((c,k) => { c.s = c[0].s; c.e = Math.min(c[c.length-1].e + 0.35, (chunks[k+1]||[{s:1e9}])[0].s); });
+const clean = w => w.replace(/[.,!?;:"]+$/,'').replace(/^"/,'');
+let lastChunk = -1;
+function caption(t){
+  let k = -1;
+  for (let j=0;j<chunks.length;j++){ if (t >= chunks[j].s - 0.05) k = j; else break; }
+  const box = $('cap');
+  if (k < 0 || t > chunks[k].e + 0.6) { box.innerHTML=''; lastChunk=-1; return; }
+  const c = chunks[k];
+  if (k !== lastChunk) {
+    box.innerHTML = c.map((w,j) => {
+      const tierW = /^[SABCDF]$/i.test(clean(w.w)) && /tier/i.test((c[j+1]||{}).w||'');
+      return `<span class="${tierW?'tier':''}" ${tierW?`style="background:var(--${clean(w.w).toUpperCase()})"`:''}>${esc(clean(w.w))}</span>`;
+    }).join('');
+    lastChunk = k;
+    // shrink long chunks to fit
+    let fs = 68; box.style.fontSize = fs+'px';
+    while (box.scrollWidth > 1000 && fs > 36) { fs -= 4; box.style.fontSize = fs+'px'; }
+  }
+  const p = seg(t, c.s-0.05, c.s+0.12);
+  box.style.transform = `scale(${0.86+0.14*eBack(p)})`;
+  [...box.children].forEach((el,j) => el.classList.toggle('on', !el.classList.contains('tier') && t >= c[j].s - 0.02 && t < c[j].e + 0.05));
+}
+
+// ---------- chip slots (set after fonts load, widths needed) ----------
+const slots = {};
+function layoutSlots(){
+  const rowFill = {}; TIERS.forEach(t => rowFill[t] = []);
+  [...items].sort((a,b)=>a.land-b.land).forEach(it => rowFill[it.tier].push(it));
+  TIERS.forEach((t,r) => {
+    const list = rowFill[t]; if (!list.length) return;
+    const el = list.map(it => $('c'+it.i));
+    const avail = 1000 - 150 - 26 - 14;
+    let w = el.map(e => e.offsetWidth), gap = 14;
+    let total = w.reduce((a,b)=>a+b,0) + gap*(w.length-1);
+    const sc = total > avail ? avail/total : 1;
+    let x = 150 + 20;
+    list.forEach((it,k) => { slots[it.i] = {x: x + w[k]*(1-sc)/2*0, y: r*ROWH + (ROWH-112)/2, sc, w: w[k]}; x += (w[k]+gap)*sc; });
+  });
+}
+
+function render(t){
+  // header
+  // frame 0 must already read: title, hook card and board are on screen, they just settle in
+  $('brand').style.opacity = 1;
+  const tp = seg(t,0,.35); $('pill').style.transform = `scale(${0.9+0.1*eBack(tp)})`;
+  const bp = seg(t,0,.5); $('board').style.transform = `translateY(${(1-eOut(bp))*24}px)`;
+  const sp = seg(t,0,.4); $('spot').style.transform = `scale(${0.94+0.06*eOut(sp)})`; $('spot').style.opacity = 1;
+  $('foot').style.opacity = seg(t,1,1.6)*0.9;
+
+  // hook card before the first item
+  const first = items.length ? Math.min(...items.map(i=>i.s)) : 1e9;
+  const hk = $('hook');
+  hk.style.opacity = t < first ? 1 : clamp(1-seg(t,first-0.1,first+0.15));
+  hk.querySelector('.q').style.transform = `rotate(${Math.sin(t*3)*6}deg) scale(${1+0.04*Math.sin(t*5)})`;
+
+  // current item card
+  let active = null;
+  items.forEach(it => {
+    const el = $('it'+it.i);
+    const next = items.find(o => o.s > it.s);
+    const endT = next ? next.s : T.outro;
+    const vis = t >= it.s - 0.12 && t < endT;
+    if (!vis) { el.style.opacity = 0; return; }
+    active = it;
+    const inP = seg(t, it.s-0.12, it.s+0.28), outP = seg(t, endT-0.22, endT);
+    el.style.opacity = clamp(inP*1.6) * (1-outP);
+    el.style.transform = `translateX(${(1-eOut(inP))*120 - eOut(outP)*120}px)`;
+    const ic = el.querySelector('.ic');
+    // icon flies out of the card on the land beat
+    const fly = seg(t, it.land, it.land+0.42);
+    ic.style.transform = `scale(${fly>0 ? 1-0.25*eOut(fly) : 0.6+0.4*eBack(inP)})`;
+    ic.style.opacity = fly>0 ? 0.35 + 0.65*(1-fly) : 1;
+    const st = $('st'+it.i), sb = $('sb'+it.i);
+    const sP = seg(t, it.land+0.35, it.land+0.7);
+    if (st) { st.style.opacity = sP; st.style.transform = `scale(${sP?0.7+0.3*eBack(sP):0.7})`; st.style.background = `var(--${it.tier==='S'?'S':'ink'})`; st.style.color = it.tier==='S' ? 'var(--ink)' : '#fff'; }
+    if (sb) { const p2 = seg(t, it.land+0.6, it.land+1.0); sb.style.opacity = p2; sb.style.transform = `translateY(${(1-eOut(p2))*16}px)`; }
+  });
+
+  // tier stamp on the card
+  const stamp = $('stamp');
+  if (active && t >= active.land) {
+    const p = seg(t, active.land, active.land+0.3);
+    const next = items.find(o => o.s > active.s); const endT = next ? next.s : T.outro;
+    stamp.style.opacity = (1 - seg(t, endT-0.22, endT));
+    stamp.style.background = `var(--${active.tier})`;
+    stamp.textContent = active.tier;
+    stamp.style.transform = `scale(${2.2 - 1.2*eOut(p)}) rotate(${(1-eOut(p))*-18 + 6}deg)`;
+  } else stamp.style.opacity = 0;
+
+  // chips fly from the card into their row
+  items.forEach(it => {
+    const c = $('c'+it.i), sl = slots[it.i]; if (!sl) return;
+    const p = seg(t, it.land, it.land+0.45);
+    if (p <= 0) { c.style.opacity = 0; return; }
+    c.style.opacity = 1;
+    // start: centre of spotlight card in board coordinates (card centre y≈660 page → board top 1082)
+    const sx = 500 - sl.w/2, sy = 480 - 870;
+    const e = eInOut(p);
+    const x = sx + (sl.x - sx)*e, y = sy + (sl.y - sy)*e - Math.sin(Math.PI*e)*120;
+    const settle = seg(t, it.land+0.45, it.land+0.7);
+    const sq = settle>0 && settle<1 ? 1 + 0.08*Math.sin(Math.PI*settle) : 1;
+    const sc = (1.3 + (sl.sc - 1.3)*e) * sq;
+    c.style.left = '0px'; c.style.top = '0px';
+    c.style.transformOrigin = 'left top';
+    c.style.transform = `translate(${x}px,${y}px) scale(${sc})`;
+    c.style.zIndex = p<1 ? 5 : 2;
+  });
+  // row flash on landing
+  TIERS.forEach(tr => {
+    let f = 0;
+    items.filter(it=>it.tier===tr).forEach(it => { const p = seg(t, it.land+0.42, it.land+0.9); if (p>0 && p<1) f = Math.max(f, (1-p)*0.55); });
+    $('fl'+tr).style.opacity = f;
+  });
+  // S row mystery stays until the S item lands
+  const sItem = items.find(it=>it.tier==='S');
+  const mys = $('mys');
+  if (mys) { const gone = sItem ? seg(t, sItem.land+0.2, sItem.land+0.45) : 1;
+    mys.style.opacity = (t>1 ? 1 : seg(t,.6,1)) * (1-gone);
+    mys.style.transform = `scale(${1+0.06*Math.sin(t*4)})`; }
+
+  // outro CTA
+  const cp = seg(t, T.outro-0.1, T.outro+0.35);
+  $('cta').style.opacity = cp; $('cta').style.transform = `scale(${cp?0.85+0.15*eBack(cp):0.85})`;
+  if (cp>0) $('spot').style.opacity = 1-cp;
+  const bb = seg(t, T.outro, T.outro+0.5);
+  if (bb>0 && bb<1) $('board').style.transform = `translateY(0) scale(${1+0.025*Math.sin(Math.PI*bb)})`;
+
+  caption(t);
+}
+window.render = render; window.T = T;
+
+function fit(){ const s=Math.min(1, innerWidth/1080); $('stage').style.transform=`scale(${s})`; document.body.style.height=(1920*s)+'px'; }
+fit(); addEventListener('resize', fit);
+const q = new URLSearchParams(location.search);
+document.fonts.ready.then(() => {
+  // fit long item names inside the card
+  items.forEach(it => { const n = $('it'+it.i).querySelector('.nm'); let fs=96; n.style.fontSize=fs+'px'; while(n.scrollWidth>780 && fs>48){fs-=4;n.style.fontSize=fs+'px';} });
+  let fs = 64; const pill=$('pill'); while (pill.offsetHeight > 170 && fs > 40) { fs -= 2; pill.style.fontSize = fs+'px'; }
+  items.forEach(it => { $('c'+it.i).style.opacity = 0; });
+  layoutSlots();
+  window.ready = true;
+  if (q.has('static')) render(T.end);
+  else if (q.has('frames')) render(0);
+  else if (q.has('t')) render(+q.get('t'));
+  else { let t0=null; requestAnimationFrame(function tick(ts){ t0??=ts; const t=(ts-t0)/1000; render(t); if(t<T.end) requestAnimationFrame(tick); }); }
+});
+</script>
+</body>
+</html>
