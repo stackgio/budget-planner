@@ -1,0 +1,188 @@
+{
+ "cache_key": "05f33ec1028f5394b324",
+ "voice_id": "xwJCF4OpyrvnHPQlIyZD",
+ "model_id": "eleven_multilingual_v2",
+ "text": "More than half of Americans feel overwhelmed by money. If that's you, you're not alone. Don't try to fix everything in 2027. Pick one goal and take one step. Comment your goal and follow for more.",
+ "words": [
+  {
+   "text": "More",
+   "start": 0.046,
+   "end": 0.186
+  },
+  {
+   "text": "than",
+   "start": 0.221,
+   "end": 0.337
+  },
+  {
+   "text": "half",
+   "start": 0.395,
+   "end": 0.58
+  },
+  {
+   "text": "of",
+   "start": 0.627,
+   "end": 0.673
+  },
+  {
+   "text": "Americans",
+   "start": 0.731,
+   "end": 1.207
+  },
+  {
+   "text": "feel",
+   "start": 1.265,
+   "end": 1.451
+  },
+  {
+   "text": "overwhelmed",
+   "start": 1.521,
+   "end": 2.113
+  },
+  {
+   "text": "by",
+   "start": 2.171,
+   "end": 2.276
+  },
+  {
+   "text": "money.",
+   "start": 2.345,
+   "end": 2.74
+  },
+  {
+   "text": "If",
+   "start": 2.984,
+   "end": 3.1
+  },
+  {
+   "text": "that's",
+   "start": 3.146,
+   "end": 3.355
+  },
+  {
+   "text": "you,",
+   "start": 3.402,
+   "end": 3.715
+  },
+  {
+   "text": "you're",
+   "start": 3.785,
+   "end": 3.947
+  },
+  {
+   "text": "not",
+   "start": 3.971,
+   "end": 4.063
+  },
+  {
+   "text": "alone.",
+   "start": 4.11,
+   "end": 4.54
+  },
+  {
+   "text": "Don't",
+   "start": 4.783,
+   "end": 4.992
+  },
+  {
+   "text": "try",
+   "start": 5.016,
+   "end": 5.155
+  },
+  {
+   "text": "to",
+   "start": 5.201,
+   "end": 5.248
+  },
+  {
+   "text": "fix",
+   "start": 5.306,
+   "end": 5.48
+  },
+  {
+   "text": "everything",
+   "start": 5.561,
+   "end": 5.944
+  },
+  {
+   "text": "in",
+   "start": 5.979,
+   "end": 6.026
+  },
+  {
+   "text": "2027.",
+   "start": 6.084,
+   "end": 7.001
+  },
+  {
+   "text": "Pick",
+   "start": 7.07,
+   "end": 7.291
+  },
+  {
+   "text": "one",
+   "start": 7.407,
+   "end": 7.628
+  },
+  {
+   "text": "goal",
+   "start": 7.674,
+   "end": 7.941
+  },
+  {
+   "text": "and",
+   "start": 8.011,
+   "end": 8.127
+  },
+  {
+   "text": "take",
+   "start": 8.185,
+   "end": 8.394
+  },
+  {
+   "text": "one",
+   "start": 8.452,
+   "end": 8.649
+  },
+  {
+   "text": "step.",
+   "start": 8.684,
+   "end": 9.102
+  },
+  {
+   "text": "Comment",
+   "start": 9.311,
+   "end": 9.636
+  },
+  {
+   "text": "your",
+   "start": 9.671,
+   "end": 9.776
+  },
+  {
+   "text": "goal",
+   "start": 9.822,
+   "end": 10.043
+  },
+  {
+   "text": "and",
+   "start": 10.124,
+   "end": 10.228
+  },
+  {
+   "text": "follow",
+   "start": 10.31,
+   "end": 10.588
+  },
+  {
+   "text": "for",
+   "start": 10.646,
+   "end": 10.751
+  },
+  {
+   "text": "more.",
+   "start": 10.809,
+   "end": 11.157
+  }
+ ]
+}

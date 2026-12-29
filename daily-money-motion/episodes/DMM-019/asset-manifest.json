@@ -1,0 +1,41 @@
+{
+ "episode": "DMM-019",
+ "assets": [
+  {
+   "asset": "video/public/daily/voice/DMM-019/voice.mp3",
+   "type": "narration",
+   "source": "ElevenLabs TTS (eleven_multilingual_v2), the creator's own saved voice 'Stack voice ' (xwJCF4OpyrvnHPQlIyZD), generated 2026-12-29; cache key 05f33ec1028f5394b324. No voice was created or cloned.",
+   "license": "Governed by the creator's ElevenLabs plan. CONFIRM the plan allows commercial use before posting.",
+   "verified": false
+  },
+  {
+   "asset": "video/public/daily/audio/dmm019-sfx-v01.wav",
+   "type": "sfx only (no music)",
+   "source": "Synthesized by video/scripts/daily/make_dmm019_sfx.py from the episode timing",
+   "license": "Original work owned by Stack With Gio",
+   "verified": true
+  },
+  {
+   "asset": "@fontsource/inter",
+   "type": "font",
+   "license": "SIL Open Font License 1.1",
+   "verified": true
+  },
+  {
+   "asset": "Thread knot, worry tags, goal line, captions",
+   "type": "vector/motion",
+   "source": "Drawn in code (video/src/daily/episodes/dmm019/Episode.tsx)",
+   "license": "Original",
+   "verified": true
+  },
+  {
+   "asset": "Statistic: 53% feel overwhelmed by their personal finances",
+   "type": "data",
+   "source": "Fidelity 18th annual Financial Resolutions study press release, 30 Nov 2026 (newsroom.fidelity.com)",
+   "license": "Fact cited on screen",
+   "verified": true
+  }
+ ],
+ "music": "none (creator adds music per platform)",
+ "third_party_footage": "none"
+}

@@ -740,6 +740,39 @@
       "final_render": "video/renders/daily/DMM-018/DMM-018_v02.mp4",
       "clarity_score": 9.5,
       "qc_score": 9.04
+    },
+    {
+      "id": "DMM-019",
+      "date": "2026-12-29",
+      "composition": "DMM019",
+      "pillar": "meaningful-messages",
+      "topic": "Money overwhelm: 53% feel it; for 2027 pick one goal, one step",
+      "status": "READY_FOR_REVIEW",
+      "history": [
+        {
+          "at": "2026-12-29T09:49:40.685Z",
+          "status": "RESEARCHING"
+        },
+        {
+          "at": "2026-12-29T09:59:20.637Z",
+          "status": "READY_FOR_REVIEW",
+          "note": "auto-QC 0 FAIL (0 WARN), score 9.04, clarity 9"
+        }
+      ],
+      "published": [],
+      "hook": "OVERWHELMED? 53% ARE TOO",
+      "metaphor": "a tangled knot of coloured threads labelled MONEY WORRIES (bills, prices, debt, rent, surprises, savings); one green thread pulls free, straightens into a line and ends at a ONE GOAL tag with a STEP 1 check",
+      "layout": "central-thread-knot-with-worry-tags-one-thread-pulls-straight-to-goal",
+      "visual_tags": [
+        "thread-knot",
+        "worry-tags",
+        "untangle",
+        "straight-line-goal",
+        "step-check"
+      ],
+      "final_render": "video/renders/daily/DMM-019/DMM-019_v02.mp4",
+      "clarity_score": 9,
+      "qc_score": 9.04
     }
   ]
 }

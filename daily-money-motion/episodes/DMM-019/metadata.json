@@ -1,0 +1,40 @@
+{
+  "episode": "DMM-019",
+  "date": "2026-12-29",
+  "composition": "DMM019",
+  "pillar": "meaningful-messages",
+  "engine": "B-narrated",
+  "reference_ids": [],
+  "hook": "OVERWHELMED? 53% ARE TOO",
+  "hook_pattern": "a feeling the viewer may share + a big survey percentage on frame 0 (reassurance, not fear)",
+  "layout": "central-thread-knot-with-worry-tags-one-thread-pulls-straight-to-goal",
+  "metaphor": "a tangled knot of coloured threads labelled MONEY WORRIES (bills, prices, debt, rent, surprises, savings); one green thread pulls free, straightens into a line and ends at a ONE GOAL tag with a STEP 1 check",
+  "final_render": "video/renders/daily/DMM-019/DMM-019_v02.mp4",
+  "cover": "daily-money-motion/episodes/DMM-019/cover.png",
+  "narration": {
+    "voice_name": "Stack voice ",
+    "voice_id": "xwJCF4OpyrvnHPQlIyZD",
+    "model_id": "eleven_multilingual_v2",
+    "cache_key": "05f33ec1028f5394b324",
+    "file": "video/public/daily/voice/DMM-019/voice.mp3",
+    "duration_sec": 11.16,
+    "offset_sec": 0.2,
+    "script": "More than half of Americans feel overwhelmed by money. If that's you, you're not alone. Don't try to fix everything in 2027. Pick one goal and take one step. Comment your goal and follow for more."
+  },
+  "cta": {
+    "spoken": "Comment your goal and follow for more.",
+    "on_screen": "FOLLOW STACK WITH GIO \u00b7 COMMENT YOUR ONE GOAL FOR 2027"
+  },
+  "sources": [
+    "Fidelity Investments press release, 30 Nov 2026, \"Fidelity's 18th Annual Financial Resolutions Study: Americans Enter 2027 with Bigger Goals, Greater Confidence, and a Plan for What Matters Most\": 53% feel overwhelmed by their personal finances; 63% considering a financial resolution. National online CARAVAN survey of 3,009 U.S. adults by Big Village, 8-15 Oct 2026, max margin of error +/-1.8%. https://newsroom.fidelity.com/pressreleases/fidelity-s-18th-annual-financial-resolutions-study--americans-enter-2027-with-bigger-goals--greater-/s/1456e0cb-535b-4acb-bebf-fc4604003115"
+  ],
+  "disclosures": [
+    "Source footnote 0-15 s",
+    "No dollar figures; no outcome promised",
+    "Not advice"
+  ],
+  "audio": "voice + subtle SFX, no music (creator adds music per platform)",
+  "sfx_track": "public/daily/audio/dmm019-sfx-v01.wav",
+  "publishing": "OFF",
+  "cover_frame": 420
+}
