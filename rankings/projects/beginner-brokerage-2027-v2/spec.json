@@ -1,0 +1,143 @@
+{
+ "title": "Ranking beginner brokerage accounts for 2027",
+ "voice": {
+  "id": "xwJCF4OpyrvnHPQlIyZD",
+  "model": "eleven_multilingual_v2",
+  "speed": 1.05
+ },
+ "intro": "Ranking beginner brokerage accounts for 2027, and yeah, the app I actually use isn't even number one.",
+ "hook": "Where does <b>yours</b> rank?",
+ "items": [
+  {
+   "name": "Acorns",
+   "short": "Acorns",
+   "icon": "🌰",
+   "tier": "F",
+   "stat": "$48 a year",
+   "sub": "Cheapest plan: $4/mo · 9.6% of $500",
+   "say": "First up, Acorns, F tier. Four bucks a month sounds harmless until you only have 500 dollars invested. That's almost 10% a year eaten alive by fees. Hard pass.",
+   "logo": "logos/acorns.svg",
+   "mark": true
+  },
+  {
+   "name": "Cash App",
+   "short": "Cash App",
+   "icon": "💸",
+   "tier": "D",
+   "stat": "No Roth IRA",
+   "sub": "Individual taxable accounts only",
+   "say": "Cash App, D tier. Starting with 1 dollar is cool. Outgrowing it in six months because there's no Roth IRA? Not cool.",
+   "logo": "logos/cashapp.svg",
+   "mark": true
+  },
+  {
+   "name": "SoFi Invest",
+   "short": "SoFi",
+   "icon": "🎓",
+   "tier": "C",
+   "stat": "1% IRA match",
+   "sub": "But $25 fee per 6 months without a login",
+   "say": "SoFi, C tier. That 1% IRA match is nice. Just don't forget to log in for six months, or they hit you with a 25 dollar inactivity fee.",
+   "logo": "logos/sofi.svg",
+   "cardH": 124,
+   "chipH": 64
+  },
+  {
+   "name": "Robinhood",
+   "short": "Robinhood",
+   "icon": "📱",
+   "tier": "B",
+   "stat": "0% on idle cash",
+   "sub": "Regular account, without Gold ($5/mo)",
+   "say": "Robinhood. Look, I use it, so I'm giving it B tier. Fight me in the comments. The interface is unbeatable. Just know your uninvested cash earns nothing unless you pay 5 dollars a month for Gold.",
+   "logo": "logos/robinhood.svg",
+   "cardH": 94,
+   "chipH": 50
+  },
+  {
+   "name": "Vanguard",
+   "short": "Vanguard",
+   "icon": "⛵",
+   "tier": "B",
+   "stat": "$25 a year",
+   "sub": "Account fee · waived if you go paperless",
+   "say": "Vanguard, B tier. Legendary index funds, zero hype. Two catches: you can only buy slices of their ETFs, and you'll get slapped with a 25 dollar annual fee unless you go paperless.",
+   "logo": "logos/vanguard.svg",
+   "cardH": 106,
+   "chipH": 64
+  },
+  {
+   "name": "Schwab",
+   "short": "Schwab",
+   "icon": "🏛️",
+   "tier": "A",
+   "stat": "Start with $1",
+   "sub": "But idle cash earns just 0.01%",
+   "say": "Charles Schwab, A tier. One dollar buys you a slice of most US stocks and ETFs. The catch? Your idle cash earns basically nothing, 0.01%.",
+   "logo": "logos/schwab.svg",
+   "mark": true
+  },
+  {
+   "name": "Fidelity",
+   "short": "Fidelity",
+   "icon": "🧭",
+   "tier": "S",
+   "stat": "3.79% on idle cash",
+   "sub": "$1 slices · $0 minimum · 7-day yield, Dec 23",
+   "say": "And the undisputed king, Fidelity, S tier. No minimums, 1 dollar slices, Roth IRA, and your uninvested cash automatically earns around 3.8%, no subscription required.",
+   "logo": "logos/fidelity.svg",
+   "tease": true,
+   "cardH": 136,
+   "chipH": 74
+  }
+ ],
+ "outro": "Which app are you defending, or which one did I get wrong? Let me know.",
+ "cta": "Which one did I get wrong?",
+ "footer": "Fees and yields as of Dec 2026, from each broker's own site. Yields change. Tiers are my opinion. Not financial advice.",
+ "facts": [
+  {
+   "claim": "Robinhood: self-directed individual accounts need the High-Yield Cash Program (Gold, $5/mo) to earn interest; 3.75% APY with Gold as of Dec 10, 2026",
+   "source": "robinhood.com/us/en/support/articles/what-does-it-mean-to-earn-more-interest and /cash-program-interest-rate"
+  },
+  {
+   "claim": "Acorns' cheapest plan is $4/mo",
+   "source": "acorns.com/pricing (live, Dec 29, 2026)"
+  },
+  {
+   "claim": "$4 x 12 = $48; $48 / $500 = 9.6%",
+   "source": "computed"
+  },
+  {
+   "claim": "Vanguard $25 annual account fee, avoided with electronic delivery; Vanguard ETFs from $1, other investments at market price",
+   "source": "personal.vanguard.com brokerage account page; vanguard.com/pdf/v414.pdf"
+  },
+  {
+   "claim": "Cash App Investing: individual brokerage accounts only, all other account types unsupported; start with $1",
+   "source": "cash.app/help/5003-opening-an-investing-account; cash.app/stocks"
+  },
+  {
+   "claim": "SoFi 1% IRA deposit match, ongoing (deposits must stay 5 years; 2% promo Nov 23, 2026 - Jan 11, 2027)",
+   "source": "support.sofi.com Invest promotions summary; sofi.com/iramatchterms"
+  },
+  {
+   "claim": "SoFi $25 inactivity fee per account for every 6 months without a login",
+   "source": "SoFi Invest fee schedule, updated 12/10/2026"
+  },
+  {
+   "claim": "Schwab fractional trading covers most U.S. stocks and ETFs, $1 minimum",
+   "source": "Schwab press release, Jun 2, 2026; schwab.com/fractional-shares"
+  },
+  {
+   "claim": "Schwab uninvested brokerage cash earns 0.01% APY",
+   "source": "schwab.com/cash-investments (live, Dec 29, 2026)"
+  },
+  {
+   "claim": "Fidelity: no minimum to open, fractional shares from $1, offers Roth IRA",
+   "source": "fidelity.com; fidelity.com/trading/account-fidelity"
+  },
+  {
+   "claim": "Fidelity puts uninvested cash of new retail brokerage accounts in SPAXX by default; 7-day yield 3.79% on Dec 23, 2026",
+   "source": "fidelity.com/go/manage-cash-rising-costs; fidelity.com/investing/cash-management"
+  }
+ ]
+}

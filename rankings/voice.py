@@ -159,7 +159,11 @@ def main():
     seg_out = []
     for kind, i, s0, s1 in offs:
         ws = [w for w in words if s0 <= w["c"] < s1]
-        seg_out.append({"kind": kind, "i": i, "s": ws[0]["s"], "e": ws[-1]["e"]})
+        seg = {"kind": kind, "i": i, "s": ws[0]["s"], "e": ws[-1]["e"]}
+        if kind == "item" and spec["items"][i].get("tease"):  # card shows "?" until the name is spoken
+            first = norm(spec["items"][i]["name"].split()[0])
+            seg["n"] = next((w["s"] for w in ws if norm(w["w"]) == first), seg["s"])
+        seg_out.append(seg)
     lands = []
     for kind, i, s0, s1 in offs:
         if kind != "item": continue

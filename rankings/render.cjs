@@ -24,15 +24,27 @@ const stills = arg('--stills');
   }
   const frames = Math.round(T.end * FPS);
   const silent = path.join(proj, 'ranking.silent.mp4');
-  const ff = spawn('ffmpeg', ['-y','-loglevel','error','-f','image2pipe','-framerate',String(FPS),'-c:v','png','-i','-',
-    '-c:v','libx264','-pix_fmt','yuv420p','-crf','18','-preset','medium','-movflags','+faststart', silent], {stdio:['pipe','inherit','inherit']});
-  for (let f = 0; f < frames; f++) {
-    await p.evaluate(t => window.render(t), f / FPS);
-    const buf = await stage.screenshot({type:'png'});
-    if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r));
-    if (f % 300 === 0) process.stdout.write(`frame ${f}/${frames}\n`);
-  }
-  ff.stdin.end(); await new Promise(r => ff.on('close', r));
+  // split the frames into chunks rendered side by side (one page + one encoder each), then join them losslessly
+  const JOBS = Math.max(1, Math.min(4, +(arg('--jobs') || require('os').cpus().length)));
+  const part = j => path.join(proj, `ranking.part${j}.mp4`);
+  await Promise.all([...Array(JOBS).keys()].map(async j => {
+    const from = Math.round(frames * j / JOBS), to = Math.round(frames * (j + 1) / JOBS);
+    const pg = j === 0 ? p : await b.newPage({viewport:{width:1080,height:1920}, deviceScaleFactor:1});
+    if (j) { await pg.goto(p.url()); await pg.waitForFunction(() => window.ready === true); await pg.waitForTimeout(800); }
+    const ff = spawn('ffmpeg', ['-y','-loglevel','error','-f','image2pipe','-framerate',String(FPS),'-c:v','png','-i','-',
+      '-c:v','libx264','-pix_fmt','yuv420p','-crf','18','-preset','medium', part(j)], {stdio:['pipe','inherit','inherit']});
+    const done = new Promise((res, rej) => ff.on('close', c => c ? rej(new Error('ffmpeg exit ' + c)) : res()));
+    for (let f = from; f < to; f++) {
+      await pg.evaluate(t => window.render(t), f / FPS);
+      const buf = await pg.locator('#stage').screenshot({type:'png'});
+      if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r));
+    }
+    ff.stdin.end(); await done; process.stdout.write(`chunk ${j + 1}/${JOBS} done\n`);
+  }));
+  const list = path.join(proj, 'ranking.parts.txt');
+  fs.writeFileSync(list, [...Array(JOBS).keys()].map(j => `file '${part(j)}'`).join('\n'));
+  execFileSync('ffmpeg', ['-y','-loglevel','error','-f','concat','-safe','0','-i',list,'-c','copy','-movflags','+faststart',silent], {stdio:'inherit'});
+  [...Array(JOBS).keys()].forEach(j => fs.unlinkSync(part(j))); fs.unlinkSync(list);
   await p.evaluate(t => window.render(t), T.end - 0.1); await stage.screenshot({path: path.join(proj, 'final.png')});
   await b.close();
 
