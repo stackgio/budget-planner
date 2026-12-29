@@ -1,0 +1,901 @@
+{
+ "engine": "elevenlabs:scribe_v1",
+ "text": "Stop guessing which stocks to buy in 2027. If I had to build a portfolio from zero, I'd only look at these four ETFs. First, VOO. One share buys you a piece of the 500 biggest US companies, including NVIDIA, Apple, and Microsoft. If the American economy wins, you win. Second, VGT. Think tech is taking over? This packs over 300 tech giants into a single click, giving you heavy exposure to AI, software, and semiconductors. Third, VXUS. Because the US isn't the only market that makes money. This owns over 8,500 companies outside America, covering Europe, Asia, and emerging markets. Fourth, SCHD. Want to get paid while you sleep? This holds around 100 cash-flowing US companies with a massive track record of paying dividends. Just don't make this mistake. A few of these own the exact same stocks, so you don't need all four. Pick the ones that fit your goal. Which one are you locking in first? Drop it in the comments, save this for 2027, and follow as I build my portfolio out in the open.",
+ "words": [
+  {
+   "text": "Stop",
+   "start": 0.14,
+   "end": 0.34
+  },
+  {
+   "text": "guessing",
+   "start": 0.42,
+   "end": 0.74
+  },
+  {
+   "text": "which",
+   "start": 0.86,
+   "end": 1.04
+  },
+  {
+   "text": "stocks",
+   "start": 1.1,
+   "end": 1.38
+  },
+  {
+   "text": "to",
+   "start": 1.4,
+   "end": 1.48
+  },
+  {
+   "text": "buy",
+   "start": 1.52,
+   "end": 1.74
+  },
+  {
+   "text": "in",
+   "start": 1.8,
+   "end": 1.88
+  },
+  {
+   "text": "2027.",
+   "start": 2.04,
+   "end": 2.74
+  },
+  {
+   "text": "If",
+   "start": 3.2,
+   "end": 3.26
+  },
+  {
+   "text": "I",
+   "start": 3.34,
+   "end": 3.38
+  },
+  {
+   "text": "had",
+   "start": 3.42,
+   "end": 3.5
+  },
+  {
+   "text": "to",
+   "start": 3.52,
+   "end": 3.6
+  },
+  {
+   "text": "build",
+   "start": 3.62,
+   "end": 3.76
+  },
+  {
+   "text": "a",
+   "start": 3.78,
+   "end": 3.84
+  },
+  {
+   "text": "portfolio",
+   "start": 3.88,
+   "end": 4.38
+  },
+  {
+   "text": "from",
+   "start": 4.46,
+   "end": 4.6
+  },
+  {
+   "text": "zero,",
+   "start": 4.7,
+   "end": 4.98
+  },
+  {
+   "text": "I'd",
+   "start": 5.3,
+   "end": 5.5
+  },
+  {
+   "text": "only",
+   "start": 5.58,
+   "end": 5.8
+  },
+  {
+   "text": "look",
+   "start": 5.86,
+   "end": 6.0
+  },
+  {
+   "text": "at",
+   "start": 6.02,
+   "end": 6.18
+  },
+  {
+   "text": "these",
+   "start": 6.24,
+   "end": 6.46
+  },
+  {
+   "text": "four",
+   "start": 6.58,
+   "end": 6.76
+  },
+  {
+   "text": "ETFs.",
+   "start": 6.86,
+   "end": 7.44
+  },
+  {
+   "text": "First,",
+   "start": 7.98,
+   "end": 8.32
+  },
+  {
+   "text": "VOO.",
+   "start": 8.78,
+   "end": 9.42
+  },
+  {
+   "text": "One",
+   "start": 9.98,
+   "end": 10.1
+  },
+  {
+   "text": "share",
+   "start": 10.18,
+   "end": 10.42
+  },
+  {
+   "text": "buys",
+   "start": 10.5,
+   "end": 10.7
+  },
+  {
+   "text": "you",
+   "start": 10.72,
+   "end": 10.78
+  },
+  {
+   "text": "a",
+   "start": 10.82,
+   "end": 10.88
+  },
+  {
+   "text": "piece",
+   "start": 10.92,
+   "end": 11.16
+  },
+  {
+   "text": "of",
+   "start": 11.22,
+   "end": 11.26
+  },
+  {
+   "text": "the",
+   "start": 11.32,
+   "end": 11.46
+  },
+  {
+   "text": "500",
+   "start": 11.52,
+   "end": 12.04
+  },
+  {
+   "text": "biggest",
+   "start": 12.2,
+   "end": 12.5
+  },
+  {
+   "text": "US",
+   "start": 12.58,
+   "end": 12.78
+  },
+  {
+   "text": "companies,",
+   "start": 12.86,
+   "end": 13.26
+  },
+  {
+   "text": "including",
+   "start": 13.48,
+   "end": 13.82
+  },
+  {
+   "text": "NVIDIA,",
+   "start": 13.88,
+   "end": 14.32
+  },
+  {
+   "text": "Apple,",
+   "start": 14.68,
+   "end": 14.92
+  },
+  {
+   "text": "and",
+   "start": 15.1,
+   "end": 15.16
+  },
+  {
+   "text": "Microsoft.",
+   "start": 15.22,
+   "end": 15.78
+  },
+  {
+   "text": "If",
+   "start": 16.219,
+   "end": 16.28
+  },
+  {
+   "text": "the",
+   "start": 16.32,
+   "end": 16.36
+  },
+  {
+   "text": "American",
+   "start": 16.4,
+   "end": 16.74
+  },
+  {
+   "text": "economy",
+   "start": 16.78,
+   "end": 17.16
+  },
+  {
+   "text": "wins,",
+   "start": 17.24,
+   "end": 17.58
+  },
+  {
+   "text": "you",
+   "start": 18.06,
+   "end": 18.16
+  },
+  {
+   "text": "win.",
+   "start": 18.22,
+   "end": 18.44
+  },
+  {
+   "text": "Second,",
+   "start": 19.04,
+   "end": 19.38
+  },
+  {
+   "text": "VGT.",
+   "start": 19.84,
+   "end": 20.48
+  },
+  {
+   "text": "Think",
+   "start": 20.98,
+   "end": 21.14
+  },
+  {
+   "text": "tech",
+   "start": 21.24,
+   "end": 21.4
+  },
+  {
+   "text": "is",
+   "start": 21.44,
+   "end": 21.52
+  },
+  {
+   "text": "taking",
+   "start": 21.56,
+   "end": 21.82
+  },
+  {
+   "text": "over?",
+   "start": 21.9,
+   "end": 22.08
+  },
+  {
+   "text": "This",
+   "start": 22.56,
+   "end": 22.7
+  },
+  {
+   "text": "packs",
+   "start": 22.76,
+   "end": 23.02
+  },
+  {
+   "text": "over",
+   "start": 23.08,
+   "end": 23.3
+  },
+  {
+   "text": "300",
+   "start": 23.38,
+   "end": 23.98
+  },
+  {
+   "text": "tech",
+   "start": 24.08,
+   "end": 24.26
+  },
+  {
+   "text": "giants",
+   "start": 24.32,
+   "end": 24.62
+  },
+  {
+   "text": "into",
+   "start": 24.68,
+   "end": 24.82
+  },
+  {
+   "text": "a",
+   "start": 24.86,
+   "end": 24.96
+  },
+  {
+   "text": "single",
+   "start": 25.06,
+   "end": 25.3
+  },
+  {
+   "text": "click,",
+   "start": 25.4,
+   "end": 25.68
+  },
+  {
+   "text": "giving",
+   "start": 25.98,
+   "end": 26.16
+  },
+  {
+   "text": "you",
+   "start": 26.2,
+   "end": 26.3
+  },
+  {
+   "text": "heavy",
+   "start": 26.38,
+   "end": 26.58
+  },
+  {
+   "text": "exposure",
+   "start": 26.62,
+   "end": 27.12
+  },
+  {
+   "text": "to",
+   "start": 27.16,
+   "end": 27.28
+  },
+  {
+   "text": "AI,",
+   "start": 27.36,
+   "end": 27.72
+  },
+  {
+   "text": "software,",
+   "start": 27.98,
+   "end": 28.42
+  },
+  {
+   "text": "and",
+   "start": 28.52,
+   "end": 28.6
+  },
+  {
+   "text": "semiconductors.",
+   "start": 28.68,
+   "end": 29.42
+  },
+  {
+   "text": "Third,",
+   "start": 29.94,
+   "end": 30.22
+  },
+  {
+   "text": "VXUS.",
+   "start": 30.76,
+   "end": 31.68
+  },
+  {
+   "text": "Because",
+   "start": 32.14,
+   "end": 32.36
+  },
+  {
+   "text": "the",
+   "start": 32.4,
+   "end": 32.5
+  },
+  {
+   "text": "US",
+   "start": 32.56,
+   "end": 32.84
+  },
+  {
+   "text": "isn't",
+   "start": 32.98,
+   "end": 33.16
+  },
+  {
+   "text": "the",
+   "start": 33.2,
+   "end": 33.38
+  },
+  {
+   "text": "only",
+   "start": 33.46,
+   "end": 33.66
+  },
+  {
+   "text": "market",
+   "start": 33.74,
+   "end": 34.0
+  },
+  {
+   "text": "that",
+   "start": 34.04,
+   "end": 34.12
+  },
+  {
+   "text": "makes",
+   "start": 34.18,
+   "end": 34.36
+  },
+  {
+   "text": "money.",
+   "start": 34.4,
+   "end": 34.64
+  },
+  {
+   "text": "This",
+   "start": 35.08,
+   "end": 35.24
+  },
+  {
+   "text": "owns",
+   "start": 35.3,
+   "end": 35.52
+  },
+  {
+   "text": "over",
+   "start": 35.58,
+   "end": 35.84
+  },
+  {
+   "text": "8,500",
+   "start": 36.0,
+   "end": 37.12
+  },
+  {
+   "text": "companies",
+   "start": 37.18,
+   "end": 37.62
+  },
+  {
+   "text": "outside",
+   "start": 37.7,
+   "end": 38.02
+  },
+  {
+   "text": "America,",
+   "start": 38.06,
+   "end": 38.5
+  },
+  {
+   "text": "covering",
+   "start": 38.78,
+   "end": 39.08
+  },
+  {
+   "text": "Europe,",
+   "start": 39.18,
+   "end": 39.44
+  },
+  {
+   "text": "Asia,",
+   "start": 39.76,
+   "end": 40.06
+  },
+  {
+   "text": "and",
+   "start": 40.26,
+   "end": 40.34
+  },
+  {
+   "text": "emerging",
+   "start": 40.38,
+   "end": 40.72
+  },
+  {
+   "text": "markets.",
+   "start": 40.78,
+   "end": 41.18
+  },
+  {
+   "text": "Fourth,",
+   "start": 41.78,
+   "end": 42.1
+  },
+  {
+   "text": "SCHD.",
+   "start": 42.6,
+   "end": 43.42
+  },
+  {
+   "text": "Want",
+   "start": 43.92,
+   "end": 43.98
+  },
+  {
+   "text": "to",
+   "start": 44.02,
+   "end": 44.06
+  },
+  {
+   "text": "get",
+   "start": 44.08,
+   "end": 44.22
+  },
+  {
+   "text": "paid",
+   "start": 44.26,
+   "end": 44.44
+  },
+  {
+   "text": "while",
+   "start": 44.48,
+   "end": 44.6
+  },
+  {
+   "text": "you",
+   "start": 44.62,
+   "end": 44.72
+  },
+  {
+   "text": "sleep?",
+   "start": 44.78,
+   "end": 45.06
+  },
+  {
+   "text": "This",
+   "start": 45.52,
+   "end": 45.64
+  },
+  {
+   "text": "holds",
+   "start": 45.68,
+   "end": 45.86
+  },
+  {
+   "text": "around",
+   "start": 45.92,
+   "end": 46.24
+  },
+  {
+   "text": "100",
+   "start": 46.3,
+   "end": 46.88
+  },
+  {
+   "text": "cash-flowing",
+   "start": 46.96,
+   "end": 47.54
+  },
+  {
+   "text": "US",
+   "start": 47.62,
+   "end": 47.82
+  },
+  {
+   "text": "companies",
+   "start": 47.9,
+   "end": 48.36
+  },
+  {
+   "text": "with",
+   "start": 48.4,
+   "end": 48.5
+  },
+  {
+   "text": "a",
+   "start": 48.54,
+   "end": 48.58
+  },
+  {
+   "text": "massive",
+   "start": 48.76,
+   "end": 49.12
+  },
+  {
+   "text": "track",
+   "start": 49.18,
+   "end": 49.42
+  },
+  {
+   "text": "record",
+   "start": 49.46,
+   "end": 49.68
+  },
+  {
+   "text": "of",
+   "start": 49.72,
+   "end": 49.8
+  },
+  {
+   "text": "paying",
+   "start": 49.84,
+   "end": 50.06
+  },
+  {
+   "text": "dividends.",
+   "start": 50.1,
+   "end": 50.56
+  },
+  {
+   "text": "Just",
+   "start": 51.04,
+   "end": 51.26
+  },
+  {
+   "text": "don't",
+   "start": 51.32,
+   "end": 51.5
+  },
+  {
+   "text": "make",
+   "start": 51.54,
+   "end": 51.7
+  },
+  {
+   "text": "this",
+   "start": 51.74,
+   "end": 51.86
+  },
+  {
+   "text": "mistake.",
+   "start": 51.9,
+   "end": 52.3
+  },
+  {
+   "text": "A",
+   "start": 52.72,
+   "end": 52.78
+  },
+  {
+   "text": "few",
+   "start": 52.84,
+   "end": 52.96
+  },
+  {
+   "text": "of",
+   "start": 53.0,
+   "end": 53.08
+  },
+  {
+   "text": "these",
+   "start": 53.14,
+   "end": 53.36
+  },
+  {
+   "text": "own",
+   "start": 53.42,
+   "end": 53.54
+  },
+  {
+   "text": "the",
+   "start": 53.56,
+   "end": 53.64
+  },
+  {
+   "text": "exact",
+   "start": 53.68,
+   "end": 54.14
+  },
+  {
+   "text": "same",
+   "start": 54.2,
+   "end": 54.36
+  },
+  {
+   "text": "stocks,",
+   "start": 54.48,
+   "end": 54.84
+  },
+  {
+   "text": "so",
+   "start": 55.1,
+   "end": 55.18
+  },
+  {
+   "text": "you",
+   "start": 55.22,
+   "end": 55.32
+  },
+  {
+   "text": "don't",
+   "start": 55.36,
+   "end": 55.52
+  },
+  {
+   "text": "need",
+   "start": 55.56,
+   "end": 55.7
+  },
+  {
+   "text": "all",
+   "start": 55.74,
+   "end": 55.9
+  },
+  {
+   "text": "four.",
+   "start": 55.96,
+   "end": 56.2
+  },
+  {
+   "text": "Pick",
+   "start": 56.58,
+   "end": 56.72
+  },
+  {
+   "text": "the",
+   "start": 56.74,
+   "end": 56.84
+  },
+  {
+   "text": "ones",
+   "start": 56.9,
+   "end": 57.08
+  },
+  {
+   "text": "that",
+   "start": 57.12,
+   "end": 57.24
+  },
+  {
+   "text": "fit",
+   "start": 57.3,
+   "end": 57.44
+  },
+  {
+   "text": "your",
+   "start": 57.46,
+   "end": 57.58
+  },
+  {
+   "text": "goal.",
+   "start": 57.62,
+   "end": 57.84
+  },
+  {
+   "text": "Which",
+   "start": 58.34,
+   "end": 58.5
+  },
+  {
+   "text": "one",
+   "start": 58.54,
+   "end": 58.62
+  },
+  {
+   "text": "are",
+   "start": 58.64,
+   "end": 58.72
+  },
+  {
+   "text": "you",
+   "start": 58.74,
+   "end": 58.82
+  },
+  {
+   "text": "locking",
+   "start": 58.86,
+   "end": 59.12
+  },
+  {
+   "text": "in",
+   "start": 59.16,
+   "end": 59.28
+  },
+  {
+   "text": "first?",
+   "start": 59.32,
+   "end": 59.66
+  },
+  {
+   "text": "Drop",
+   "start": 60.1,
+   "end": 60.28
+  },
+  {
+   "text": "it",
+   "start": 60.32,
+   "end": 60.36
+  },
+  {
+   "text": "in",
+   "start": 60.38,
+   "end": 60.44
+  },
+  {
+   "text": "the",
+   "start": 60.48,
+   "end": 60.54
+  },
+  {
+   "text": "comments,",
+   "start": 60.58,
+   "end": 60.98
+  },
+  {
+   "text": "save",
+   "start": 61.3,
+   "end": 61.5
+  },
+  {
+   "text": "this",
+   "start": 61.54,
+   "end": 61.68
+  },
+  {
+   "text": "for",
+   "start": 61.72,
+   "end": 61.82
+  },
+  {
+   "text": "2027,",
+   "start": 61.96,
+   "end": 62.66
+  },
+  {
+   "text": "and",
+   "start": 62.92,
+   "end": 63.0
+  },
+  {
+   "text": "follow",
+   "start": 63.16,
+   "end": 63.48
+  },
+  {
+   "text": "as",
+   "start": 63.54,
+   "end": 63.62
+  },
+  {
+   "text": "I",
+   "start": 63.68,
+   "end": 63.72
+  },
+  {
+   "text": "build",
+   "start": 63.8,
+   "end": 63.96
+  },
+  {
+   "text": "my",
+   "start": 64.0,
+   "end": 64.12
+  },
+  {
+   "text": "portfolio",
+   "start": 64.16,
+   "end": 64.72
+  },
+  {
+   "text": "out",
+   "start": 64.9,
+   "end": 65.019
+  },
+  {
+   "text": "in",
+   "start": 65.04,
+   "end": 65.099
+  },
+  {
+   "text": "the",
+   "start": 65.14,
+   "end": 65.2
+  },
+  {
+   "text": "open.",
+   "start": 65.26,
+   "end": 65.519
+  }
+ ]
+}
