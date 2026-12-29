@@ -34,7 +34,7 @@ const DEF: VideoDef<Id> = {
 export const FourEtfs2027Schema = narratedSchema;
 export const calculateFourEtfs2027Metadata = makeCalculateMetadata(DEF);
 
-/** Only 4 ETFs for 2027? 60 fps, own captions in place of the shared ones. */
+/** Only 4 ETFs You Need for 2027. 60 fps, own captions in place of the shared ones. */
 export const FourEtfs2027: React.FC<NarratedProps> = (props) => (
 	<AbsoluteFill>
 		<NarratedVideo def={DEF} props={{...props, captions: false}} />

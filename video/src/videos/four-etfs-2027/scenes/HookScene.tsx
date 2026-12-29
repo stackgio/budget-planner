@@ -105,10 +105,10 @@ export const HookScene: React.FC = () => {
 			{headOut > 0 && (
 				<At y={430} o={headOut} s={(1 + 0.02 * Math.sin(t * 5)) * (0.85 + 0.15 * headOut)} z={30}>
 					<div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 14}}>
-						<div style={{background: '#fff', borderRadius: 40, padding: '16px 44px', boxShadow: '0 20px 50px rgba(0,0,0,.55)'}}><T size={104} color="#0B0D0F">ONLY 4 ETFs</T></div>
+						<div style={{background: '#fff', borderRadius: 40, padding: '20px 40px', boxShadow: '0 20px 50px rgba(0,0,0,.55)'}}><T size={76} color="#0B0D0F">ONLY 4 ETFs YOU NEED</T></div>
 						<div style={{display: 'flex', gap: 28, alignItems: 'baseline'}}>
 							<T size={116}>FOR</T>
-							<T size={132} color={G} style={{textShadow: `0 0 ${34 + 18 * Math.sin(t * 7)}px ${g(0.75)}`}}>2027?</T>
+							<T size={132} color={G} style={{textShadow: `0 0 ${34 + 18 * Math.sin(t * 7)}px ${g(0.75)}`}}>2027</T>
 						</div>
 					</div>
 				</At>

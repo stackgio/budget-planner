@@ -7,10 +7,10 @@ export const FPS = 60;
 export const META: VideoMeta = {
 	compositionId: 'FourEtfs2027',
 	slug: 'four-etfs-2027',
-	title: 'Only 4 ETFs for 2027?',
+	title: 'Only 4 ETFs You Need for 2027',
 	mode: 'education',
 	looks: ['charcoal + emerald (creator-specified)'],
-	hookStyle: 'question header + tickers slashed out',
+	hookStyle: 'bold-claim header + tickers slashed out',
 	signatureMoves: ['500 dots fill the U.S. map', '324 squares collapse into one click', 'real globe turns to each region', 'VOO/VGT Venn with shared stocks'],
 	fps: FPS,
 };
