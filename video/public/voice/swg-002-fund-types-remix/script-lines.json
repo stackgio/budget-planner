@@ -1,0 +1,68 @@
+[
+ {
+  "id": "L1",
+  "text": "Trick question.",
+  "start": 0.04,
+  "end": 0.74
+ },
+ {
+  "id": "L2",
+  "text": "VOO is two of them.",
+  "start": 0.9,
+  "end": 2.1
+ },
+ {
+  "id": "L3",
+  "text": "ETF is the wrapper.",
+  "start": 2.48,
+  "end": 3.5
+ },
+ {
+  "id": "L4",
+  "text": "It trades on the stock exchange all day.",
+  "start": 3.7,
+  "end": 5.34
+ },
+ {
+  "id": "L5",
+  "text": "Index fund is the recipe.",
+  "start": 5.66,
+  "end": 6.9
+ },
+ {
+  "id": "L6",
+  "text": "It just copies a list like the S&P 500.",
+  "start": 7.1,
+  "end": 9.52
+ },
+ {
+  "id": "L7",
+  "text": "So VOO is an index fund in an ETF wrapper.",
+  "start": 9.86,
+  "end": 12.92
+ },
+ {
+  "id": "L8",
+  "text": "Same recipe in a mutual fund wrapper, priced once a day.",
+  "start": 13.32,
+  "end": 16.04
+ },
+ {
+  "id": "L9",
+  "text": "And a target-date fund, it's a fund made of other funds, shifting toward bonds as your year gets closer.",
+  "start": 16.42,
+  "end": 21.12
+ },
+ {
+  "id": "L10",
+  "text": "Ask, \"What's the wrapper and what's the recipe?\"",
+  "start": 21.56,
+  "end": 23.44
+ },
+ {
+  "id": "L11",
+  "text": "Index fund, ETF, mutual fund, target-date fund, which one is VOO?",
+  "start": 23.86,
+  "end": 28.1
+ }
+]
