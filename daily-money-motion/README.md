@@ -1,5 +1,7 @@
 # Daily Money Motion — Stack With Gio
 
+> **v2 (2026-12-30):** new episodes are Trial Reels at their natural length (narration + 0.4 s lead-out), with the voice at −14 LUFS, CRF 18 High profile, charcoal look, 1–3-word kinetic captions and a 5-beat script. See the v2 section in `.claude/commands/money-motion.md`. DMM-001…019 stay v1 (450 frames).
+
 A research-first production system for **15-second (450-frame), 1080×1920, 30 fps** finance videos, published **every 72 hours** (see `SCHEDULE.md`; not active yet). It is a separate module: it reuses the existing Remotion project in `video/` and doesn't change any existing video, workflow or schedule.
 
 ```

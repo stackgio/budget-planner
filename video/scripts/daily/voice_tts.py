@@ -73,7 +73,25 @@ def main():
     out = os.path.join(ROOT, "public", "daily", "voice", ep)
     os.makedirs(out, exist_ok=True)
     shutil.copyfile(mp3, os.path.join(out, "voice.mp3"))
-    json.dump({"cache_key": key, "voice_id": voice, "model_id": model, "text": text, "words": words}, open(os.path.join(out, "words.json"), "w"), indent=1)
+    # v2 loudness (creator brief 2026-12-30): narration at -14 LUFS integrated, true peak <= -1.0 dBTP.
+    # ElevenLabs output peaks near -1.4 dBTP, so a plain gain can't get there; a two-pass ffmpeg
+    # loudnorm (linear gain when possible, gentle true-peak control otherwise) writes voice_norm.wav.
+    # The original MP3 is kept untouched as the source; v2 episodes play voice_norm.wav unchanged.
+    import re, subprocess
+    def meas(path):
+        eb = subprocess.run(["ffmpeg", "-nostats", "-i", path, "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr
+        return float(re.findall(r"I:\s+(-?[\d.]+) LUFS", eb)[-1]), float(re.findall(r"Peak:\s+(-?[\d.]+) dBFS", eb)[-1])
+    lufs, tp = meas(mp3)
+    p1 = subprocess.run(["ffmpeg", "-nostats", "-i", mp3, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"], capture_output=True, text=True).stderr
+    j = json.loads(p1[p1.rindex("{"):p1.rindex("}") + 1])
+    norm = os.path.join(out, "voice_norm.wav")
+    flt = (f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:"
+           f"measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", mp3, "-af", flt, "-ar", "48000", norm], check=True)
+    nl, ntp = meas(norm)
+    loud = {"source_lufs": lufs, "source_true_peak": tp, "norm_file": "voice_norm.wav", "norm_lufs": nl, "norm_true_peak": ntp, "target_lufs": -14.0, "target_true_peak_max": -1.0}
+    json.dump({"cache_key": key, "voice_id": voice, "model_id": model, "text": text, "loudness": loud, "words": words}, open(os.path.join(out, "words.json"), "w"), indent=1)
+    print(f"loudness: source {lufs} LUFS / {tp} dBTP -> voice_norm.wav {nl} LUFS / {ntp} dBTP")
     print(f"{len(words)} words, {words[0]['start']:.2f}s -> {words[-1]['end']:.2f}s")
     for w in words:
         print(f"  {w['start']:6.2f} {w['end']:6.2f}  {w['text']}")

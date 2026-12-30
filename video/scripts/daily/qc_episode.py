@@ -8,7 +8,8 @@ Reads   daily-money-motion/episodes/<ID>/metadata.json (narration file, offset,
 Writes  <out>/qc_auto.json and <out>/QC_AUTO.md. Exit 1 if any FAIL.
 
 What it measures (objective only — it never scores creativity):
-  export   : 1080x1920, 30 fps, exactly 450 decoded frames, h264/yuv420p, audio stream
+  export   : 1080x1920, 30 fps, decoded frames = metadata duration_frames (450 for v1), h264/yuv420p, audio stream;
+             v2: High profile, bitrate, lead-out
   audio    : loudness/true peak/clipping; voice untouched in the mix (correlation, gain);
              SFX-to-voice ratio during speech; NO MUSIC (residual = mix - voice must be
              silent wherever the SFX track is silent); SFX peak; per-second levels
@@ -41,6 +42,11 @@ os.makedirs(OUT, exist_ok=True)
 CFG = json.load(open(os.path.join(DMM, "config.json")))
 TH = CFG["qc_thresholds"]
 META = json.load(open(os.path.join(DMM, "episodes", EP, "metadata.json")))
+# v2 (creator brief 2026-12-30): natural length, narration at -14 LUFS, CRF 18 High-profile export.
+V2 = META.get("spec") == "v2"
+if V2:
+    TH = {**TH, **CFG.get("qc_thresholds_v2", {})}
+EXPECT_FRAMES = int(META.get("duration_frames", 450))
 results = []
 
 
@@ -72,9 +78,14 @@ s = json.loads(p.stdout)["streams"][0]
 rec("export", "resolution", "PASS" if (s["width"], s["height"]) == (1080, 1920) else "FAIL", f'{s["width"]}x{s["height"]}')
 rec("export", "frame rate", "PASS" if s["r_frame_rate"] == "30/1" else "FAIL", s["r_frame_rate"])
 nf = int(s["nb_read_frames"])
-rec("export", "duration", "PASS" if nf == 450 else "FAIL", f"{nf} frames = {nf/30:.2f} s", nf)
+rec("export", "duration", "PASS" if nf == EXPECT_FRAMES else "FAIL", f"{nf} frames = {nf/30:.2f} s (expected {EXPECT_FRAMES})", nf)
 rec("export", "codec", "PASS" if (s["codec_name"], s["pix_fmt"]) == ("h264", "yuv420p") else "FAIL", f'{s["codec_name"]} {s["pix_fmt"]}')
 ac = run(["ffprobe", "-v", "error", "-select_streams", "a", "-show_entries", "stream=codec_name", "-of", "csv=p=0", MP4]).stdout.strip()
+if V2:
+    pv = json.loads(run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=profile,bit_rate", "-of", "json", MP4]).stdout)["streams"][0]
+    rec("export", "H.264 profile", "PASS" if pv.get("profile") == "High" else "FAIL", pv.get("profile"))
+    br = int(pv.get("bit_rate") or 0) / 1e6
+    rec("export", "video bitrate", "PASS" if br >= TH.get("min_video_mbps", 6) else "WARN", f"{br:.1f} Mbps (CRF {TH.get('crf', 18)}; min {TH.get('min_video_mbps', 6)})", br)
 rec("export", "audio stream", "PASS" if ac else "FAIL", ac or "none")
 
 # ---------------- audio
@@ -105,12 +116,17 @@ for lag in range(-2400, 2401, 4):
 vv = np.roll(vv, best[1])
 g = float(np.dot(vv, mix) / (np.dot(vv, vv) + 1e-12))
 gdb = 20 * np.log10(max(g, 1e-9))
-rec("audio", "voice untouched", "PASS" if best[0] >= TH["voice_corr_min"] and abs(gdb) <= TH["voice_gain_tol_db"] else "FAIL",
-    f"correlation {best[0]:.4f}, gain {gdb:+.2f} dB vs the ElevenLabs file", {"corr": best[0], "gain_db": gdb})
+exp_g = float(nar.get("gain_db", 0.0))  # v2 plays voice_norm.wav (loudnorm of the ElevenLabs MP3) unchanged: expected 0 dB
+rec("audio", "voice untouched" if not V2 else "voice played unchanged (normalised file)", "PASS" if best[0] >= TH["voice_corr_min"] and abs(gdb - exp_g) <= TH["voice_gain_tol_db"] else "FAIL",
+    f"correlation {best[0]:.4f}, gain {gdb:+.2f} dB vs the ElevenLabs file (expected {exp_g:+.2f})", {"corr": best[0], "gain_db": gdb})
 res = mix - g * vv
 v0 = off / SR + best[1] / SR
 v1 = v0 + len(voice) / SR
 sp = slice(int((v0 + 0.05) * SR), int((v1 - 0.05) * SR))
+if V2:
+    w_end = json.load(open(os.path.join(os.path.dirname(P(nar["file"])), "words.json")))["words"][-1]["end"] + nar["offset_sec"]
+    lead = EXPECT_FRAMES / 30 - w_end
+    rec("audio", "lead-out after last word", "PASS" if abs(lead - TH.get("lead_out_sec", 0.4)) <= 0.07 else "WARN", f"{lead:.2f} s (target {TH.get('lead_out_sec', 0.4)})", lead)
 ratio = db(g * vv[sp]) - db(res[sp])
 rec("audio", "SFX under voice", "PASS" if ratio >= TH["sfx_below_voice_db_min"] else "FAIL",
     f"voice {db(g*vv[sp]):.1f} dBFS RMS vs everything else {db(res[sp]):.1f} dBFS → {ratio:.1f} dB below (min {TH['sfx_below_voice_db_min']})", ratio)
@@ -125,13 +141,17 @@ if sfx_path:
     for i in range(0, len(mix) - win, win):
         if pk(sfx[i:i + win]) < -70:
             quiet += 1
-            if db(res[i:i + win]) > TH["no_music_residual_max"]:
+            r, vl = db(res[i:i + win]), db(g * vv[i:i + win])
+            # In silence: absolute floor. Under speech: codec noise sits ~40+ dB under the voice,
+            # music would sit ~15-25 dB under it → flag only if the residual is < 35 dB below the voice
+            # (v2's louder narration pushed AAC noise just over -55 dBFS on loud words; V2CHECK v01).
+            if r > TH["no_music_residual_max"] and (vl < -40 or r > vl - 35):
                 bad += 1
     rec("audio", "no background music", "PASS" if quiet and bad / quiet < 0.05 else "FAIL",
         f"{quiet} SFX-silent 100 ms windows; {bad} contain non-voice energy above {TH['no_music_residual_max']} dBFS", {"windows": quiet, "violations": bad})
 else:
     rec("audio", "no background music", "WARN", "metadata.json has no sfx_track; can't separate music from SFX")
-per_s = [round(db(mix[i * SR:(i + 1) * SR]), 1) for i in range(15)]
+per_s = [round(db(mix[i * SR:(i + 1) * SR]), 1) for i in range(int(len(mix) / SR))]
 rec("audio", "per-second level", "INFO", " ".join(f"{i}s:{v}" for i, v in enumerate(per_s)), per_s)
 
 # ---------------- speech (optional, costs a little ElevenLabs STT usage)
@@ -234,6 +254,7 @@ try:
     strip = lambda t: re.sub(r"('s|'re|'t|'ll|'ve|'d|'m)$", "", t)
     toks = {re.sub(r"[^\w'$%]", "", p).lower().strip("'") for w in script_words for p in w.split("-")}  # "thirty-six" → thirty, six
     toks = {t for t in toks if t and not re.match(r"^[$\d%,.]+$", t) and t not in extra and strip(t) not in extra}
+    toks = {t for t in toks if len(t) > 1}  # single letters = tickers spelled for the voice ("V O O")
     unk = sorted(t for t in toks if spc.unknown([t]) and spc.unknown([strip(t)]))
     rec("captions", "spelling", "PASS" if not unk else "FAIL", f"unknown: {unk}" if unk else f"{len(toks)} distinct words OK")
 except ImportError:

@@ -8,8 +8,10 @@ export const dmm = {
 	width: 1080,
 	height: 1920,
 	fps: 30,
-	/** Every Daily Money Motion video is exactly this long. */
+	/** v1 episodes (DMM-001…019) are exactly this long. v2 episodes set their own length (components/V2.tsx → v2Frames). */
 	durationInFrames: 450,
+	/** v2 (creator brief 2026-12-30): matte charcoal background, white type, emerald accents. */
+	v2: {bg: '#111213', panel: '#1A1C1E', line: 'rgba(255,255,255,0.10)'},
 	font: base.font,
 	color: {
 		bg: '#080D0A', // near black

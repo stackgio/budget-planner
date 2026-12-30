@@ -5,7 +5,9 @@
   "width": 1080,
   "height": 1920,
   "fps": 30,
-  "frames": 450
+  "frames": "v1: 450; v2: natural length = last word + VO offset + 0.4 s lead-out",
+  "spec_default": "v2",
+  "export_v2": "H.264 High profile, CRF 18, yuv420p, x264 preset slow"
  },
  "pillars": [
   "saving-money",
@@ -80,12 +82,13 @@
    ],
    "gain": "fixed: never peak-normalise an SFX-only track"
   },
-  "voice": "Play the ElevenLabs MP3 untouched on its own track at volume 1.0: no compression, no limiter, no re-generation for audio fixes.",
+  "voice": "v1: Play the ElevenLabs MP3 untouched on its own track at volume 1.0. v2: see voice_v2. Never re-generate the voice to fix a mix.",
   "qc": [
    "no-music check: the residual (mix minus voice) must be digital silence wherever no SFX is scheduled",
    "speech-to-text on the final mix: every word recognised, no 'music' audio event",
    "voice gain vs original about 0 dB, correlation > 0.99"
-  ]
+  ],
+  "voice_v2": "v2: voice_tts.py writes voice_norm.wav = two-pass ffmpeg loudnorm of the untouched ElevenLabs MP3 to -14 LUFS, true peak <= -1 dBTP; episodes play it unchanged via <Narration>. The MP3 is kept as source."
  },
  "safe": {
   "top": 170,
@@ -153,5 +156,46 @@
    "COMMENT YOUR NUMBER BELOW"
   ],
   "qc": "qc_episode.py: hook > 10 words = WARN; no CTA verb in the last sentence = FAIL; no metadata cta.on_screen = FAIL"
+ },
+ "qc_thresholds_v2": {
+  "lufs_min": -15.0,
+  "lufs_max": -13.0,
+  "true_peak_max": -1.0,
+  "voice_gain_tol_db": 0.5,
+  "crf": 18,
+  "min_video_mbps": 3,
+  "lead_out_sec": 0.4,
+  "max_static_sec": 1.5
+ },
+ "script_v2": {
+  "reading_level": "6th grade, peer to peer",
+  "sentence_words": [
+   6,
+   12
+  ],
+  "banned_phrases": [
+   "In today's world",
+   "Let's dive in",
+   "Unlock your financial future",
+   "Game-changer",
+   "Hey guys"
+  ],
+  "pauses": "comma, em dash or ellipsis right before a reveal or comparison number",
+  "tickers": "spell with spaces for the voice (V O O, S C H D, V T I, Q Q Q M); captions merge them back",
+  "beats": [
+   "hook <= 10 words + frame-0 hook",
+   "setup / contrast: two named alternatives",
+   "visual proof side by side (facts.ts; EXAMPLE labels; no guaranteed returns)",
+   "aha takeaway in words on screen (save-worthy payoff frame)",
+   "value-linked spoken CTA + CTACard (FOLLOW STACK WITH GIO + one action)"
+  ]
+ },
+ "retention_v2": {
+  "state_change_every_sec": [
+   1.5,
+   2.5
+  ],
+  "captions": "ChunkCaptions: 1-3 words, one line, active word emerald",
+  "look": "matte charcoal (dmm.v2.bg), white type, emerald accents"
  }
 }

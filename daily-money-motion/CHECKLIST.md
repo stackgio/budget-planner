@@ -29,6 +29,20 @@ Every episode follows this list. **When a problem shows up twice, it gets a line
 - [ ] Keep it honest: no "link in bio", giveaway or bait the creator hasn't set up; never promise results.
 - [ ] **Automated:** `qc_episode.py` WARNs on a hook over 10 words and FAILs without a CTA.
 
+## B4. v2 Trial Reels standard (creator brief, 2026-12-30). Full spec in `.claude/commands/money-motion.md`.
+- [ ] **What the viewer learns:** they leave with ONE thing they didn't know. It is written in `script-storyboard.md` and shown on screen as the "aha" frame before the CTA.
+- [ ] **5 beats:** hook ≤ 10 words → setup/contrast (two named alternatives) → visual proof side by side → "aha" takeaway on screen → value-linked CTA plus `CTACard`.
+- [ ] **Smooth voice:**
+  - sentences of 6–12 words, 6th-grade words, no AI/corporate filler;
+  - a comma, "—" or "..." before each reveal number;
+  - tickers spaced (`V O O`);
+  - check the word timings for rushed or breathless spots (gaps < 0.15 s across a sentence end).
+- [ ] **Natural length:** `FRAMES = v2Frames(WORDS, VO_OFFSET)` (0.4 s lead-out); `metadata.duration_frames` and `spec: "v2"` set; no padding.
+- [ ] **Audio:** `<Narration>` plays `voice_norm.wav` (−14 LUFS, TP ≤ −1 dBTP); SFX ≥ 20 dB under; no music.
+- [ ] **Captions:** `ChunkCaptions`, 1–3 words, one line, the active word emerald; `merge` for numbers and tickers.
+- [ ] **Retention:** a visual change every 1.5–2.5 s; a pause-worthy payoff frame just before the CTA.
+- [ ] **Look:** `CharcoalStage`, white type, emerald accents; everything in the safe zone.
+
 ## C. Voice and audio (permanent default)
 - [ ] Stack voice from `config.json → narrator`, via `voice_tts.py` (cached; never regenerate just to fix a mix).
 - [ ] **No music.** SFX only, fixed gain, at least 20 dB below the voice during speech, ducked 6 dB. No impacts, no repetitive ticks.

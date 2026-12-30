@@ -46,6 +46,20 @@
         "Every video ends with a spoken CTA ('... and follow for more') and the on-screen CTA card (FOLLOW STACK WITH GIO + one episode-specific action)",
         "Automated: a missing CTA is a QC FAIL"
       ]
+    },
+    {
+      "episode": "ALL (from DMM-020)",
+      "date": "2026-12-30",
+      "from": "creator",
+      "notes": "\"I wanna make this better... fix the voice make it smooth i want better high quality high retention high resolution high performance video for my trials reels... viewer must leave with something after watching the video something they learn or did not know and a good cta\" + \"idc about the lenght of the video as long the video is good\". Delivered as the v2 Trial Reels brief.",
+      "lessons": [
+        "Every video teaches ONE thing the viewer didn't know (the 'aha' takeaway on screen before the CTA)",
+        "Smooth voice: 6-12-word sentences, pauses before reveals, spaced tickers, no AI filler; narration at -14 LUFS (TP <= -1 dBTP)",
+        "Natural length: no 15 s cap; narration + 0.4 s lead-out; cut dead air",
+        "High quality export: 1080x1920, 30 fps, H.264 High, CRF 18",
+        "High retention: a visual change every 1.5-2.5 s; 1-3-word kinetic captions with the active word in emerald; a save-worthy payoff frame",
+        "5 beats: hook, setup/contrast, visual proof, aha takeaway, value-linked CTA"
+      ]
     }
   ],
   "analytics": []

@@ -3,6 +3,15 @@
  "voice_id": "xwJCF4OpyrvnHPQlIyZD",
  "model_id": "eleven_multilingual_v2",
  "text": "More than half of Americans feel overwhelmed by money. If that's you, you're not alone. Don't try to fix everything in 2027. Pick one goal and take one step. Comment your goal and follow for more.",
+ "loudness": {
+  "source_lufs": -16.9,
+  "source_true_peak": -1.4,
+  "norm_file": "voice_norm.wav",
+  "norm_lufs": -14.4,
+  "norm_true_peak": -1.5,
+  "target_lufs": -14.0,
+  "target_true_peak_max": -1.0
+ },
  "words": [
   {
    "text": "More",

@@ -20,11 +20,14 @@ import {DMM016} from './episodes/dmm016/Episode';
 import {DMM017} from './episodes/dmm017/Episode';
 import {DMM018} from './episodes/dmm018/Episode';
 import {DMM019} from './episodes/dmm019/Episode';
+import {DMMV2CHECK} from './episodes/dmmv2check/Episode';
+import {FRAMES as DMMV2CHECK_FRAMES} from './episodes/dmmv2check/timing';
 // @dmm-imports (add new episode imports above this line)
 
 /**
- * Daily Money Motion compositions. Every episode is exactly 450 frames,
- * 1080×1920, 30 fps. Ids are DMM<NNN>; never reuse or rename one.
+ * Daily Money Motion compositions, 1080×1920, 30 fps. Ids are DMM<NNN>; never reuse or rename one.
+ * v1 (DMM-001…019): exactly 450 frames. v2 (from 2026-12-30): each episode exports FRAMES
+ * (= v2Frames(...): narration + 0.4 s lead-out) and registers durationInFrames={FRAMES}.
  */
 export const DailyCompositions: React.FC = () => (
 	<>
@@ -47,6 +50,8 @@ export const DailyCompositions: React.FC = () => (
 		<Composition id="DMM017" component={DMM017} width={dmm.width} height={dmm.height} fps={dmm.fps} durationInFrames={dmm.durationInFrames} defaultProps={{showSafeZones: false, audio: true}} />
 		<Composition id="DMM018" component={DMM018} width={dmm.width} height={dmm.height} fps={dmm.fps} durationInFrames={dmm.durationInFrames} defaultProps={{showSafeZones: false, audio: true}} />
 		<Composition id="DMM019" component={DMM019} width={dmm.width} height={dmm.height} fps={dmm.fps} durationInFrames={dmm.durationInFrames} defaultProps={{showSafeZones: false, audio: true}} />
+		{/* v2 pipeline self-test (used by dry runs; not an episode) */}
+		<Composition id="DMMV2CHECK" component={DMMV2CHECK} width={dmm.width} height={dmm.height} fps={dmm.fps} durationInFrames={DMMV2CHECK_FRAMES} defaultProps={{audio: true}} />
 		{/* @dmm-compositions (add new episodes above this line) */}
 	</>
 );

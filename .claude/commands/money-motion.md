@@ -12,6 +12,56 @@ Read first, every run:
 
 Work from the repo root. Never publish or queue anything. The creator approves every episode.
 
+## v2 standard: Trial Reels, smooth voice, high retention (creator brief, 2026-12-30). This overrides anything below.
+Every new episode is `spec: "v2"` in `metadata.json`. DMM-001…019 stay v1 (450 frames) and are never re-rendered to v2.
+
+**Length and export**
+- Natural length, with no 15 s cap. Total frames = last spoken word + VO offset + **0.4 s lead-out**: `v2Frames()` in `components/V2.tsx`.
+- `timing.ts` exports `FRAMES`. Register the episode with `durationInFrames={FRAMES}`.
+- `metadata.json` gets `duration_frames` (and a `cover_frame` on the payoff frame).
+- Cut dead air: every beat earns its seconds.
+- Export: 1080×1920, 30 fps, H.264 High profile, CRF 18, yuv420p. `render.sh` does this for v2 and checks the profile.
+
+**Look**
+- Matte charcoal background (`CharcoalStage`, `dmm.v2`), crisp white sans-serif type, emerald accents.
+- High contrast, zero clutter. Key text and the CTA card stay inside the safe zone.
+
+**Voice**
+- Gio's ElevenLabs voice only.
+- `voice_tts.py` writes `voice_norm.wav`: a two-pass loudnorm of the untouched MP3 to **−14 LUFS**, true peak ≤ −1 dBTP.
+- Play it with `<Narration ep offset sfx />`. `metadata.narration.file` = `voice_norm.wav`; `source_file` = `voice.mp3`.
+- Sound effects: very subtle, ≥ 20 dB under the voice, fixed gain. **No music.**
+
+**Script (smooth delivery)**
+- 6th-grade reading level, peer to peer.
+- No filler: never "In today's world", "Let's dive in", "Unlock your financial future", "Game-changer".
+- Sentences of 6–12 words.
+- Put a natural pause (comma, em dash "—" or "...") right before a reveal or comparison number.
+- Spell ETF tickers with spaces (`V O O`, `S C H D`, `V T I`, `Q Q Q M`). Captions show them joined via `merge`.
+- Write numbers the way they are said, and check the cadence in the word timings.
+
+**5 beats**
+1. **Hook:** ≤ 10 words, plus a bold on-screen hook readable on frame 0. Open a curiosity gap or challenge a common mistake. No warm-up.
+2. **Setup / contrast:** say the two alternatives ("Two people", "Option A vs. Option B", "Instead of…").
+3. **Visual proof:** the math or mechanism step by step, side by side.
+   - Every number goes in `facts.ts`.
+   - Hypotheticals are labelled EXAMPLE.
+   - Never imply guaranteed returns.
+4. **"Aha" takeaway:** one plain sentence the viewer didn't know before, shown in words on screen. This is the save-worthy payoff frame, and it comes right before the CTA.
+5. **Value-linked CTA:** spoken and tied to the lesson. Example: "Save this before your next paycheck — and follow Stack With Gio for the next breakdown."
+   - On screen: the `CTACard` with FOLLOW STACK WITH GIO plus ONE action (SAVE FOR LATER / COMMENT "PLAN" / …).
+   - The lead-out is 0.4 s, so the card appears on the CTA sentence.
+
+**Motion and retention**
+- A visual state change every 1.5–2.5 s (highlight, counter tick, label pop, drift, bar growth). QC fails a static hold > 1.5 s.
+- Alternatives are never merged into one object: side by side, labelled, with icons.
+- Captions: `ChunkCaptions`/`buildChunks`: 1–3 words at a time (one line), synced to word timestamps, the active word in emerald. Use `merge` so a number is never split.
+- New metaphor and layout every episode (`dmm.mjs check` / `search` clean).
+
+**Scoring (adds to the rubric in §7)**
+- Hook Strength · Voice Smoothness/Pacing · Clarity · Educational Value / "Aha" Takeaway · Save-Worthiness · CTA.
+- The delivery message reports the exact duration and frame count, −14 LUFS and CRF 18.
+
 ## 0 · Gate the day (scheduled runs)
 - Run `node daily-money-motion/scripts/dmm.mjs due`. If the exit code is non-zero, stop silently: it isn't a production day.
 - Note the **hard stop**: `config.schedule.deliverBy` minus `production_limits.hard_stop_minutes_before_delivery` (America/New_York). At the hard stop, go straight to step 8 with whatever exists.
@@ -62,7 +112,7 @@ Work from the repo root. Never publish or queue anything. The creator approves e
 ## 7 · Gate (honest)
 - Write `episodes/<ID>/qc-report.md` with:
   - the automated table (copy `QC_AUTO.md`)
-  - human-judgment scores 1–10 for: **clarity (anybody gets the message; < 9 = NEEDS FIXING)**, hook, CTA, script and accuracy, voice clarity and timing, SFX levels, captions, visual quality, transitions and camera, layout and safe zones, payoff, technical, originality, likely retention
+  - human-judgment scores 1–10 for: **clarity (anybody gets the message; < 9 = NEEDS FIXING)**, hook strength, CTA (value-linked), script and accuracy, voice smoothness and pacing, SFX levels, captions, visual quality, transitions and camera, layout and safe zones, educational value / "aha" takeaway, save-worthiness, technical, originality, likely retention (v2: 15 rows; v1 episodes used 14)
   - the corrections made (with root causes)
   - remaining concerns and what was NOT verified, in particular: **"audio measured, not listened to"**
 - `dmm.mjs gate <ID> <avg score> <qc_auto.json> <clarity score>` → **READY FOR MY REVIEW** (avg ≥ 9, clarity ≥ 9 and 0 FAIL) or **NEEDS FIXING**. Never claim more than the gate gives.
@@ -74,7 +124,8 @@ Work from the repo root. Never publish or queue anything. The creator approves e
 - Then send ONE short message:
   - the label (READY FOR MY REVIEW / NEEDS FIXING)
   - title and hook, a one-line concept, and the score
-  - the voice/audio/1080×1920/30 fps/15.0 s confirmation
+  - the one-line takeaway (what the viewer learns)
+  - the confirmation: Stack voice at −14 LUFS, no music, 1080×1920, 30 fps, the exact duration and frame count, CRF 18 (v1: 15.0 s / 450 frames)
   - the top 3 corrections and the remaining concerns
 - **If the hard stop hit:** label the file "REVIEW PREVIEW — NOT FINISHED", say exactly what's unresolved, and set the status to NEEDS_FIXING.
 - **If no video exists at all** (for example a render failure), send a status report with the error and what was tried, and set the status to FAILED via `dmm.mjs status`.

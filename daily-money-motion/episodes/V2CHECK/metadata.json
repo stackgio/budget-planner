@@ -1,0 +1,26 @@
+{
+  "episode": "V2CHECK",
+  "note": "v2 pipeline self-test (not an episode; never delivered as one). Uses DMM-019's cached narration.",
+  "spec": "v2",
+  "composition": "DMMV2CHECK",
+  "duration_frames": 353,
+  "cover_frame": 333,
+  "narration": {
+    "voice_name": "Stack voice ",
+    "voice_id": "xwJCF4OpyrvnHPQlIyZD",
+    "model_id": "eleven_multilingual_v2",
+    "cache_key": "05f33ec1028f5394b324",
+    "file": "video/public/daily/voice/DMM-019/voice_norm.wav",
+    "duration_sec": 11.16,
+    "offset_sec": 0.2,
+    "script": "More than half of Americans feel overwhelmed by money. If that's you, you're not alone. Don't try to fix everything in 2027. Pick one goal and take one step. Comment your goal and follow for more.",
+    "source_file": "video/public/daily/voice/DMM-019/voice.mp3",
+    "gain_db": 0.0
+  },
+  "cta": {
+    "spoken": "Comment your goal and follow for more.",
+    "on_screen": "FOLLOW STACK WITH GIO \u00b7 COMMENT YOUR ONE GOAL FOR 2027"
+  },
+  "sfx_track": "public/daily/audio/dmm019-sfx-v01.wav",
+  "publishing": "OFF"
+}
