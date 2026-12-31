@@ -1,7 +1,7 @@
 import React from 'react';
 import {Rewind, VideoCamera} from '@phosphor-icons/react';
 import {AbsoluteFill} from 'remotion';
-import {At, Blur, C, Card, Glow, Pill, Ring, Rise, Slam, Spark, T, WinTile, clamp, io, mix, osc, out, pr, shake, spr, useT} from '../kit';
+import {At, Blur, C, Card, Glow, Pill, Ring, Rise, Slam, Spark, T, WinTile, clamp, io, mix, osc, pr, shake, spr, useT} from '../kit';
 
 export const Hook: React.FC = () => {
 	const {t, c} = useT();
@@ -74,7 +74,7 @@ export const Creator: React.FC = () => {
 					{[[36, 36, 0], [764, 36, 90], [764, 464, 180], [36, 464, 270]].map(([x, y, r], i) => <div key={i} style={{position: 'absolute', left: x, top: y, width: 60, height: 60, transform: `rotate(${r}deg)`, borderLeft: `6px solid ${C.mute}`, borderTop: `6px solid ${C.mute}`, borderTopLeftRadius: 16}} />)}
 					<div style={{position: 'absolute', left: 118, top: 50, display: 'flex', alignItems: 'center', gap: 16}}><div style={{width: 26, height: 26, borderRadius: 13, background: C.mint, opacity: Math.floor(t * 3) % 2 ? 0.25 : 1}} /><T size={38} w={700} ls={2}>REC</T></div>
 					<At x={430} y={225} s={spr(t, a + 0.02)}><VideoCamera size={210} weight="fill" color={C.ink} /></At>
-					{Array.from({length: 31}, (_, i) => { const h = 16 + Math.abs(Math.sin(i * 1.7 + t * 9) * Math.sin(i * 0.6 + t * 4.2)) * 118 * pr(t, a + 0.1, 0.4); return <div key={i} style={{position: 'absolute', left: 128 + i * 20, top: 420 - h / 2, width: 10, height: h, borderRadius: 5, background: i / 31 < pr(t, a, 1.6, (x) => clamp(x)) ? C.green : C.dim}} />; })}
+					{Array.from({length: 31}, (_, i) => { const h = 16 + Math.abs(Math.sin(i * 1.7 + t * 9) * Math.sin(i * 0.6 + t * 4.2)) * 118 * pr(t, a + 0.1, 0.4); return <div key={i} style={{position: 'absolute', left: 128 + i * 20, top: 420 - h / 2, width: 10, height: h, borderRadius: 5, background: i / 31 < pr(t, a, c('L2', 'content.', 0.4) - a, (x) => clamp(x)) ? C.green : C.dim}} />; })}
 					<AbsoluteFill style={{background: '#fff', opacity: flash * 0.75}} />
 				</Card>
 			</At>
@@ -82,7 +82,7 @@ export const Creator: React.FC = () => {
 			<Slam at={s2} y={1183} size={136} color={C.mint}>CONTENT</Slam>
 			<div style={{position: 'absolute', left: 150, width: 780, top: 1292, display: 'flex', alignItems: 'center', gap: 22}}>
 				<T size={42} w={800} color={C.mute}>2026</T>
-				<div style={{flex: 1, height: 18, borderRadius: 9, background: C.hair2}}><div style={{width: `${out((t - a) / 1.7) * 100}%`, height: '100%', borderRadius: 9, background: C.green, boxShadow: `0 0 30px ${C.green}`}} /></div>
+				<div style={{flex: 1, height: 18, borderRadius: 9, background: C.hair2}}><div style={{width: `${io((t - a) / (c('L2', 'content.', 0.3) - a)) * 100}%`, height: '100%', borderRadius: 9, background: C.green, boxShadow: `0 0 30px ${C.green}`}} /></div>
 			</div>
 		</AbsoluteFill>
 	);

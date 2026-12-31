@@ -11,7 +11,7 @@ export const META: VideoMeta = {
 	signatureMoves: ['locked bento board that unlocks', 'liquid-fill gauge', 'spreadsheet splits open to the ocean', 'passport stamp', 'before/after slider', 'timeline rail into 2027'],
 };
 
-/** Exactly as spoken in the takes. L2 is NOT in the audio (take 42 missing): see build_voice.py. */
+/** Exactly as spoken in the takes. */
 export const SCRIPT: ScriptLine[] = [
 	{id: 'L1', text: 'Before 2026 ends, I want to take a moment to look back at everything I accomplished this year.'},
 	{id: 'L2', text: 'First, I finally started creating content.'},

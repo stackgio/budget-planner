@@ -1,6 +1,6 @@
 # 2026 Recap: storyboard, sync map, export presets
 
-Composition `Recap2026` · 1080x1920 · 60 fps · 63.3 s · obsidian + emerald, Outfit type.
+Composition `Recap2026` · 1080x1920 · 60 fps · 64.3 s · obsidian + emerald, Outfit type.
 
 ## Files
 | Part | Path |
@@ -18,26 +18,26 @@ Composition `Recap2026` · 1080x1920 · 60 fps · 63.3 s · obsidian + emerald, 
 |---|---|---|---|---|---|
 | 00:00.00 | 0-116 | 1 Hook | hook | L1 | none |
 | 00:01.93 | 116-235 | 1 Hook | rewind | L1 "I want" | zoom |
-| 00:03.91 | 235-344 | 1 Hook | board | L1 "everything" | down |
-| 00:05.73 | 344-462 | 1 Hook | creator | L2 | zoom |
-| 00:07.70 | 462-605 | 2 Money stack | invested | L3 | left |
-| 00:10.08 | 605-796 | 2 Money stack | roth | L4 | left |
-| 00:13.26 | 796-935 | 2 Money stack | control | L5 | up |
-| 00:15.58 | 935-1024 | 2 Money stack | fund | L5 "built" | up |
-| 00:17.06 | 1024-1220 | 2 Money stack | dividends | L6 | left |
-| 00:20.33 | 1220-1396 | 2 Money stack | compounding | L7 | zoom |
-| 00:23.27 | 1396-1492 | 3 Milestone shift | cruise | L8 | split |
-| 00:24.87 | 1492-1583 | 3 Milestone shift | passport | L8 "visited" | up |
-| 00:26.39 | 1583-1859 | 3 Milestone shift | smallwins | L9 | zoom |
-| 00:30.98 | 1859-2086 | 4 Reflection | compare | L10 | left |
-| 00:34.76 | 2086-2189 | 4 Reflection | proud | L11 | zoom |
-| 00:36.48 | 2189-2440 | 4 Reflection | zone | L12 | down |
-| 00:40.66 | 2440-2773 | 5 2027 carryover | rail | L13 | left |
-| 00:46.21 | 2773-3133 | 6 Comment CTA | bubbles | L14 | up |
-| 00:52.21 | 3133-3241 | 6 Comment CTA | comments | L15 | zoom |
-| 00:54.02 | 3241-3583 | 6 Comment CTA | cta | L16 | up |
-| 00:59.71 | 3583-3684 | 7 Outro | seeyou | L17 | zoom |
-| 01:01.39 | 3684-3796 | 7 Outro | lockup | L17 "for an" | up |
+| 00:03.91 | 235-342 | 1 Hook | board | L1 "everything" | down |
+| 00:05.70 | 342-526 | 1 Hook | creator | L2 | zoom |
+| 00:08.77 | 526-669 | 2 Money stack | invested | L3 | left |
+| 00:11.15 | 669-860 | 2 Money stack | roth | L4 | left |
+| 00:14.33 | 860-999 | 2 Money stack | control | L5 | up |
+| 00:16.65 | 999-1088 | 2 Money stack | fund | L5 "built" | up |
+| 00:18.13 | 1088-1284 | 2 Money stack | dividends | L6 | left |
+| 00:21.40 | 1284-1460 | 2 Money stack | compounding | L7 | zoom |
+| 00:24.34 | 1460-1556 | 3 Milestone shift | cruise | L8 | split |
+| 00:25.94 | 1556-1648 | 3 Milestone shift | passport | L8 "visited" | up |
+| 00:27.46 | 1648-1923 | 3 Milestone shift | smallwins | L9 | zoom |
+| 00:32.05 | 1923-2150 | 4 Reflection | compare | L10 | left |
+| 00:35.83 | 2150-2253 | 4 Reflection | proud | L11 | zoom |
+| 00:37.55 | 2253-2504 | 4 Reflection | zone | L12 | down |
+| 00:41.73 | 2504-2837 | 5 2027 carryover | rail | L13 | left |
+| 00:47.28 | 2837-3197 | 6 Comment CTA | bubbles | L14 | up |
+| 00:53.28 | 3197-3306 | 6 Comment CTA | comments | L15 | zoom |
+| 00:55.09 | 3306-3647 | 6 Comment CTA | cta | L16 | up |
+| 01:00.78 | 3647-3748 | 7 Outro | seeyou | L17 | zoom |
+| 01:02.46 | 3748-3860 | 7 Outro | lockup | L17 "for an" | up |
 
 Motion: springs use damping 0.6 (about 9.5% overshoot). Camera moves last 0.34 s with directional blur, and cuts land 0.1 s before the trigger word.
 
@@ -45,14 +45,11 @@ Motion: springs use damping 0.6 (about 9.5% overshoot). Camera moves last 0.34 s
 - Hero text sits between y=290 and y=1340. Captions are centred at y=1428. The top 14% and bottom 22% hold no text.
 - Captions: Outfit 800, 68 px, up to 4 words, active word `#34D399`, dark pill behind so they stay readable on the emerald and white shots.
 
-## Missing take 42
-"First, I finally started creating content" was not in the uploaded takes. That moment is a 2.0 s beat with sound effects and on-screen text, and no voice.
-To add it, save the recording as `public/voice/recap-2026/takes/take_42.m4a`, then from `video/`:
+## Rebuild the voice
+All nine takes (41-49) are used. The raw takes are not in git because this repository is public: put them back in `public/voice/recap-2026/takes/` as `take_41.m4a` ... `take_49.m4a`, then from `video/`:
 ```
 python3 src/videos/recap-2026/build_voice.py && bash src/videos/recap-2026/render.sh
 ```
-Every cut, caption and sound re-times itself.
-The raw takes are not in git because this repository is public. In a fresh checkout, put takes 41 and 43-49 back in that folder first.
 
 ## If you ever use a synthetic voice
 Spell these so they are read correctly: Roth IRA = "Roth eye-ar-ay" · ETF = "ee-tee-eff" · $10,000 = "ten thousand dollars" · 2026 = "twenty twenty-six". The current video uses the real voice and shows no ticker.
