@@ -24,3 +24,7 @@
 ## 2026-12-27 additions
 - Trial #1 at 65h: FB 29.9K plays and 135 followers, while IG stalled at ~1K. Open question: is the receipt format FB-native, or did IG's distribution just miss it? A second receipt (different ETF) would test it. Gio's FB comments (8) may name which ETF.
 - Seed: "money apps toolkit" (Eman, 46 saves/1K). Needs brand-neutral framing; no endorsements.
+
+## 2026-12-31 additions
+- Seed: "2027 money checklist / first-week-of-January setup" as a savable checklist. Anissa's monthly-goals list got 22 saves/1K and Mikey's goals post 11.6/1K. It needs verified 2027 numbers (IRS limits) if any figures are used.
+- Seed: ETF overlap ("you might own Apple 3 times"). Gio's 12-29 post hit 42.5 saves/1K and 15.4 shares/1K on IG, and 121 followers on FB. Strong candidate for Trial #3 as a faceless overlap visual (verify holdings from fund pages).

@@ -13,3 +13,7 @@ trial,platform,checkin,checked_at,age_hours,views_or_plays,shares,saves,follower
 1,fb,72h (early),2026-12-27T16:21Z,65,29932,27,,135,12.2,,"25x median plays (p90 32,736); followers/1K 4.5 (median 2.82); shares/1K 0.9 (median 3.32); replays/play 0.37 (median 0.18); 44% watched; comments 8. Slowing (+4.7K in 24h)."
 1,ig,72h (late),2026-12-28T15:25Z,88,1006,0,5,,11.1,0.560,"Monday snapshot. 0.53x median (1,895); flat since 41h. Hypothesis (saves >= 26/1K) missed on IG."
 1,fb,72h (late),2026-12-28T15:25Z,88,31621,27,,145,12.3,,"18x median plays (1,756); followers/1K 4.6 (median 2.72, p75 5.69); replays/play 0.37 (p90); 44% watched; comments 9. Plateauing (+1.7K in 23h)."
+1,ig,7d (early),2026-12-31T16:21Z,161,1006,0,5,,11.1,0.560,"Windsor cache (refresh not on plan). Flat since 41h. 0.53x median (1,895). shares 0; saves/1K 5.0. IG miss confirmed."
+1,fb,7d (early),2026-12-31T16:21Z,161,33088,28,,158,12.3,,"18.8x median plays (1,756); followers/1K 4.78 (median 2.72, p75 5.69); shares/1K 0.85; replays/play 0.37; 44% watched; comments 9. Plateaued (+1.5K in 3 days). FB win."
+2,ig,24h (early),2026-12-31T16:21Z,16,248,0,0,,5.9,0.733,"Posted 2026-12-31T00:31Z (IG Dhl8b62qc_7). Windsor cache, age unknown. 0.13x median at 16h; skip 0.733 (median 0.573); 1 comment. Early and weak; recheck at 72h before judging."
+2,fb,24h (early),2026-12-31T16:21Z,16,1567,0,,0,6.7,,"Posted 2026-12-31T00:31Z (FB reel 29452973754405717). 0.89x median plays at 16h; 0 followers; replays/play 0.16; 21% watched; 10 reactions. Early; recheck at 72h."

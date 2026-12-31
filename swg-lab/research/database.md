@@ -165,3 +165,21 @@ Medians use Dec 2026 posts by the creator in the same pull (pinned older videos 
 - Now 136,352 plays (15.5×), 4,913 saves. Still growing at 5 days.
 ### emandalio: "five index funds I'd look into on Charles Schwab" · 2026-12-24
 - 5,841 plays (0.7×). **A named-fund list underperformed for Eman** even though it's on-niche. Useful contrast: framing (starting over / toolkit) beats a plain fund list.
+
+## 2026-12-31 research pass (Firecrawl scrapecreators TikTok, 2 credits)
+### anissaayla: no new outliers
+- Nothing has been posted since 12-22 in this pull. The recent median is ~13.1K, ignoring the pinned 2025 post. The first-apartment pair (12-18/19: 69.6K / 81.9K) has kept growing and is already logged.
+- "50 goals for each month in 2027" (12-22) is now 10,186 plays (0.8×) with 221 saves (22/1K). Low reach but high save ratio for her.
+### mikeycaloca: no ≥3× outliers (recent median ~13.2K)
+- Top: "What's y'all goal for 27?" (12-26) · https://www.tiktok.com/@mikeycaloca/video/7723764178179214622 · 25,042 plays (1.9×) · 290 saves (11.6/1K).
+- Standout save ratio: "Promise this works" (12-24) · https://www.tiktok.com/@mikeycaloca/video/7722968626675928351 · 9,781 plays (0.7×) · 286 saves (29/1K). The caption doesn't say what it is: content not verified.
+- **Lesson:** new-year goal content gets above-normal saves for both seed creators but not above-normal reach. A "2027 money checklist" fits Stack With Gio as save bait, timed for the first week of January.
+
+## Gio's own signal (Windsor, 2026-12-31, cached)
+- 12-29 "4 ETFs I'd research first in 2027" (67 s, ranking/overlap):
+  - IG 1,106 views, **47 saves (42.5/1K), 17 shares (15.4/1K)**, skip 0.419, 27.5 s watch. Best IG save + share ratios of the month.
+  - FB 30,898 plays, 121 followers.
+  - The ETF-overlap angle wins on both platforms.
+- 12-30 brokerage tier list (87 s): IG 2,324 views, 36 saves (15.5/1K). FB 1,380 plays, 0 followers.
+- 12-28 $10K VOO 2026 rollercoaster (24 s): IG 3,175 views but only 5 saves. FB 16,285 plays.
+- Trial #2 at 16h: IG 248 / skip 0.733, FB 1,567 plays. Gio rewrote both captions (no "VOO is two of these" cover line visible in the caption). Too early to judge.
