@@ -1,0 +1,2115 @@
+{
+ "fps": 60,
+ "durationSec": 63.263,
+ "durationFrames": 3796,
+ "shots": [
+  {
+   "shot": "hook",
+   "scene": "1 Hook",
+   "trigger": "L1",
+   "transition": "none",
+   "inSec": 0,
+   "outSec": 1.93,
+   "inFrame": 0,
+   "outFrame": 116
+  },
+  {
+   "shot": "rewind",
+   "scene": "1 Hook",
+   "trigger": "L1 \"I want\"",
+   "transition": "zoom",
+   "inSec": 1.93,
+   "outSec": 3.91,
+   "inFrame": 116,
+   "outFrame": 235
+  },
+  {
+   "shot": "board",
+   "scene": "1 Hook",
+   "trigger": "L1 \"everything\"",
+   "transition": "down",
+   "inSec": 3.91,
+   "outSec": 5.73,
+   "inFrame": 235,
+   "outFrame": 344
+  },
+  {
+   "shot": "creator",
+   "scene": "1 Hook",
+   "trigger": "L2",
+   "transition": "zoom",
+   "inSec": 5.73,
+   "outSec": 7.7,
+   "inFrame": 344,
+   "outFrame": 462
+  },
+  {
+   "shot": "invested",
+   "scene": "2 Money stack",
+   "trigger": "L3",
+   "transition": "left",
+   "inSec": 7.7,
+   "outSec": 10.08,
+   "inFrame": 462,
+   "outFrame": 605
+  },
+  {
+   "shot": "roth",
+   "scene": "2 Money stack",
+   "trigger": "L4",
+   "transition": "left",
+   "inSec": 10.08,
+   "outSec": 13.26,
+   "inFrame": 605,
+   "outFrame": 796
+  },
+  {
+   "shot": "control",
+   "scene": "2 Money stack",
+   "trigger": "L5",
+   "transition": "up",
+   "inSec": 13.26,
+   "outSec": 15.581,
+   "inFrame": 796,
+   "outFrame": 935
+  },
+  {
+   "shot": "fund",
+   "scene": "2 Money stack",
+   "trigger": "L5 \"built\"",
+   "transition": "up",
+   "inSec": 15.581,
+   "outSec": 17.061,
+   "inFrame": 935,
+   "outFrame": 1024
+  },
+  {
+   "shot": "dividends",
+   "scene": "2 Money stack",
+   "trigger": "L6",
+   "transition": "left",
+   "inSec": 17.061,
+   "outSec": 20.331,
+   "inFrame": 1024,
+   "outFrame": 1220
+  },
+  {
+   "shot": "compounding",
+   "scene": "2 Money stack",
+   "trigger": "L7",
+   "transition": "zoom",
+   "inSec": 20.331,
+   "outSec": 23.271,
+   "inFrame": 1220,
+   "outFrame": 1396
+  },
+  {
+   "shot": "cruise",
+   "scene": "3 Milestone shift",
+   "trigger": "L8",
+   "transition": "split",
+   "inSec": 23.271,
+   "outSec": 24.871,
+   "inFrame": 1396,
+   "outFrame": 1492
+  },
+  {
+   "shot": "passport",
+   "scene": "3 Milestone shift",
+   "trigger": "L8 \"visited\"",
+   "transition": "up",
+   "inSec": 24.871,
+   "outSec": 26.391,
+   "inFrame": 1492,
+   "outFrame": 1583
+  },
+  {
+   "shot": "smallwins",
+   "scene": "3 Milestone shift",
+   "trigger": "L9",
+   "transition": "zoom",
+   "inSec": 26.391,
+   "outSec": 30.981,
+   "inFrame": 1583,
+   "outFrame": 1859
+  },
+  {
+   "shot": "compare",
+   "scene": "4 Reflection",
+   "trigger": "L10",
+   "transition": "left",
+   "inSec": 30.981,
+   "outSec": 34.761,
+   "inFrame": 1859,
+   "outFrame": 2086
+  },
+  {
+   "shot": "proud",
+   "scene": "4 Reflection",
+   "trigger": "L11",
+   "transition": "zoom",
+   "inSec": 34.761,
+   "outSec": 36.481,
+   "inFrame": 2086,
+   "outFrame": 2189
+  },
+  {
+   "shot": "zone",
+   "scene": "4 Reflection",
+   "trigger": "L12",
+   "transition": "down",
+   "inSec": 36.481,
+   "outSec": 40.663,
+   "inFrame": 2189,
+   "outFrame": 2440
+  },
+  {
+   "shot": "rail",
+   "scene": "5 2027 carryover",
+   "trigger": "L13",
+   "transition": "left",
+   "inSec": 40.663,
+   "outSec": 46.213,
+   "inFrame": 2440,
+   "outFrame": 2773
+  },
+  {
+   "shot": "bubbles",
+   "scene": "6 Comment CTA",
+   "trigger": "L14",
+   "transition": "up",
+   "inSec": 46.213,
+   "outSec": 52.213,
+   "inFrame": 2773,
+   "outFrame": 3133
+  },
+  {
+   "shot": "comments",
+   "scene": "6 Comment CTA",
+   "trigger": "L15",
+   "transition": "zoom",
+   "inSec": 52.213,
+   "outSec": 54.023,
+   "inFrame": 3133,
+   "outFrame": 3241
+  },
+  {
+   "shot": "cta",
+   "scene": "6 Comment CTA",
+   "trigger": "L16",
+   "transition": "up",
+   "inSec": 54.023,
+   "outSec": 59.713,
+   "inFrame": 3241,
+   "outFrame": 3583
+  },
+  {
+   "shot": "seeyou",
+   "scene": "7 Outro",
+   "trigger": "L17",
+   "transition": "zoom",
+   "inSec": 59.713,
+   "outSec": 61.393,
+   "inFrame": 3583,
+   "outFrame": 3684
+  },
+  {
+   "shot": "lockup",
+   "scene": "7 Outro",
+   "trigger": "L17 \"for an\"",
+   "transition": "up",
+   "inSec": 61.393,
+   "outSec": 63.263,
+   "inFrame": 3684,
+   "outFrame": 3796
+  }
+ ],
+ "sfx": [
+  {
+   "sec": 0.02,
+   "frame": 1,
+   "name": "sub",
+   "volume": 0.95
+  },
+  {
+   "sec": 1.39,
+   "frame": 83,
+   "name": "stamp",
+   "volume": 0.6
+  },
+  {
+   "sec": 1.88,
+   "frame": 113,
+   "name": "tape",
+   "volume": 0.7
+  },
+  {
+   "sec": 3.71,
+   "frame": 223,
+   "name": "whoosh-low",
+   "volume": 0.5
+  },
+  {
+   "sec": 3.96,
+   "frame": 238,
+   "name": "tick",
+   "volume": 0.7
+  },
+  {
+   "sec": 4.03,
+   "frame": 242,
+   "name": "tick",
+   "volume": 0.7
+  },
+  {
+   "sec": 4.1,
+   "frame": 246,
+   "name": "tick",
+   "volume": 0.7
+  },
+  {
+   "sec": 4.17,
+   "frame": 250,
+   "name": "tick",
+   "volume": 0.7
+  },
+  {
+   "sec": 4.24,
+   "frame": 254,
+   "name": "tick",
+   "volume": 0.7
+  },
+  {
+   "sec": 4.31,
+   "frame": 259,
+   "name": "tick",
+   "volume": 0.7
+  },
+  {
+   "sec": 4.73,
+   "frame": 284,
+   "name": "lock",
+   "volume": 0.45
+  },
+  {
+   "sec": 4.73,
+   "frame": 284,
+   "name": "riser",
+   "volume": 0.35
+  },
+  {
+   "sec": 5.73,
+   "frame": 344,
+   "name": "sub",
+   "volume": 0.8
+  },
+  {
+   "sec": 6.03,
+   "frame": 362,
+   "name": "rec",
+   "volume": 0.8
+  },
+  {
+   "sec": 6.58,
+   "frame": 395,
+   "name": "shutter",
+   "volume": 0.8
+  },
+  {
+   "sec": 7.18,
+   "frame": 431,
+   "name": "chime",
+   "volume": 0.75
+  },
+  {
+   "sec": 7.5,
+   "frame": 450,
+   "name": "whoosh",
+   "volume": 0.5
+  },
+  {
+   "sec": 8.18,
+   "frame": 491,
+   "name": "tick",
+   "volume": 0.75
+  },
+  {
+   "sec": 8.285,
+   "frame": 497,
+   "name": "tick",
+   "volume": 0.75
+  },
+  {
+   "sec": 8.39,
+   "frame": 503,
+   "name": "tick",
+   "volume": 0.75
+  },
+  {
+   "sec": 8.495,
+   "frame": 510,
+   "name": "tick",
+   "volume": 0.75
+  },
+  {
+   "sec": 8.6,
+   "frame": 516,
+   "name": "tick",
+   "volume": 0.75
+  },
+  {
+   "sec": 8.705,
+   "frame": 522,
+   "name": "tick",
+   "volume": 0.75
+  },
+  {
+   "sec": 8.81,
+   "frame": 529,
+   "name": "tick",
+   "volume": 0.75
+  },
+  {
+   "sec": 8.915,
+   "frame": 535,
+   "name": "tick",
+   "volume": 0.75
+  },
+  {
+   "sec": 9.02,
+   "frame": 541,
+   "name": "tick",
+   "volume": 0.75
+  },
+  {
+   "sec": 9.125,
+   "frame": 548,
+   "name": "tick",
+   "volume": 0.75
+  },
+  {
+   "sec": 9.22,
+   "frame": 553,
+   "name": "sub",
+   "volume": 0.6
+  },
+  {
+   "sec": 9.24,
+   "frame": 554,
+   "name": "chime",
+   "volume": 0.65
+  },
+  {
+   "sec": 9.88,
+   "frame": 593,
+   "name": "whoosh",
+   "volume": 0.5
+  },
+  {
+   "sec": 10.64,
+   "frame": 638,
+   "name": "flip",
+   "volume": 0.8
+  },
+  {
+   "sec": 11.02,
+   "frame": 661,
+   "name": "ding",
+   "volume": 0.6
+  },
+  {
+   "sec": 12.24,
+   "frame": 734,
+   "name": "coin",
+   "volume": 0.42
+  },
+  {
+   "sec": 12.44,
+   "frame": 746,
+   "name": "coin",
+   "volume": 0.42
+  },
+  {
+   "sec": 12.64,
+   "frame": 758,
+   "name": "coin",
+   "volume": 0.42
+  },
+  {
+   "sec": 12.84,
+   "frame": 770,
+   "name": "coin",
+   "volume": 0.42
+  },
+  {
+   "sec": 13.04,
+   "frame": 782,
+   "name": "coin",
+   "volume": 0.42
+  },
+  {
+   "sec": 13.06,
+   "frame": 784,
+   "name": "whoosh-low",
+   "volume": 0.5
+  },
+  {
+   "sec": 14.141,
+   "frame": 848,
+   "name": "lock",
+   "volume": 0.7
+  },
+  {
+   "sec": 15.381,
+   "frame": 923,
+   "name": "whoosh-low",
+   "volume": 0.5
+  },
+  {
+   "sec": 15.681,
+   "frame": 941,
+   "name": "liquid",
+   "volume": 0.75
+  },
+  {
+   "sec": 16.521,
+   "frame": 991,
+   "name": "chime",
+   "volume": 0.6
+  },
+  {
+   "sec": 16.861,
+   "frame": 1012,
+   "name": "whoosh",
+   "volume": 0.5
+  },
+  {
+   "sec": 17.721,
+   "frame": 1063,
+   "name": "coin",
+   "volume": 0.5
+  },
+  {
+   "sec": 18.021,
+   "frame": 1081,
+   "name": "coin",
+   "volume": 0.55
+  },
+  {
+   "sec": 18.561,
+   "frame": 1114,
+   "name": "coin",
+   "volume": 0.5
+  },
+  {
+   "sec": 19.481,
+   "frame": 1169,
+   "name": "coin",
+   "volume": 0.55
+  },
+  {
+   "sec": 20.131,
+   "frame": 1208,
+   "name": "whoosh-low",
+   "volume": 0.5
+  },
+  {
+   "sec": 20.631,
+   "frame": 1238,
+   "name": "pop",
+   "volume": 0.5
+  },
+  {
+   "sec": 21.761,
+   "frame": 1306,
+   "name": "riser",
+   "volume": 0.4
+  },
+  {
+   "sec": 23.051,
+   "frame": 1383,
+   "name": "ding",
+   "volume": 0.6
+  },
+  {
+   "sec": 23.171,
+   "frame": 1390,
+   "name": "sub",
+   "volume": 0.75
+  },
+  {
+   "sec": 23.171,
+   "frame": 1390,
+   "name": "wave",
+   "volume": 0.8
+  },
+  {
+   "sec": 23.961,
+   "frame": 1438,
+   "name": "horn",
+   "volume": 0.6
+  },
+  {
+   "sec": 24.671,
+   "frame": 1480,
+   "name": "whoosh",
+   "volume": 0.45
+  },
+  {
+   "sec": 25.531,
+   "frame": 1532,
+   "name": "stamp",
+   "volume": 1
+  },
+  {
+   "sec": 26.141,
+   "frame": 1568,
+   "name": "ding",
+   "volume": 0.45
+  },
+  {
+   "sec": 26.191,
+   "frame": 1571,
+   "name": "whoosh-low",
+   "volume": 0.5
+  },
+  {
+   "sec": 29.001,
+   "frame": 1740,
+   "name": "pop",
+   "volume": 0.45
+  },
+  {
+   "sec": 29.101,
+   "frame": 1746,
+   "name": "pop",
+   "volume": 0.45
+  },
+  {
+   "sec": 29.201,
+   "frame": 1752,
+   "name": "pop",
+   "volume": 0.45
+  },
+  {
+   "sec": 29.301,
+   "frame": 1758,
+   "name": "pop",
+   "volume": 0.45
+  },
+  {
+   "sec": 29.401,
+   "frame": 1764,
+   "name": "pop",
+   "volume": 0.45
+  },
+  {
+   "sec": 29.501,
+   "frame": 1770,
+   "name": "pop",
+   "volume": 0.45
+  },
+  {
+   "sec": 30.111,
+   "frame": 1807,
+   "name": "chime",
+   "volume": 0.45
+  },
+  {
+   "sec": 30.781,
+   "frame": 1847,
+   "name": "whoosh",
+   "volume": 0.5
+  },
+  {
+   "sec": 33.561,
+   "frame": 2014,
+   "name": "flip",
+   "volume": 0.6
+  },
+  {
+   "sec": 34.16,
+   "frame": 2050,
+   "name": "whoosh",
+   "volume": 0.5
+  },
+  {
+   "sec": 34.43,
+   "frame": 2066,
+   "name": "ding",
+   "volume": 0.4
+  },
+  {
+   "sec": 34.561,
+   "frame": 2074,
+   "name": "whoosh-low",
+   "volume": 0.5
+  },
+  {
+   "sec": 35.601,
+   "frame": 2136,
+   "name": "sub",
+   "volume": 0.9
+  },
+  {
+   "sec": 35.651,
+   "frame": 2139,
+   "name": "chime",
+   "volume": 0.5
+  },
+  {
+   "sec": 36.281,
+   "frame": 2177,
+   "name": "whoosh",
+   "volume": 0.4
+  },
+  {
+   "sec": 36.981,
+   "frame": 2219,
+   "name": "tick",
+   "volume": 0.8
+  },
+  {
+   "sec": 37.241,
+   "frame": 2234,
+   "name": "tick",
+   "volume": 0.8
+  },
+  {
+   "sec": 37.741,
+   "frame": 2264,
+   "name": "whoosh",
+   "volume": 0.55
+  },
+  {
+   "sec": 38.281,
+   "frame": 2297,
+   "name": "pop",
+   "volume": 0.6
+  },
+  {
+   "sec": 39.501,
+   "frame": 2370,
+   "name": "ding",
+   "volume": 0.5
+  },
+  {
+   "sec": 40.463,
+   "frame": 2428,
+   "name": "whoosh",
+   "volume": 0.5
+  },
+  {
+   "sec": 41.623,
+   "frame": 2497,
+   "name": "lock",
+   "volume": 0.5
+  },
+  {
+   "sec": 42.083,
+   "frame": 2525,
+   "name": "lock",
+   "volume": 0.5
+  },
+  {
+   "sec": 42.723,
+   "frame": 2563,
+   "name": "lock",
+   "volume": 0.5
+  },
+  {
+   "sec": 42.853,
+   "frame": 2571,
+   "name": "riser",
+   "volume": 0.45
+  },
+  {
+   "sec": 43.383,
+   "frame": 2603,
+   "name": "lock",
+   "volume": 0.5
+  },
+  {
+   "sec": 43.903,
+   "frame": 2634,
+   "name": "sub",
+   "volume": 0.95
+  },
+  {
+   "sec": 43.963,
+   "frame": 2638,
+   "name": "chime",
+   "volume": 0.6
+  },
+  {
+   "sec": 45.303,
+   "frame": 2718,
+   "name": "whoosh",
+   "volume": 0.4
+  },
+  {
+   "sec": 45.603,
+   "frame": 2736,
+   "name": "ding",
+   "volume": 0.45
+  },
+  {
+   "sec": 46.013,
+   "frame": 2761,
+   "name": "whoosh-low",
+   "volume": 0.5
+  },
+  {
+   "sec": 46.313,
+   "frame": 2779,
+   "name": "pop",
+   "volume": 0.5
+  },
+  {
+   "sec": 46.973,
+   "frame": 2818,
+   "name": "pop",
+   "volume": 0.5
+  },
+  {
+   "sec": 47.333,
+   "frame": 2840,
+   "name": "pop",
+   "volume": 0.5
+  },
+  {
+   "sec": 47.893,
+   "frame": 2874,
+   "name": "pop",
+   "volume": 0.5
+  },
+  {
+   "sec": 48.333,
+   "frame": 2900,
+   "name": "pop",
+   "volume": 0.5
+  },
+  {
+   "sec": 49.053,
+   "frame": 2943,
+   "name": "pop",
+   "volume": 0.5
+  },
+  {
+   "sec": 50.223,
+   "frame": 3013,
+   "name": "whoosh-low",
+   "volume": 0.45
+  },
+  {
+   "sec": 51.373,
+   "frame": 3082,
+   "name": "sub",
+   "volume": 0.55
+  },
+  {
+   "sec": 52.013,
+   "frame": 3121,
+   "name": "whoosh",
+   "volume": 0.5
+  },
+  {
+   "sec": 53.053,
+   "frame": 3183,
+   "name": "pop",
+   "volume": 0.6
+  },
+  {
+   "sec": 53.353,
+   "frame": 3201,
+   "name": "ding",
+   "volume": 0.45
+  },
+  {
+   "sec": 53.823,
+   "frame": 3229,
+   "name": "whoosh-low",
+   "volume": 0.5
+  },
+  {
+   "sec": 55.023,
+   "frame": 3301,
+   "name": "stamp",
+   "volume": 0.45
+  },
+  {
+   "sec": 57.283,
+   "frame": 3437,
+   "name": "tick",
+   "volume": 0.8
+  },
+  {
+   "sec": 58.803,
+   "frame": 3528,
+   "name": "chime",
+   "volume": 0.6
+  },
+  {
+   "sec": 59.513,
+   "frame": 3571,
+   "name": "whoosh",
+   "volume": 0.5
+  },
+  {
+   "sec": 60.763,
+   "frame": 3646,
+   "name": "lock",
+   "volume": 0.6
+  },
+  {
+   "sec": 61.033,
+   "frame": 3662,
+   "name": "sub",
+   "volume": 0.75
+  },
+  {
+   "sec": 61.193,
+   "frame": 3672,
+   "name": "whoosh-low",
+   "volume": 0.4
+  },
+  {
+   "sec": 62.153,
+   "frame": 3729,
+   "name": "ding",
+   "volume": 0.35
+  }
+ ],
+ "words": [
+  {
+   "line": "L1",
+   "text": "Before",
+   "start": 0.19,
+   "end": 0.51
+  },
+  {
+   "line": "L1",
+   "text": "2026",
+   "start": 0.59,
+   "end": 1.27
+  },
+  {
+   "line": "L1",
+   "text": "ends,",
+   "start": 1.41,
+   "end": 1.79
+  },
+  {
+   "line": "L1",
+   "text": "I",
+   "start": 2.03,
+   "end": 2.11
+  },
+  {
+   "line": "L1",
+   "text": "want",
+   "start": 2.15,
+   "end": 2.23
+  },
+  {
+   "line": "L1",
+   "text": "to",
+   "start": 2.25,
+   "end": 2.31
+  },
+  {
+   "line": "L1",
+   "text": "take",
+   "start": 2.35,
+   "end": 2.47
+  },
+  {
+   "line": "L1",
+   "text": "a",
+   "start": 2.53,
+   "end": 2.59
+  },
+  {
+   "line": "L1",
+   "text": "moment",
+   "start": 2.65,
+   "end": 3.01
+  },
+  {
+   "line": "L1",
+   "text": "to",
+   "start": 3.27,
+   "end": 3.41
+  },
+  {
+   "line": "L1",
+   "text": "look",
+   "start": 3.45,
+   "end": 3.59
+  },
+  {
+   "line": "L1",
+   "text": "back",
+   "start": 3.65,
+   "end": 3.79
+  },
+  {
+   "line": "L1",
+   "text": "at",
+   "start": 3.81,
+   "end": 3.93
+  },
+  {
+   "line": "L1",
+   "text": "everything",
+   "start": 4.01,
+   "end": 4.45
+  },
+  {
+   "line": "L1",
+   "text": "I",
+   "start": 4.55,
+   "end": 4.59
+  },
+  {
+   "line": "L1",
+   "text": "accomplished",
+   "start": 4.63,
+   "end": 5.03
+  },
+  {
+   "line": "L1",
+   "text": "this",
+   "start": 5.09,
+   "end": 5.23
+  },
+  {
+   "line": "L1",
+   "text": "year.",
+   "start": 5.27,
+   "end": 5.47
+  },
+  {
+   "line": "L2",
+   "text": "First,",
+   "start": 5.83,
+   "end": 6.043
+  },
+  {
+   "line": "L2",
+   "text": "I",
+   "start": 6.08,
+   "end": 6.293
+  },
+  {
+   "line": "L2",
+   "text": "finally",
+   "start": 6.33,
+   "end": 6.543
+  },
+  {
+   "line": "L2",
+   "text": "started",
+   "start": 6.58,
+   "end": 6.793
+  },
+  {
+   "line": "L2",
+   "text": "creating",
+   "start": 6.83,
+   "end": 7.043
+  },
+  {
+   "line": "L2",
+   "text": "content.",
+   "start": 7.08,
+   "end": 7.293
+  },
+  {
+   "line": "L3",
+   "text": "I",
+   "start": 7.8,
+   "end": 7.88
+  },
+  {
+   "line": "L3",
+   "text": "invested",
+   "start": 7.94,
+   "end": 8.58
+  },
+  {
+   "line": "L3",
+   "text": "$10,000.",
+   "start": 8.82,
+   "end": 9.94
+  },
+  {
+   "line": "L4",
+   "text": "I",
+   "start": 10.18,
+   "end": 10.26
+  },
+  {
+   "line": "L4",
+   "text": "opened",
+   "start": 10.34,
+   "end": 10.6
+  },
+  {
+   "line": "L4",
+   "text": "a",
+   "start": 10.64,
+   "end": 10.7
+  },
+  {
+   "line": "L4",
+   "text": "Roth",
+   "start": 10.74,
+   "end": 10.92
+  },
+  {
+   "line": "L4",
+   "text": "IRA",
+   "start": 11.02,
+   "end": 11.4
+  },
+  {
+   "line": "L4",
+   "text": "and",
+   "start": 11.64,
+   "end": 11.74
+  },
+  {
+   "line": "L4",
+   "text": "started",
+   "start": 11.82,
+   "end": 12.12
+  },
+  {
+   "line": "L4",
+   "text": "investing",
+   "start": 12.2,
+   "end": 12.72
+  },
+  {
+   "line": "L4",
+   "text": "in",
+   "start": 12.8,
+   "end": 12.9
+  },
+  {
+   "line": "L4",
+   "text": "it.",
+   "start": 12.96,
+   "end": 13.12
+  },
+  {
+   "line": "L5",
+   "text": "I",
+   "start": 13.36,
+   "end": 13.421
+  },
+  {
+   "line": "L5",
+   "text": "became",
+   "start": 13.481,
+   "end": 13.801
+  },
+  {
+   "line": "L5",
+   "text": "more",
+   "start": 13.861,
+   "end": 14.041
+  },
+  {
+   "line": "L5",
+   "text": "responsible",
+   "start": 14.041,
+   "end": 14.621
+  },
+  {
+   "line": "L5",
+   "text": "with",
+   "start": 14.661,
+   "end": 14.761
+  },
+  {
+   "line": "L5",
+   "text": "my",
+   "start": 14.821,
+   "end": 14.961
+  },
+  {
+   "line": "L5",
+   "text": "money",
+   "start": 15.021,
+   "end": 15.321
+  },
+  {
+   "line": "L5",
+   "text": "and",
+   "start": 15.521,
+   "end": 15.641
+  },
+  {
+   "line": "L5",
+   "text": "built",
+   "start": 15.681,
+   "end": 15.821
+  },
+  {
+   "line": "L5",
+   "text": "my",
+   "start": 15.861,
+   "end": 15.961
+  },
+  {
+   "line": "L5",
+   "text": "emergency",
+   "start": 16.021,
+   "end": 16.541
+  },
+  {
+   "line": "L5",
+   "text": "fund.",
+   "start": 16.641,
+   "end": 16.921
+  },
+  {
+   "line": "L6",
+   "text": "I",
+   "start": 17.161,
+   "end": 17.261
+  },
+  {
+   "line": "L6",
+   "text": "also",
+   "start": 17.361,
+   "end": 17.641
+  },
+  {
+   "line": "L6",
+   "text": "started",
+   "start": 17.721,
+   "end": 17.981
+  },
+  {
+   "line": "L6",
+   "text": "receiving",
+   "start": 18.021,
+   "end": 18.481
+  },
+  {
+   "line": "L6",
+   "text": "dividends",
+   "start": 18.561,
+   "end": 18.941
+  },
+  {
+   "line": "L6",
+   "text": "from",
+   "start": 19.181,
+   "end": 19.281
+  },
+  {
+   "line": "L6",
+   "text": "my",
+   "start": 19.341,
+   "end": 19.441
+  },
+  {
+   "line": "L6",
+   "text": "investment.",
+   "start": 19.481,
+   "end": 20.001
+  },
+  {
+   "line": "L7",
+   "text": "It's",
+   "start": 20.431,
+   "end": 20.591
+  },
+  {
+   "line": "L7",
+   "text": "not",
+   "start": 20.631,
+   "end": 20.751
+  },
+  {
+   "line": "L7",
+   "text": "a",
+   "start": 20.791,
+   "end": 20.831
+  },
+  {
+   "line": "L7",
+   "text": "lot",
+   "start": 20.871,
+   "end": 20.991
+  },
+  {
+   "line": "L7",
+   "text": "of",
+   "start": 21.011,
+   "end": 21.071
+  },
+  {
+   "line": "L7",
+   "text": "money",
+   "start": 21.131,
+   "end": 21.351
+  },
+  {
+   "line": "L7",
+   "text": "yet,",
+   "start": 21.431,
+   "end": 21.631
+  },
+  {
+   "line": "L7",
+   "text": "but",
+   "start": 21.771,
+   "end": 21.931
+  },
+  {
+   "line": "L7",
+   "text": "hey,",
+   "start": 21.991,
+   "end": 22.271
+  },
+  {
+   "line": "L7",
+   "text": "we're",
+   "start": 22.511,
+   "end": 22.631
+  },
+  {
+   "line": "L7",
+   "text": "getting",
+   "start": 22.671,
+   "end": 22.911
+  },
+  {
+   "line": "L7",
+   "text": "there.",
+   "start": 22.951,
+   "end": 23.131
+  },
+  {
+   "line": "L8",
+   "text": "I",
+   "start": 23.371,
+   "end": 23.451
+  },
+  {
+   "line": "L8",
+   "text": "went",
+   "start": 23.491,
+   "end": 23.631
+  },
+  {
+   "line": "L8",
+   "text": "on",
+   "start": 23.671,
+   "end": 23.751
+  },
+  {
+   "line": "L8",
+   "text": "my",
+   "start": 23.791,
+   "end": 23.951
+  },
+  {
+   "line": "L8",
+   "text": "first",
+   "start": 24.011,
+   "end": 24.251
+  },
+  {
+   "line": "L8",
+   "text": "cruise",
+   "start": 24.331,
+   "end": 24.711
+  },
+  {
+   "line": "L8",
+   "text": "and",
+   "start": 24.751,
+   "end": 24.891
+  },
+  {
+   "line": "L8",
+   "text": "visited",
+   "start": 24.971,
+   "end": 25.311
+  },
+  {
+   "line": "L8",
+   "text": "a",
+   "start": 25.391,
+   "end": 25.471
+  },
+  {
+   "line": "L8",
+   "text": "new",
+   "start": 25.531,
+   "end": 25.731
+  },
+  {
+   "line": "L8",
+   "text": "country.",
+   "start": 25.791,
+   "end": 26.251
+  },
+  {
+   "line": "L9",
+   "text": "Now,",
+   "start": 26.491,
+   "end": 26.731
+  },
+  {
+   "line": "L9",
+   "text": "I",
+   "start": 26.971,
+   "end": 27.011
+  },
+  {
+   "line": "L9",
+   "text": "know",
+   "start": 27.091,
+   "end": 27.291
+  },
+  {
+   "line": "L9",
+   "text": "this",
+   "start": 27.371,
+   "end": 27.551
+  },
+  {
+   "line": "L9",
+   "text": "might",
+   "start": 27.611,
+   "end": 27.751
+  },
+  {
+   "line": "L9",
+   "text": "not",
+   "start": 27.791,
+   "end": 27.951
+  },
+  {
+   "line": "L9",
+   "text": "seem",
+   "start": 28.011,
+   "end": 28.211
+  },
+  {
+   "line": "L9",
+   "text": "like",
+   "start": 28.271,
+   "end": 28.431
+  },
+  {
+   "line": "L9",
+   "text": "a",
+   "start": 28.511,
+   "end": 28.591
+  },
+  {
+   "line": "L9",
+   "text": "huge",
+   "start": 28.671,
+   "end": 28.931
+  },
+  {
+   "line": "L9",
+   "text": "accomplishment",
+   "start": 29.051,
+   "end": 29.811
+  },
+  {
+   "line": "L9",
+   "text": "to",
+   "start": 29.871,
+   "end": 30.031
+  },
+  {
+   "line": "L9",
+   "text": "some",
+   "start": 30.111,
+   "end": 30.311
+  },
+  {
+   "line": "L9",
+   "text": "people,",
+   "start": 30.371,
+   "end": 30.671
+  },
+  {
+   "line": "L10",
+   "text": "But",
+   "start": 31.081,
+   "end": 31.341
+  },
+  {
+   "line": "L10",
+   "text": "when",
+   "start": 31.461,
+   "end": 31.581
+  },
+  {
+   "line": "L10",
+   "text": "I",
+   "start": 31.661,
+   "end": 31.721
+  },
+  {
+   "line": "L10",
+   "text": "look",
+   "start": 31.821,
+   "end": 32.161
+  },
+  {
+   "line": "L10",
+   "text": "at",
+   "start": 32.301,
+   "end": 32.421
+  },
+  {
+   "line": "L10",
+   "text": "where",
+   "start": 32.481,
+   "end": 32.621
+  },
+  {
+   "line": "L10",
+   "text": "I",
+   "start": 32.741,
+   "end": 32.741
+  },
+  {
+   "line": "L10",
+   "text": "was",
+   "start": 32.781,
+   "end": 32.921
+  },
+  {
+   "line": "L10",
+   "text": "last",
+   "start": 32.981,
+   "end": 33.201
+  },
+  {
+   "line": "L10",
+   "text": "year",
+   "start": 33.241,
+   "end": 33.441
+  },
+  {
+   "line": "L10",
+   "text": "compared",
+   "start": 33.581,
+   "end": 33.901
+  },
+  {
+   "line": "L10",
+   "text": "to",
+   "start": 33.941,
+   "end": 34.001
+  },
+  {
+   "line": "L10",
+   "text": "where",
+   "start": 34.041,
+   "end": 34.101
+  },
+  {
+   "line": "L10",
+   "text": "I'm",
+   "start": 34.121,
+   "end": 34.201
+  },
+  {
+   "line": "L10",
+   "text": "at",
+   "start": 34.221,
+   "end": 34.34
+  },
+  {
+   "line": "L10",
+   "text": "today,",
+   "start": 34.38,
+   "end": 34.681
+  },
+  {
+   "line": "L11",
+   "text": "I'm",
+   "start": 34.861,
+   "end": 35.061
+  },
+  {
+   "line": "L11",
+   "text": "honestly",
+   "start": 35.101,
+   "end": 35.501
+  },
+  {
+   "line": "L11",
+   "text": "proud",
+   "start": 35.601,
+   "end": 35.761
+  },
+  {
+   "line": "L11",
+   "text": "of",
+   "start": 35.781,
+   "end": 35.841
+  },
+  {
+   "line": "L11",
+   "text": "myself.",
+   "start": 35.881,
+   "end": 36.341
+  },
+  {
+   "line": "L12",
+   "text": "I",
+   "start": 36.581,
+   "end": 36.681
+  },
+  {
+   "line": "L12",
+   "text": "tried",
+   "start": 36.741,
+   "end": 36.941
+  },
+  {
+   "line": "L12",
+   "text": "new",
+   "start": 36.981,
+   "end": 37.101
+  },
+  {
+   "line": "L12",
+   "text": "things,",
+   "start": 37.241,
+   "end": 37.561
+  },
+  {
+   "line": "L12",
+   "text": "stepped",
+   "start": 37.661,
+   "end": 37.861
+  },
+  {
+   "line": "L12",
+   "text": "outside",
+   "start": 37.861,
+   "end": 38.081
+  },
+  {
+   "line": "L12",
+   "text": "my",
+   "start": 38.121,
+   "end": 38.24
+  },
+  {
+   "line": "L12",
+   "text": "comfort",
+   "start": 38.281,
+   "end": 38.581
+  },
+  {
+   "line": "L12",
+   "text": "zone,",
+   "start": 38.661,
+   "end": 38.861
+  },
+  {
+   "line": "L12",
+   "text": "and",
+   "start": 39.101,
+   "end": 39.181
+  },
+  {
+   "line": "L12",
+   "text": "learned",
+   "start": 39.221,
+   "end": 39.461
+  },
+  {
+   "line": "L12",
+   "text": "a",
+   "start": 39.501,
+   "end": 39.541
+  },
+  {
+   "line": "L12",
+   "text": "lot",
+   "start": 39.601,
+   "end": 39.721
+  },
+  {
+   "line": "L12",
+   "text": "about",
+   "start": 39.761,
+   "end": 39.941
+  },
+  {
+   "line": "L12",
+   "text": "myself.",
+   "start": 39.981,
+   "end": 40.361
+  },
+  {
+   "line": "L13",
+   "text": "And",
+   "start": 40.763,
+   "end": 40.903
+  },
+  {
+   "line": "L13",
+   "text": "everything",
+   "start": 41.023,
+   "end": 41.463
+  },
+  {
+   "line": "L13",
+   "text": "I",
+   "start": 41.543,
+   "end": 41.583
+  },
+  {
+   "line": "L13",
+   "text": "learned",
+   "start": 41.623,
+   "end": 41.783
+  },
+  {
+   "line": "L13",
+   "text": "this",
+   "start": 41.843,
+   "end": 42.043
+  },
+  {
+   "line": "L13",
+   "text": "year,",
+   "start": 42.083,
+   "end": 42.263
+  },
+  {
+   "line": "L13",
+   "text": "I'm",
+   "start": 42.363,
+   "end": 42.483
+  },
+  {
+   "line": "L13",
+   "text": "taking",
+   "start": 42.523,
+   "end": 42.883
+  },
+  {
+   "line": "L13",
+   "text": "everything",
+   "start": 42.963,
+   "end": 43.343
+  },
+  {
+   "line": "L13",
+   "text": "with",
+   "start": 43.383,
+   "end": 43.463
+  },
+  {
+   "line": "L13",
+   "text": "me",
+   "start": 43.503,
+   "end": 43.603
+  },
+  {
+   "line": "L13",
+   "text": "into",
+   "start": 43.643,
+   "end": 43.862
+  },
+  {
+   "line": "L13",
+   "text": "2027,",
+   "start": 43.903,
+   "end": 44.683
+  },
+  {
+   "line": "L13",
+   "text": "so",
+   "start": 44.803,
+   "end": 44.863
+  },
+  {
+   "line": "L13",
+   "text": "I",
+   "start": 44.943,
+   "end": 44.963
+  },
+  {
+   "line": "L13",
+   "text": "can",
+   "start": 45.023,
+   "end": 45.143
+  },
+  {
+   "line": "L13",
+   "text": "do",
+   "start": 45.183,
+   "end": 45.263
+  },
+  {
+   "line": "L13",
+   "text": "even",
+   "start": 45.303,
+   "end": 45.543
+  },
+  {
+   "line": "L13",
+   "text": "better.",
+   "start": 45.603,
+   "end": 45.863
+  },
+  {
+   "line": "L14",
+   "text": "Now,",
+   "start": 46.313,
+   "end": 46.633
+  },
+  {
+   "line": "L14",
+   "text": "I",
+   "start": 46.833,
+   "end": 46.893
+  },
+  {
+   "line": "L14",
+   "text": "know",
+   "start": 46.973,
+   "end": 47.133
+  },
+  {
+   "line": "L14",
+   "text": "some",
+   "start": 47.193,
+   "end": 47.293
+  },
+  {
+   "line": "L14",
+   "text": "of",
+   "start": 47.333,
+   "end": 47.413
+  },
+  {
+   "line": "L14",
+   "text": "you",
+   "start": 47.453,
+   "end": 47.533
+  },
+  {
+   "line": "L14",
+   "text": "guys",
+   "start": 47.613,
+   "end": 47.853
+  },
+  {
+   "line": "L14",
+   "text": "did",
+   "start": 47.893,
+   "end": 48.033
+  },
+  {
+   "line": "L14",
+   "text": "some",
+   "start": 48.093,
+   "end": 48.273
+  },
+  {
+   "line": "L14",
+   "text": "pretty",
+   "start": 48.333,
+   "end": 48.593
+  },
+  {
+   "line": "L14",
+   "text": "cool",
+   "start": 48.693,
+   "end": 48.913
+  },
+  {
+   "line": "L14",
+   "text": "things",
+   "start": 49.053,
+   "end": 49.373
+  },
+  {
+   "line": "L14",
+   "text": "this",
+   "start": 49.453,
+   "end": 49.673
+  },
+  {
+   "line": "L14",
+   "text": "year",
+   "start": 49.713,
+   "end": 49.893
+  },
+  {
+   "line": "L14",
+   "text": "that's",
+   "start": 50.133,
+   "end": 50.333
+  },
+  {
+   "line": "L14",
+   "text": "probably",
+   "start": 50.373,
+   "end": 50.813
+  },
+  {
+   "line": "L14",
+   "text": "even",
+   "start": 51.053,
+   "end": 51.293
+  },
+  {
+   "line": "L14",
+   "text": "bigger",
+   "start": 51.373,
+   "end": 51.553
+  },
+  {
+   "line": "L14",
+   "text": "than",
+   "start": 51.593,
+   "end": 51.713
+  },
+  {
+   "line": "L14",
+   "text": "mine,",
+   "start": 51.773,
+   "end": 52.073
+  },
+  {
+   "line": "L15",
+   "text": "so",
+   "start": 52.313,
+   "end": 52.433
+  },
+  {
+   "line": "L15",
+   "text": "let",
+   "start": 52.493,
+   "end": 52.633
+  },
+  {
+   "line": "L15",
+   "text": "me",
+   "start": 52.673,
+   "end": 52.753
+  },
+  {
+   "line": "L15",
+   "text": "know",
+   "start": 52.793,
+   "end": 52.853
+  },
+  {
+   "line": "L15",
+   "text": "in",
+   "start": 52.872,
+   "end": 52.913
+  },
+  {
+   "line": "L15",
+   "text": "the",
+   "start": 52.952,
+   "end": 52.993
+  },
+  {
+   "line": "L15",
+   "text": "comment",
+   "start": 53.053,
+   "end": 53.293
+  },
+  {
+   "line": "L15",
+   "text": "section.",
+   "start": 53.353,
+   "end": 53.733
+  },
+  {
+   "line": "L16",
+   "text": "And",
+   "start": 54.123,
+   "end": 54.243
+  },
+  {
+   "line": "L16",
+   "text": "comment",
+   "start": 54.383,
+   "end": 54.763
+  },
+  {
+   "line": "L16",
+   "text": "one",
+   "start": 55.023,
+   "end": 55.183
+  },
+  {
+   "line": "L16",
+   "text": "thing",
+   "start": 55.303,
+   "end": 55.603
+  },
+  {
+   "line": "L16",
+   "text": "that",
+   "start": 55.683,
+   "end": 55.803
+  },
+  {
+   "line": "L16",
+   "text": "you",
+   "start": 55.863,
+   "end": 55.943
+  },
+  {
+   "line": "L16",
+   "text": "guys",
+   "start": 56.003,
+   "end": 56.243
+  },
+  {
+   "line": "L16",
+   "text": "accomplished",
+   "start": 56.323,
+   "end": 56.943
+  },
+  {
+   "line": "L16",
+   "text": "this",
+   "start": 57.002,
+   "end": 57.203
+  },
+  {
+   "line": "L16",
+   "text": "year",
+   "start": 57.283,
+   "end": 57.503
+  },
+  {
+   "line": "L16",
+   "text": "that",
+   "start": 57.743,
+   "end": 57.903
+  },
+  {
+   "line": "L16",
+   "text": "you",
+   "start": 57.963,
+   "end": 58.063
+  },
+  {
+   "line": "L16",
+   "text": "guys",
+   "start": 58.123,
+   "end": 58.323
+  },
+  {
+   "line": "L16",
+   "text": "are",
+   "start": 58.363,
+   "end": 58.463
+  },
+  {
+   "line": "L16",
+   "text": "very",
+   "start": 58.523,
+   "end": 58.703
+  },
+  {
+   "line": "L16",
+   "text": "proud",
+   "start": 58.803,
+   "end": 59.063
+  },
+  {
+   "line": "L16",
+   "text": "of.",
+   "start": 59.183,
+   "end": 59.403
+  },
+  {
+   "line": "L17",
+   "text": "And",
+   "start": 59.813,
+   "end": 59.973
+  },
+  {
+   "line": "L17",
+   "text": "see",
+   "start": 60.073,
+   "end": 60.193
+  },
+  {
+   "line": "L17",
+   "text": "you",
+   "start": 60.233,
+   "end": 60.333
+  },
+  {
+   "line": "L17",
+   "text": "guys",
+   "start": 60.413,
+   "end": 60.653
+  },
+  {
+   "line": "L17",
+   "text": "next",
+   "start": 60.713,
+   "end": 60.953
+  },
+  {
+   "line": "L17",
+   "text": "year",
+   "start": 61.013,
+   "end": 61.253
+  },
+  {
+   "line": "L17",
+   "text": "for",
+   "start": 61.493,
+   "end": 61.633
+  },
+  {
+   "line": "L17",
+   "text": "an",
+   "start": 61.653,
+   "end": 61.713
+  },
+  {
+   "line": "L17",
+   "text": "even",
+   "start": 61.793,
+   "end": 62.073
+  },
+  {
+   "line": "L17",
+   "text": "better",
+   "start": 62.153,
+   "end": 62.373
+  },
+  {
+   "line": "L17",
+   "text": "year.",
+   "start": 62.452,
+   "end": 62.713
+  }
+ ]
+}
