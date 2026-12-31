@@ -1,0 +1,287 @@
+{
+ "loopSec": 49.63333333333333,
+ "markers": [
+  {
+   "t": 0,
+   "sfx": "impact",
+   "gain": 1,
+   "label": "HOOK slam (loop point)"
+  },
+  {
+   "t": 1,
+   "sfx": "tick",
+   "gain": 0.9,
+   "label": "clock 1"
+  },
+  {
+   "t": 2,
+   "sfx": "tick",
+   "gain": 0.9,
+   "label": "clock 2"
+  },
+  {
+   "t": 3,
+   "sfx": "tick",
+   "gain": 0.9,
+   "label": "clock 3"
+  },
+  {
+   "t": 3.57,
+   "sfx": "lock",
+   "gain": 0.8,
+   "label": "LOCK IN dial click"
+  },
+  {
+   "t": 4.52,
+   "sfx": "whoosh",
+   "gain": 0.8,
+   "label": "whip: noise"
+  },
+  {
+   "t": 7.09,
+   "sfx": "pop",
+   "gain": 0.6,
+   "label": "chatter gets loud"
+  },
+  {
+   "t": 8.1,
+   "sfx": "slice",
+   "gain": 1,
+   "label": "razor slices chatter"
+  },
+  {
+   "t": 9.41,
+   "sfx": "impact",
+   "gain": 0.7,
+   "label": "BILLS"
+  },
+  {
+   "t": 10.25,
+   "sfx": "impact",
+   "gain": 0.75,
+   "label": "NOBODY"
+  },
+  {
+   "t": 11.99,
+   "sfx": "slice",
+   "gain": 0.6,
+   "label": "halves rejoin"
+  },
+  {
+   "t": 12.75,
+   "sfx": "impact",
+   "gain": 0.8,
+   "label": "YOURSELF"
+  },
+  {
+   "t": 13.76,
+   "sfx": "whoosh",
+   "gain": 0.8,
+   "label": "whip: cards"
+  },
+  {
+   "t": 14.5,
+   "sfx": "click",
+   "gain": 1,
+   "label": "check 1"
+  },
+  {
+   "t": 15.09,
+   "sfx": "pop",
+   "gain": 0.7,
+   "label": "card 2"
+  },
+  {
+   "t": 16.98,
+   "sfx": "click",
+   "gain": 1,
+   "label": "check 2"
+  },
+  {
+   "t": 17.65,
+   "sfx": "pop",
+   "gain": 0.7,
+   "label": "card 3"
+  },
+  {
+   "t": 19.34,
+   "sfx": "click",
+   "gain": 1,
+   "label": "check 3"
+  },
+  {
+   "t": 19.89,
+   "sfx": "impact",
+   "gain": 0.5,
+   "label": "quad 1"
+  },
+  {
+   "t": 20.95,
+   "sfx": "impact",
+   "gain": 0.5,
+   "label": "quad 2"
+  },
+  {
+   "t": 21.89,
+   "sfx": "impact",
+   "gain": 0.5,
+   "label": "quad 3"
+  },
+  {
+   "t": 23.05,
+   "sfx": "impact",
+   "gain": 0.6,
+   "label": "quad 4"
+  },
+  {
+   "t": 23.58,
+   "sfx": "whoosh",
+   "gain": 0.45,
+   "label": "grid lock-up"
+  },
+  {
+   "t": 24.12,
+   "sfx": "whoosh",
+   "gain": 0.7,
+   "label": "whip: integrity"
+  },
+  {
+   "t": 24.81,
+   "sfx": "slice",
+   "gain": 0.9,
+   "label": "EXCUSES struck"
+  },
+  {
+   "t": 26.35,
+   "sfx": "lock",
+   "gain": 1,
+   "label": "padlock shut"
+  },
+  {
+   "t": 28.14,
+   "sfx": "whoosh",
+   "gain": 0.7,
+   "label": "iris: one year"
+  },
+  {
+   "t": 30.82,
+   "sfx": "riser",
+   "gain": 0.8,
+   "label": "365 surge"
+  },
+  {
+   "t": 32.32,
+   "sfx": "impact",
+   "gain": 0.75,
+   "label": "100%"
+  },
+  {
+   "t": 33.09,
+   "sfx": "whoosh",
+   "gain": 0.6,
+   "label": "fly through ring"
+  },
+  {
+   "t": 36.13,
+   "sfx": "chime",
+   "gain": 0.5,
+   "label": "PROUD"
+  },
+  {
+   "t": 37.98,
+   "sfx": "whoosh",
+   "gain": 0.6,
+   "label": "card up"
+  },
+  {
+   "t": 38.69,
+   "sfx": "type",
+   "gain": 0.8,
+   "label": "type"
+  },
+  {
+   "t": 38.76,
+   "sfx": "type",
+   "gain": 0.8,
+   "label": "type"
+  },
+  {
+   "t": 38.83,
+   "sfx": "type",
+   "gain": 0.8,
+   "label": "type"
+  },
+  {
+   "t": 38.9,
+   "sfx": "type",
+   "gain": 0.8,
+   "label": "type"
+  },
+  {
+   "t": 38.97,
+   "sfx": "type",
+   "gain": 0.8,
+   "label": "type"
+  },
+  {
+   "t": 39.04,
+   "sfx": "type",
+   "gain": 0.8,
+   "label": "type"
+  },
+  {
+   "t": 41.17,
+   "sfx": "pop",
+   "gain": 0.8,
+   "label": "comment pulse"
+  },
+  {
+   "t": 42.01,
+   "sfx": "sweep",
+   "gain": 0.6,
+   "label": "date rolls to 2027"
+  },
+  {
+   "t": 42.91,
+   "sfx": "pop",
+   "gain": 0.7,
+   "label": "SAVE badge"
+  },
+  {
+   "t": 43.97,
+   "sfx": "chime",
+   "gain": 0.7,
+   "label": "DID IT"
+  },
+  {
+   "t": 44.48,
+   "sfx": "whoosh",
+   "gain": 0.8,
+   "label": "whip: send"
+  },
+  {
+   "t": 46.71,
+   "sfx": "lock",
+   "gain": 0.6,
+   "label": "rings link"
+  },
+  {
+   "t": 47.64,
+   "sfx": "whoosh",
+   "gain": 1,
+   "label": "send arrow sweeps"
+  },
+  {
+   "t": 48.87,
+   "sfx": "lock",
+   "gain": 0.9,
+   "label": "LOCK IN"
+  },
+  {
+   "t": 49.1333,
+   "sfx": "riser",
+   "gain": 0.6,
+   "label": "into loop"
+  }
+ ]
+}
