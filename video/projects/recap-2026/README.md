@@ -1,4 +1,4 @@
-# 2026 Recap: storyboard, sync map, export presets
+# 2026 Accomplishments: storyboard, sync map, export presets
 
 Composition `Recap2026` · 1080x1920 · 60 fps · 64.3 s · obsidian + emerald, Outfit type.
 

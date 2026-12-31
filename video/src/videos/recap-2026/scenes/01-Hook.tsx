@@ -14,9 +14,9 @@ export const Hook: React.FC = () => {
 			<Ring at={hit} y={760} r={800} w={26} /><Spark at={hit} y={760} r0={330} r={800} n={26} />
 			<At y={760} s={s}>
 				<T size={400} w={900} ls={-14}>2026</T>
-				<T size={246} w={900} ls={-2} color={C.green} style={{marginTop: -26}}>RECAP</T>
+				<T size={93} w={900} ls={-1.5} color={C.mint} style={{marginTop: 6}}>ACCOMPLISHMENTS</T>
 			</At>
-			<At y={1176} s={mix(1.8, 1, spr(t, e - 0.02, 24))} o={(t - e + 0.04) * 16} r={-3}>
+			<At y={1136} s={mix(1.8, 1, spr(t, e - 0.02, 24))} o={(t - e + 0.04) * 16} r={-3}>
 				<Pill solid size={66} icon={VideoCamera}>STARTED CREATING</Pill>
 			</At>
 		</AbsoluteFill>

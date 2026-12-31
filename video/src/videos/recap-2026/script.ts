@@ -4,7 +4,7 @@ import type {ScriptLine} from '../../story/lib/narration';
 export const META: VideoMeta = {
 	compositionId: 'Recap2026',
 	slug: 'recap-2026',
-	title: '2026 Recap',
+	title: '2026 Accomplishments',
 	mode: 'personal-journey',
 	looks: ['obsidian + emerald (creator-specified)'],
 	hookStyle: 'title slam + rewind',
