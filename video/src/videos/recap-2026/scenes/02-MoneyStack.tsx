@@ -141,7 +141,7 @@ export const Compounding: React.FC = () => {
 			</svg>
 			<Glow x={X(k)} y={Y(k)} r={230} o={0.55} />
 			<At x={X(k)} y={Y(k)} s={1 + osc(t, 2.4, 0.06)}><Coin size={mix(88, 168, clamp(k))} weight="fill" color={C.ink} /></At>
-			{!go ? <><Rise at={a} y={480} size={132}>NOT HUGE</Rise><Rise at={a + 0.12} y={612} size={132} color={C.mute}>YET</Rise></> : <><Slam at={h + 0.08} y={470} size={112} color={C.mint} from={1.35}>COMPOUNDING</Slam><At x={270} y={600} s={spr(t, c('L7', 'getting'))}><Pill size={42} icon={ArrowUpRight}>GETTING THERE</Pill></At></>}
+			{!go ? <><Rise at={a} y={480} size={132}>NOT HUGE</Rise><Rise at={a + 0.12} y={612} size={132} color={C.mute}>YET</Rise></> : <><Slam at={h + 0.08} y={470} size={112} color={C.mint} from={1.35}>COMPOUNDING</Slam><At x={350} y={600} s={spr(t, c("L7", "getting"))}><Pill size={42} icon={ArrowUpRight}>GETTING THERE</Pill></At></>}
 			<At x={840} y={1322} o={0.8}><T size={26} w={500} color={C.mute} ls={1}>Illustration</T></At>
 		</AbsoluteFill>
 	);
