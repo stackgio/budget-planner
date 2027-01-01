@@ -1,0 +1,10 @@
+{
+ "file": "renders/starter-portfolio/starter-portfolio_v03_final-voice.mp4",
+ "composition": "StarterPortfolio",
+ "mode": "education",
+ "title": "2027 Starter Portfolio",
+ "narration": "aligned",
+ "durationSec": 61.483,
+ "props": "public/voice/starter-portfolio/props.json",
+ "renderedAt": "2027-01-01T23:06:56.937Z"
+}
