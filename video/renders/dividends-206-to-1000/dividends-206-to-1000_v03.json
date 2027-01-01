@@ -1,0 +1,10 @@
+{
+ "file": "renders/dividends-206-to-1000/dividends-206-to-1000_v03_final-voice.mp4",
+ "composition": "Dividends206",
+ "mode": "dividend",
+ "title": "$206 in Dividends to $1,000",
+ "narration": "aligned",
+ "durationSec": 38.8,
+ "props": "public/voice/dividends-206-to-1000/props.json",
+ "renderedAt": "2027-01-01T00:25:25.838Z"
+}
