@@ -22,7 +22,7 @@ const Highlight: React.FC<{p: number; t: number; style: React.CSSProperties}> = 
 
 const Evidence: React.FC<{count: number; lock: number; sweep: number; glow: number; t: number}> = ({count, lock, sweep, glow, t}) => {
 	const sh = SCREENSHOT;
-	const k = sh ? Math.min(CW / sh.w, 820 / sh.h) : 1;
+	const k = sh ? Math.min(CW / sh.w, 770 / sh.h) : 1;
 	const w = sh ? sh.w * k : CW;
 	const h = sh ? sh.h * k : 620;
 	return (
@@ -42,7 +42,7 @@ const Evidence: React.FC<{count: number; lock: number; sweep: number; glow: numb
 				{sweep > 0 && sweep < 1 && <div style={{position: 'absolute', top: -300, bottom: -300, width: 190, left: -350 + sweep * (w + 600), transform: 'rotate(20deg)', background: 'linear-gradient(90deg,transparent,rgba(255,255,255,.26),transparent)'}} />}
 			</div>
 			{lock > 0 && <Highlight p={lock} t={t} style={sh ? {left: sh.box.x * k, top: sh.box.y * k, width: sh.box.w * k, height: sh.box.h * k} : {left: 66, right: 66, top: 160, height: 268}} />}
-			{sh && lock > 0 && <div style={{position: 'absolute', left: '50%', top: sh.box.y * k - 150, transform: `translateX(-50%) scale(${lock})`, background: C.green, borderRadius: 30, padding: '14px 36px'}}><T size={100} color="#04140E">{usd(count)}</T></div>}
+			{sh && lock > 0 && <div style={{position: 'absolute', right: 34, top: (sh.box.y + sh.box.h / 2) * k - 72, transform: `scale(${lock})`, transformOrigin: '0% 50%', background: C.green, borderRadius: 34, padding: '20px 34px', boxShadow: '0 16px 40px rgba(0,0,0,.6), 0 0 50px rgba(16,185,129,.6)'}}><T size={104} color="#04140E">{usd(count)}</T></div>}
 		</div>
 	);
 };
@@ -66,7 +66,7 @@ export const HookReframe: React.FC = () => {
 	const n206 = cue('L2', '206', -0.03);
 	const zero = cue('L2', 'have', -0.05);
 	const notAt = cue('L2', 'not', -0.05);
-	const from = cue('L1', 'investments', 0.3); // each coin that lands adds to the total, which settles on "206"
+	const from = SCREENSHOT ? say - 0.05 : cue('L1', 'investments', 0.3); // each coin that lands adds to the total, which settles on "206"
 	const count = D26 * pr(t, from, say + 0.7 - from, E.soft);
 	const clockOut = pr(t, zero + 0.55, 0.01);
 	const m = fly(t);
