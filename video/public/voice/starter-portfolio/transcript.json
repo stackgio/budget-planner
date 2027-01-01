@@ -1,0 +1,866 @@
+{
+ "engine": "elevenlabs:scribe_v1",
+ "text": "If I had to start investing from zero in 2027, here is exactly how I'd split my first 100 dollars. And you don't need enough money to buy a full share of any of these. First, 40 dollars into VOO. This instantly gives you a piece of 500 of the biggest companies in America, like Apple, Microsoft, and Amazon. Next, 20 dollars into SCHD. This focuses on established companies that pay regular dividends, which I'd automatically reinvest to buy more shares. Then, 20 dollars into VGT. Since tech drives so much market growth, this gives my portfolio an extra boost in the technology sector. And the last 20 dollars? I'm going global with VXUS. This covers thousands of companies outside the US, so I'm not betting everything on one country. Thanks to fractional shares on most major brokerages, you can put in these exact dollar amounts without buying a single full share. Save this for your next paycheck and send it to a friend who's finally ready to start investing this year.",
+ "words": [
+  {
+   "text": "If",
+   "start": 0.08,
+   "end": 0.16
+  },
+  {
+   "text": "I",
+   "start": 0.24,
+   "end": 0.32
+  },
+  {
+   "text": "had",
+   "start": 0.36,
+   "end": 0.44
+  },
+  {
+   "text": "to",
+   "start": 0.46,
+   "end": 0.54
+  },
+  {
+   "text": "start",
+   "start": 0.58,
+   "end": 0.74
+  },
+  {
+   "text": "investing",
+   "start": 0.78,
+   "end": 1.2
+  },
+  {
+   "text": "from",
+   "start": 1.26,
+   "end": 1.38
+  },
+  {
+   "text": "zero",
+   "start": 1.54,
+   "end": 1.88
+  },
+  {
+   "text": "in",
+   "start": 1.98,
+   "end": 2.08
+  },
+  {
+   "text": "2027,",
+   "start": 2.24,
+   "end": 2.96
+  },
+  {
+   "text": "here",
+   "start": 3.38,
+   "end": 3.5
+  },
+  {
+   "text": "is",
+   "start": 3.54,
+   "end": 3.62
+  },
+  {
+   "text": "exactly",
+   "start": 3.66,
+   "end": 4.22
+  },
+  {
+   "text": "how",
+   "start": 4.28,
+   "end": 4.4
+  },
+  {
+   "text": "I'd",
+   "start": 4.42,
+   "end": 4.52
+  },
+  {
+   "text": "split",
+   "start": 4.62,
+   "end": 4.78
+  },
+  {
+   "text": "my",
+   "start": 4.82,
+   "end": 5.02
+  },
+  {
+   "text": "first",
+   "start": 5.06,
+   "end": 5.3
+  },
+  {
+   "text": "100",
+   "start": 5.42,
+   "end": 5.78
+  },
+  {
+   "text": "dollars.",
+   "start": 5.86,
+   "end": 6.26
+  },
+  {
+   "text": "And",
+   "start": 6.7,
+   "end": 6.78
+  },
+  {
+   "text": "you",
+   "start": 6.82,
+   "end": 6.96
+  },
+  {
+   "text": "don't",
+   "start": 7.0,
+   "end": 7.16
+  },
+  {
+   "text": "need",
+   "start": 7.2,
+   "end": 7.3
+  },
+  {
+   "text": "enough",
+   "start": 7.34,
+   "end": 7.56
+  },
+  {
+   "text": "money",
+   "start": 7.62,
+   "end": 7.78
+  },
+  {
+   "text": "to",
+   "start": 7.82,
+   "end": 7.9
+  },
+  {
+   "text": "buy",
+   "start": 7.92,
+   "end": 8.039
+  },
+  {
+   "text": "a",
+   "start": 8.08,
+   "end": 8.18
+  },
+  {
+   "text": "full",
+   "start": 8.24,
+   "end": 8.44
+  },
+  {
+   "text": "share",
+   "start": 8.48,
+   "end": 8.66
+  },
+  {
+   "text": "of",
+   "start": 8.72,
+   "end": 8.88
+  },
+  {
+   "text": "any",
+   "start": 8.96,
+   "end": 9.1
+  },
+  {
+   "text": "of",
+   "start": 9.14,
+   "end": 9.22
+  },
+  {
+   "text": "these.",
+   "start": 9.28,
+   "end": 9.52
+  },
+  {
+   "text": "First,",
+   "start": 10.18,
+   "end": 10.48
+  },
+  {
+   "text": "40",
+   "start": 10.88,
+   "end": 11.1
+  },
+  {
+   "text": "dollars",
+   "start": 11.14,
+   "end": 11.5
+  },
+  {
+   "text": "into",
+   "start": 11.6,
+   "end": 11.84
+  },
+  {
+   "text": "VOO.",
+   "start": 11.92,
+   "end": 12.64
+  },
+  {
+   "text": "This",
+   "start": 13.16,
+   "end": 13.3
+  },
+  {
+   "text": "instantly",
+   "start": 13.52,
+   "end": 13.94
+  },
+  {
+   "text": "gives",
+   "start": 14.0,
+   "end": 14.16
+  },
+  {
+   "text": "you",
+   "start": 14.2,
+   "end": 14.26
+  },
+  {
+   "text": "a",
+   "start": 14.3,
+   "end": 14.36
+  },
+  {
+   "text": "piece",
+   "start": 14.4,
+   "end": 14.6
+  },
+  {
+   "text": "of",
+   "start": 14.64,
+   "end": 14.78
+  },
+  {
+   "text": "500",
+   "start": 14.86,
+   "end": 15.46
+  },
+  {
+   "text": "of",
+   "start": 15.52,
+   "end": 15.6
+  },
+  {
+   "text": "the",
+   "start": 15.64,
+   "end": 15.7
+  },
+  {
+   "text": "biggest",
+   "start": 15.88,
+   "end": 16.14
+  },
+  {
+   "text": "companies",
+   "start": 16.219,
+   "end": 16.56
+  },
+  {
+   "text": "in",
+   "start": 16.6,
+   "end": 16.64
+  },
+  {
+   "text": "America,",
+   "start": 16.68,
+   "end": 17.14
+  },
+  {
+   "text": "like",
+   "start": 17.52,
+   "end": 17.7
+  },
+  {
+   "text": "Apple,",
+   "start": 17.8,
+   "end": 18.08
+  },
+  {
+   "text": "Microsoft,",
+   "start": 18.38,
+   "end": 18.98
+  },
+  {
+   "text": "and",
+   "start": 19.1,
+   "end": 19.18
+  },
+  {
+   "text": "Amazon.",
+   "start": 19.28,
+   "end": 19.72
+  },
+  {
+   "text": "Next,",
+   "start": 20.32,
+   "end": 20.64
+  },
+  {
+   "text": "20",
+   "start": 20.98,
+   "end": 21.2
+  },
+  {
+   "text": "dollars",
+   "start": 21.26,
+   "end": 21.6
+  },
+  {
+   "text": "into",
+   "start": 21.7,
+   "end": 21.94
+  },
+  {
+   "text": "SCHD.",
+   "start": 22.04,
+   "end": 22.9
+  },
+  {
+   "text": "This",
+   "start": 23.48,
+   "end": 23.62
+  },
+  {
+   "text": "focuses",
+   "start": 23.66,
+   "end": 24.08
+  },
+  {
+   "text": "on",
+   "start": 24.12,
+   "end": 24.2
+  },
+  {
+   "text": "established",
+   "start": 24.24,
+   "end": 24.78
+  },
+  {
+   "text": "companies",
+   "start": 24.84,
+   "end": 25.24
+  },
+  {
+   "text": "that",
+   "start": 25.28,
+   "end": 25.4
+  },
+  {
+   "text": "pay",
+   "start": 25.44,
+   "end": 25.6
+  },
+  {
+   "text": "regular",
+   "start": 25.72,
+   "end": 26.04
+  },
+  {
+   "text": "dividends,",
+   "start": 26.12,
+   "end": 26.56
+  },
+  {
+   "text": "which",
+   "start": 26.88,
+   "end": 26.98
+  },
+  {
+   "text": "I'd",
+   "start": 27.02,
+   "end": 27.22
+  },
+  {
+   "text": "automatically",
+   "start": 27.3,
+   "end": 27.86
+  },
+  {
+   "text": "reinvest",
+   "start": 27.94,
+   "end": 28.5
+  },
+  {
+   "text": "to",
+   "start": 28.54,
+   "end": 28.6
+  },
+  {
+   "text": "buy",
+   "start": 28.64,
+   "end": 28.78
+  },
+  {
+   "text": "more",
+   "start": 28.82,
+   "end": 28.98
+  },
+  {
+   "text": "shares.",
+   "start": 29.02,
+   "end": 29.42
+  },
+  {
+   "text": "Then,",
+   "start": 30.04,
+   "end": 30.22
+  },
+  {
+   "text": "20",
+   "start": 30.6,
+   "end": 30.84
+  },
+  {
+   "text": "dollars",
+   "start": 30.9,
+   "end": 31.24
+  },
+  {
+   "text": "into",
+   "start": 31.36,
+   "end": 31.58
+  },
+  {
+   "text": "VGT.",
+   "start": 31.68,
+   "end": 32.4
+  },
+  {
+   "text": "Since",
+   "start": 32.98,
+   "end": 33.2
+  },
+  {
+   "text": "tech",
+   "start": 33.26,
+   "end": 33.44
+  },
+  {
+   "text": "drives",
+   "start": 33.48,
+   "end": 33.78
+  },
+  {
+   "text": "so",
+   "start": 33.94,
+   "end": 34.06
+  },
+  {
+   "text": "much",
+   "start": 34.14,
+   "end": 34.3
+  },
+  {
+   "text": "market",
+   "start": 34.36,
+   "end": 34.6
+  },
+  {
+   "text": "growth,",
+   "start": 34.68,
+   "end": 34.98
+  },
+  {
+   "text": "this",
+   "start": 35.3,
+   "end": 35.42
+  },
+  {
+   "text": "gives",
+   "start": 35.46,
+   "end": 35.62
+  },
+  {
+   "text": "my",
+   "start": 35.66,
+   "end": 35.78
+  },
+  {
+   "text": "portfolio",
+   "start": 35.82,
+   "end": 36.36
+  },
+  {
+   "text": "an",
+   "start": 36.4,
+   "end": 36.58
+  },
+  {
+   "text": "extra",
+   "start": 36.64,
+   "end": 36.92
+  },
+  {
+   "text": "boost",
+   "start": 37.04,
+   "end": 37.3
+  },
+  {
+   "text": "in",
+   "start": 37.34,
+   "end": 37.4
+  },
+  {
+   "text": "the",
+   "start": 37.42,
+   "end": 37.48
+  },
+  {
+   "text": "technology",
+   "start": 37.52,
+   "end": 38.0
+  },
+  {
+   "text": "sector.",
+   "start": 38.08,
+   "end": 38.38
+  },
+  {
+   "text": "And",
+   "start": 38.94,
+   "end": 39.02
+  },
+  {
+   "text": "the",
+   "start": 39.04,
+   "end": 39.12
+  },
+  {
+   "text": "last",
+   "start": 39.18,
+   "end": 39.4
+  },
+  {
+   "text": "20",
+   "start": 39.46,
+   "end": 39.62
+  },
+  {
+   "text": "dollars?",
+   "start": 39.68,
+   "end": 40.04
+  },
+  {
+   "text": "I'm",
+   "start": 40.58,
+   "end": 40.68
+  },
+  {
+   "text": "going",
+   "start": 40.72,
+   "end": 40.9
+  },
+  {
+   "text": "global",
+   "start": 41.0,
+   "end": 41.38
+  },
+  {
+   "text": "with",
+   "start": 41.44,
+   "end": 41.6
+  },
+  {
+   "text": "VXUS.",
+   "start": 41.68,
+   "end": 42.56
+  },
+  {
+   "text": "This",
+   "start": 43.06,
+   "end": 43.18
+  },
+  {
+   "text": "covers",
+   "start": 43.24,
+   "end": 43.5
+  },
+  {
+   "text": "thousands",
+   "start": 43.68,
+   "end": 44.1
+  },
+  {
+   "text": "of",
+   "start": 44.14,
+   "end": 44.22
+  },
+  {
+   "text": "companies",
+   "start": 44.28,
+   "end": 44.74
+  },
+  {
+   "text": "outside",
+   "start": 44.82,
+   "end": 45.24
+  },
+  {
+   "text": "the",
+   "start": 45.26,
+   "end": 45.34
+  },
+  {
+   "text": "US,",
+   "start": 45.4,
+   "end": 45.74
+  },
+  {
+   "text": "so",
+   "start": 45.96,
+   "end": 46.02
+  },
+  {
+   "text": "I'm",
+   "start": 46.06,
+   "end": 46.14
+  },
+  {
+   "text": "not",
+   "start": 46.18,
+   "end": 46.36
+  },
+  {
+   "text": "betting",
+   "start": 46.38,
+   "end": 46.7
+  },
+  {
+   "text": "everything",
+   "start": 46.78,
+   "end": 47.16
+  },
+  {
+   "text": "on",
+   "start": 47.18,
+   "end": 47.34
+  },
+  {
+   "text": "one",
+   "start": 47.44,
+   "end": 47.54
+  },
+  {
+   "text": "country.",
+   "start": 47.64,
+   "end": 48.02
+  },
+  {
+   "text": "Thanks",
+   "start": 48.58,
+   "end": 48.76
+  },
+  {
+   "text": "to",
+   "start": 48.8,
+   "end": 48.9
+  },
+  {
+   "text": "fractional",
+   "start": 48.92,
+   "end": 49.32
+  },
+  {
+   "text": "shares",
+   "start": 49.4,
+   "end": 49.7
+  },
+  {
+   "text": "on",
+   "start": 49.72,
+   "end": 49.84
+  },
+  {
+   "text": "most",
+   "start": 49.9,
+   "end": 50.12
+  },
+  {
+   "text": "major",
+   "start": 50.18,
+   "end": 50.38
+  },
+  {
+   "text": "brokerages,",
+   "start": 50.44,
+   "end": 50.96
+  },
+  {
+   "text": "you",
+   "start": 51.32,
+   "end": 51.38
+  },
+  {
+   "text": "can",
+   "start": 51.4,
+   "end": 51.54
+  },
+  {
+   "text": "put",
+   "start": 51.58,
+   "end": 51.7
+  },
+  {
+   "text": "in",
+   "start": 51.74,
+   "end": 51.8
+  },
+  {
+   "text": "these",
+   "start": 51.84,
+   "end": 51.98
+  },
+  {
+   "text": "exact",
+   "start": 52.02,
+   "end": 52.52
+  },
+  {
+   "text": "dollar",
+   "start": 52.56,
+   "end": 52.8
+  },
+  {
+   "text": "amounts",
+   "start": 52.84,
+   "end": 53.14
+  },
+  {
+   "text": "without",
+   "start": 53.18,
+   "end": 53.6
+  },
+  {
+   "text": "buying",
+   "start": 53.64,
+   "end": 53.86
+  },
+  {
+   "text": "a",
+   "start": 53.9,
+   "end": 53.98
+  },
+  {
+   "text": "single",
+   "start": 54.14,
+   "end": 54.4
+  },
+  {
+   "text": "full",
+   "start": 54.52,
+   "end": 54.68
+  },
+  {
+   "text": "share.",
+   "start": 54.78,
+   "end": 55.04
+  },
+  {
+   "text": "Save",
+   "start": 55.56,
+   "end": 55.74
+  },
+  {
+   "text": "this",
+   "start": 55.78,
+   "end": 55.9
+  },
+  {
+   "text": "for",
+   "start": 55.92,
+   "end": 56.0
+  },
+  {
+   "text": "your",
+   "start": 56.04,
+   "end": 56.12
+  },
+  {
+   "text": "next",
+   "start": 56.16,
+   "end": 56.34
+  },
+  {
+   "text": "paycheck",
+   "start": 56.38,
+   "end": 56.8
+  },
+  {
+   "text": "and",
+   "start": 57.02,
+   "end": 57.1
+  },
+  {
+   "text": "send",
+   "start": 57.2,
+   "end": 57.34
+  },
+  {
+   "text": "it",
+   "start": 57.36,
+   "end": 57.42
+  },
+  {
+   "text": "to",
+   "start": 57.46,
+   "end": 57.54
+  },
+  {
+   "text": "a",
+   "start": 57.58,
+   "end": 57.66
+  },
+  {
+   "text": "friend",
+   "start": 57.72,
+   "end": 57.94
+  },
+  {
+   "text": "who's",
+   "start": 57.98,
+   "end": 58.28
+  },
+  {
+   "text": "finally",
+   "start": 58.34,
+   "end": 58.7
+  },
+  {
+   "text": "ready",
+   "start": 58.74,
+   "end": 58.92
+  },
+  {
+   "text": "to",
+   "start": 58.96,
+   "end": 59.04
+  },
+  {
+   "text": "start",
+   "start": 59.1,
+   "end": 59.26
+  },
+  {
+   "text": "investing",
+   "start": 59.3,
+   "end": 59.7
+  },
+  {
+   "text": "this",
+   "start": 59.74,
+   "end": 59.86
+  },
+  {
+   "text": "year.",
+   "start": 59.9,
+   "end": 60.08
+  }
+ ]
+}
