@@ -2,6 +2,7 @@
 # Render + QC any /motion video, with versioned output that never overwrites.
 # Usage: bash scripts/motion/render.sh <slug> [props.json] [--stills-only]
 #   props.json: {"voiceAudio":"voice/<slug>/voice.mp3","alignment":"voice/<slug>/alignment.json"} (voice.py writes it)
+# Env: MOTION_FPS=60 when the composition sets its own fps (export check only); MOTION_CRF (default 16)
 # Output: renders/<slug>/<slug>_vNN_<final-voice|voice-approx|temp-timing>.mp4
 #         renders/<slug>/qc_vNN/ (beat frames, contact sheet, probe, report, checks)
 set -euo pipefail
@@ -45,7 +46,7 @@ fi
 
 OUT="$OUTDIR/${SLUG}_v${V}_${TAG}.mp4"; TMP="$OUTDIR/.rendering_v$V.mp4"
 echo "== render → $OUT"
-npx remotion render src/index.ts "$COMP" "$TMP" "${PROPS_FLAG[@]}" --codec=h264 --crf=16 --pixel-format=yuv420p \
+npx remotion render src/index.ts "$COMP" "$TMP" "${PROPS_FLAG[@]}" --codec=h264 --crf="${MOTION_CRF:-16}" --pixel-format=yuv420p \
   --image-format=jpeg --jpeg-quality=95 --color-space=bt709 --audio-codec=aac --audio-bitrate=320k "${BROWSER[@]}"
 [ -e "$OUT" ] && { echo "refusing to overwrite $OUT"; exit 1; }
 mv "$TMP" "$OUT"
@@ -53,8 +54,8 @@ mv "$TMP" "$OUT"
 echo "== export checks" | tee "$QC/checks.txt"
 ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,width,height,r_frame_rate,pix_fmt,nb_frames -show_entries format=duration -of default=nw=1 "$OUT" | tee "$QC/probe.txt"
 FAIL=0
-grep -q "width=1080" "$QC/probe.txt" && grep -q "height=1920" "$QC/probe.txt" && grep -q "r_frame_rate=30/1" "$QC/probe.txt" \
-  && echo "OK export 1080x1920 30fps h264" | tee -a "$QC/checks.txt" || { echo "FAIL export settings" | tee -a "$QC/checks.txt"; FAIL=1; }
+grep -q "width=1080" "$QC/probe.txt" && grep -q "height=1920" "$QC/probe.txt" && grep -q "r_frame_rate=${MOTION_FPS:-30}/1" "$QC/probe.txt" \
+  && echo "OK export 1080x1920 ${MOTION_FPS:-30}fps h264" | tee -a "$QC/checks.txt" || { echo "FAIL export settings" | tee -a "$QC/checks.txt"; FAIL=1; }
 VDUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$OUT")
 ACODEC=$(ffprobe -v error -select_streams a -show_entries stream=codec_name -of csv=p=0 "$OUT" | head -1)
 VOICE=$(node -e 'const p=process.argv[1]?require(require("path").resolve(process.argv[1])):{}; console.log(p.voiceAudio||"")' "$PROPS")

@@ -1,0 +1,11 @@
+{
+ "durationSec": 38.113,
+ "codec": "mp3",
+ "sampleRate": 44100,
+ "channels": 1,
+ "container": "mp3",
+ "bitRate": "131642",
+ "file": "public/voice/dividends-206-to-1000/voice.mp3",
+ "source": "/root/.claude/uploads/b07a4965-0081-51c0-b8a8-18d59f51c7de/836b20ff-ElevenLabs_2026-12-31T23_59_25_Stack_voice__gen_s50_sim75_v4.mp3",
+ "sha256": "709ff8a8b20eb95ea0c56cbe187f5c97e4b1c07ca4b228a20bc7a57ff396f523"
+}
