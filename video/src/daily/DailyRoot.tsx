@@ -20,6 +20,8 @@ import {DMM016} from './episodes/dmm016/Episode';
 import {DMM017} from './episodes/dmm017/Episode';
 import {DMM018} from './episodes/dmm018/Episode';
 import {DMM019} from './episodes/dmm019/Episode';
+import {DMM020} from './episodes/dmm020/Episode';
+import {FRAMES as DMM020_FRAMES} from './episodes/dmm020/timing';
 import {DMMV2CHECK} from './episodes/dmmv2check/Episode';
 import {FRAMES as DMMV2CHECK_FRAMES} from './episodes/dmmv2check/timing';
 // @dmm-imports (add new episode imports above this line)
@@ -50,6 +52,7 @@ export const DailyCompositions: React.FC = () => (
 		<Composition id="DMM017" component={DMM017} width={dmm.width} height={dmm.height} fps={dmm.fps} durationInFrames={dmm.durationInFrames} defaultProps={{showSafeZones: false, audio: true}} />
 		<Composition id="DMM018" component={DMM018} width={dmm.width} height={dmm.height} fps={dmm.fps} durationInFrames={dmm.durationInFrames} defaultProps={{showSafeZones: false, audio: true}} />
 		<Composition id="DMM019" component={DMM019} width={dmm.width} height={dmm.height} fps={dmm.fps} durationInFrames={dmm.durationInFrames} defaultProps={{showSafeZones: false, audio: true}} />
+		<Composition id="DMM020" component={DMM020} width={dmm.width} height={dmm.height} fps={dmm.fps} durationInFrames={DMM020_FRAMES} defaultProps={{showSafeZones: false, audio: true}} />
 		{/* v2 pipeline self-test (used by dry runs; not an episode) */}
 		<Composition id="DMMV2CHECK" component={DMMV2CHECK} width={dmm.width} height={dmm.height} fps={dmm.fps} durationInFrames={DMMV2CHECK_FRAMES} defaultProps={{audio: true}} />
 		{/* @dmm-compositions (add new episodes above this line) */}

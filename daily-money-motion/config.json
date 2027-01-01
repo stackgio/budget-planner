@@ -116,8 +116,27 @@
    "dmm",
    "app",
    "americans",
-   "american"
-  ]
+   "american",
+   "gio",
+   "january",
+   "february",
+   "march",
+   "april",
+   "may",
+   "june",
+   "july",
+   "august",
+   "september",
+   "october",
+   "november",
+   "december"
+  ],
+  "stt_aliases": {
+   "geo": "gio",
+   "stackwithgeo": "stack with gio",
+   "stackwithgio": "stack with gio",
+   "stackwith": "stack with"
+  }
  },
  "gate": {
   "ready_label": "READY FOR MY REVIEW",

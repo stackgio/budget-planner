@@ -1,0 +1,48 @@
+{
+ "episode": "DMM-020",
+ "assets": [
+  {
+   "asset": "video/public/daily/voice/DMM-020/voice.mp3",
+   "type": "narration (source)",
+   "source": "ElevenLabs TTS (eleven_multilingual_v2), the creator's own saved voice 'Stack voice ' (xwJCF4OpyrvnHPQlIyZD), generated 2027-01-01; cache key 5279dc0984bd9133bfcd. No voice was created or cloned.",
+   "license": "Governed by the creator's ElevenLabs plan. CONFIRM the plan allows commercial use before posting.",
+   "verified": false
+  },
+  {
+   "asset": "video/public/daily/voice/DMM-020/voice_norm.wav",
+   "type": "narration (played)",
+   "source": "Two-pass ffmpeg loudnorm of voice.mp3 to -14 LUFS, TP <= -1 dBTP (v2)",
+   "license": "Derived from the narration above",
+   "verified": true
+  },
+  {
+   "asset": "video/public/daily/audio/dmm020-sfx-v01.wav",
+   "type": "sfx only (no music)",
+   "source": "Synthesized by video/scripts/daily/make_dmm020_sfx.py from the episode timing",
+   "license": "Original work owned by Stack With Gio",
+   "verified": true
+  },
+  {
+   "asset": "@fontsource/inter",
+   "type": "font",
+   "license": "SIL Open Font License 1.1",
+   "verified": true
+  },
+  {
+   "asset": "Staircases, scrubber, labels, captions",
+   "type": "vector/motion",
+   "source": "Drawn in code (video/src/daily/episodes/dmm020/Episode.tsx)",
+   "license": "Original",
+   "verified": true
+  },
+  {
+   "asset": "Numbers: $1,378 / $351 / $1,027",
+   "type": "data (EXAMPLE arithmetic)",
+   "source": "Simple sums asserted in facts.ts",
+   "license": "n/a",
+   "verified": true
+  }
+ ],
+ "music": "none (creator adds music per platform)",
+ "third_party_footage": "none"
+}

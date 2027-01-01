@@ -1,0 +1,54 @@
+{
+  "episode": "DMM-020",
+  "date": "2027-01-01",
+  "composition": "DMM020",
+  "pillar": "saving-money",
+  "engine": "B-narrated",
+  "reference_ids": [],
+  "hook": "THE 52-WEEK CHALLENGE IS BACKWARDS",
+  "hook_pattern": "challenge a popular New Year habit on frame 0 (curiosity gap)",
+  "layout": "twin-52-step-staircases-up-vs-down-with-week-scrubber-and-halfway-line",
+  "metaphor": "two staircases of 52 thin weekly steps side by side: A climbs from $1 to $52, B steps down from $52 to $1; a week scrubber fills both, a halfway line shows $351 vs $1,027, both end at the same $1,378",
+  "final_render": "video/renders/daily/DMM-020/DMM-020_v02.mp4",
+  "cover": "daily-money-motion/episodes/DMM-020/cover.png",
+  "narration": {
+    "voice_name": "Stack voice ",
+    "voice_id": "xwJCF4OpyrvnHPQlIyZD",
+    "model_id": "eleven_multilingual_v2",
+    "cache_key": "5279dc0984bd9133bfcd",
+    "file": "video/public/daily/voice/DMM-020/voice_norm.wav",
+    "duration_sec": 20.46,
+    "offset_sec": 0.2,
+    "script": "The fifty-two week savings challenge is backwards. Two people save the same... thirteen hundred seventy-eight dollars. One starts at one dollar, and climbs. The other starts at fifty-two, and counts down. At the halfway mark, one has three hundred fifty-one dollars. The other? Over a thousand. Same money \u2014 but the hard weeks come first, while you're still motivated. Save this for January, and follow Stack With Gio for more.",
+    "source_file": "video/public/daily/voice/DMM-020/voice.mp3",
+    "gain_db": 0.0,
+    "loudness": {
+      "source_lufs": -18.7,
+      "source_true_peak": -1.9,
+      "norm_file": "voice_norm.wav",
+      "norm_lufs": -14.5,
+      "norm_true_peak": -1.5,
+      "target_lufs": -14.0,
+      "target_true_peak_max": -1.0
+    }
+  },
+  "cta": {
+    "spoken": "Save this for January, and follow Stack With Gio for more.",
+    "on_screen": "FOLLOW STACK WITH GIO \u00b7 SAVE THIS FOR YOUR JANUARY RESET"
+  },
+  "sources": [
+    "The 52-week money challenge ($1 in week 1 ... $52 in week 52 = $1,378) as widely published for 2027, e.g. https://getdisciplined.app/tools/52-week-savings-challenge , https://firstcard.app/learn/52-week-challenge ; the reverse variant ($52 first) e.g. https://iliafiliaev.com/pennyweek/52-week-money-challenge . All on-screen values are EXAMPLE arithmetic (simple sums, no interest)."
+  ],
+  "disclosures": [
+    "EXAMPLE footnote 0-end",
+    "Simple sums, before any interest; no returns implied",
+    "Not advice"
+  ],
+  "audio": "voice + subtle SFX, no music (creator adds music per platform)",
+  "sfx_track": "public/daily/audio/dmm020-sfx-v01.wav",
+  "publishing": "OFF",
+  "cover_frame": 520,
+  "spec": "v2",
+  "duration_frames": 632,
+  "takeaway": "Same $1,378 either way, but doing the big weeks first gives you $1,027 by halfway instead of $351, and the hard weeks land in January while you're motivated (not in December)."
+}

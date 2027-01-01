@@ -1,0 +1,259 @@
+{
+ "episode": "DMM-020",
+ "file": "/home/user/budget-planner/video/renders/daily/DMM-020/DMM-020_v02.mp4",
+ "results": [
+  {
+   "category": "export",
+   "check": "resolution",
+   "status": "PASS",
+   "detail": "1080x1920",
+   "value": null
+  },
+  {
+   "category": "export",
+   "check": "frame rate",
+   "status": "PASS",
+   "detail": "30/1",
+   "value": null
+  },
+  {
+   "category": "export",
+   "check": "duration",
+   "status": "PASS",
+   "detail": "632 frames = 21.07 s (expected 632)",
+   "value": 632
+  },
+  {
+   "category": "export",
+   "check": "codec",
+   "status": "PASS",
+   "detail": "h264 yuv420p",
+   "value": null
+  },
+  {
+   "category": "export",
+   "check": "H.264 profile",
+   "status": "PASS",
+   "detail": "High",
+   "value": null
+  },
+  {
+   "category": "export",
+   "check": "video bitrate",
+   "status": "PASS",
+   "detail": "3.9 Mbps (CRF 18; min 3)",
+   "value": 3.932738
+  },
+  {
+   "category": "export",
+   "check": "audio stream",
+   "status": "PASS",
+   "detail": "aac",
+   "value": null
+  },
+  {
+   "category": "audio",
+   "check": "integrated loudness",
+   "status": "PASS",
+   "detail": "-14.5 LUFS (target -15.0..-13.0)",
+   "value": -14.5
+  },
+  {
+   "category": "audio",
+   "check": "true peak / clipping",
+   "status": "PASS",
+   "detail": "-4.4 dBFS (max -1.0)",
+   "value": -4.4
+  },
+  {
+   "category": "audio",
+   "check": "voice played unchanged (normalised file)",
+   "status": "PASS",
+   "detail": "correlation 1.0000, gain -0.01 dB vs the ElevenLabs file (expected +0.00)",
+   "value": {
+    "corr": 0.9999690055847168,
+    "gain_db": -0.009793003163609622
+   }
+  },
+  {
+   "category": "audio",
+   "check": "lead-out after last word",
+   "status": "PASS",
+   "detail": "0.41 s (target 0.4)",
+   "value": 0.4096666666666664
+  },
+  {
+   "category": "audio",
+   "check": "SFX under voice",
+   "status": "PASS",
+   "detail": "voice -14.0 dBFS RMS vs everything else -56.2 dBFS \u2192 42.2 dB below (min 20)",
+   "value": 42.18910503387451
+  },
+  {
+   "category": "audio",
+   "check": "SFX peak",
+   "status": "PASS",
+   "detail": "-39.9 dBFS (max -24)",
+   "value": -39.91438674926758
+  },
+  {
+   "category": "audio",
+   "check": "no background music",
+   "status": "PASS",
+   "detail": "138 SFX-silent 100 ms windows; 0 contain non-voice energy above -55 dBFS",
+   "value": {
+    "windows": 138,
+    "violations": 0
+   }
+  },
+  {
+   "category": "audio",
+   "check": "per-second level",
+   "status": "INFO",
+   "detail": "0s:-16.2 1s:-13.4 2s:-16.2 3s:-13.8 4s:-13.7 5s:-14.7 6s:-12.8 7s:-14.4 8s:-13.7 9s:-15.5 10s:-14.0 11s:-12.6 12s:-14.5 13s:-12.0 14s:-16.2 15s:-14.5 16s:-13.2 17s:-15.0 18s:-13.8 19s:-13.0 20s:-17.5",
+   "value": [
+    -16.2,
+    -13.4,
+    -16.2,
+    -13.8,
+    -13.7,
+    -14.7,
+    -12.8,
+    -14.4,
+    -13.7,
+    -15.5,
+    -14.0,
+    -12.6,
+    -14.5,
+    -12.0,
+    -16.2,
+    -14.5,
+    -13.2,
+    -15.0,
+    -13.8,
+    -13.0,
+    -17.5
+   ]
+  },
+  {
+   "category": "speech",
+   "check": "intelligibility (STT)",
+   "status": "PASS",
+   "detail": "61/61 words recognised in the final mix",
+   "value": 1.0
+  },
+  {
+   "category": "speech",
+   "check": "sync vs plan",
+   "status": "PASS",
+   "detail": "max |error| 0.079 s over 59 aligned words",
+   "value": 0.07900000000000063
+  },
+  {
+   "category": "speech",
+   "check": "STT audio events",
+   "status": "PASS",
+   "detail": "none",
+   "value": null
+  },
+  {
+   "category": "captions",
+   "check": "captions = narration",
+   "status": "PASS",
+   "detail": "caption tokens come from the TTS alignment of the script",
+   "value": null
+  },
+  {
+   "category": "captions",
+   "check": "spelling",
+   "status": "PASS",
+   "detail": "47 distinct words OK",
+   "value": null
+  },
+  {
+   "category": "hook",
+   "check": "spoken hook (first sentence)",
+   "status": "PASS",
+   "detail": "\"The fifty-two week savings challenge is backwards.\" (7 words; max 10)",
+   "value": null
+  },
+  {
+   "category": "hook",
+   "check": "spoken CTA (last sentence)",
+   "status": "PASS",
+   "detail": "\"Save this for January, and follow Stack With Gio for more.\" \u2192 ['follow', 'save']",
+   "value": null
+  },
+  {
+   "category": "hook",
+   "check": "on-screen CTA declared",
+   "status": "PASS",
+   "detail": "FOLLOW STACK WITH GIO \u00b7 SAVE THIS FOR YOUR JANUARY RESET",
+   "value": null
+  },
+  {
+   "category": "picture",
+   "check": "frame 0 not blank",
+   "status": "PASS",
+   "detail": "3.31% bright (text) pixels on frame 0",
+   "value": null
+  },
+  {
+   "category": "picture",
+   "check": "motion in first 2 s",
+   "status": "PASS",
+   "detail": "mean motion 0.43 (min 0.4; calibrated: static \u22480.08, active \u22650.3)",
+   "value": 0.4253600835800171
+  },
+  {
+   "category": "picture",
+   "check": "abrupt jumps",
+   "status": "PASS",
+   "detail": "none",
+   "value": []
+  },
+  {
+   "category": "picture",
+   "check": "static holds",
+   "status": "PASS",
+   "detail": "longest near-static stretch 1.1 s (max 1.5); stretches \u22651 s: [(4.466666666666667, 5.533333333333333)]",
+   "value": 1.1
+  },
+  {
+   "category": "picture",
+   "check": "safe zones (bright content in UI bands)",
+   "status": "PASS",
+   "detail": "no bright content in top/bottom/right UI bands",
+   "value": []
+  },
+  {
+   "category": "original",
+   "check": "visual similarity to past episodes",
+   "status": "PASS",
+   "detail": "{'DMM-001': 0.737, 'DMM-002': 0.793, 'DMM-003': 0.803, 'DMM-004': 0.791, 'DMM-005': 0.756, 'DMM-006': 0.82, 'DMM-007': 0.794, 'DMM-008': 0.782, 'DMM-009': 0.797, 'DMM-010': 0.773, 'DMM-011': 0.8, 'DMM-012': 0.817, 'DMM-013': 0.778, 'DMM-014': 0.806, 'DMM-015': 0.819, 'DMM-016': 0.793, 'DMM-017': 0.807, 'DMM-018': 0.812, 'DMM-019': 0.791} (mean best-match; max 0.85)",
+   "value": {
+    "DMM-001": 0.737,
+    "DMM-002": 0.793,
+    "DMM-003": 0.803,
+    "DMM-004": 0.791,
+    "DMM-005": 0.756,
+    "DMM-006": 0.82,
+    "DMM-007": 0.794,
+    "DMM-008": 0.782,
+    "DMM-009": 0.797,
+    "DMM-010": 0.773,
+    "DMM-011": 0.8,
+    "DMM-012": 0.817,
+    "DMM-013": 0.778,
+    "DMM-014": 0.806,
+    "DMM-015": 0.819,
+    "DMM-016": 0.793,
+    "DMM-017": 0.807,
+    "DMM-018": 0.812,
+    "DMM-019": 0.791
+   }
+  }
+ ],
+ "fails": 0,
+ "warns": 0
+}

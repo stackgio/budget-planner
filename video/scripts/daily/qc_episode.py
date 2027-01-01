@@ -142,10 +142,11 @@ if sfx_path:
         if pk(sfx[i:i + win]) < -70:
             quiet += 1
             r, vl = db(res[i:i + win]), db(g * vv[i:i + win])
-            # In silence: absolute floor. Under speech: codec noise sits ~40+ dB under the voice,
-            # music would sit ~15-25 dB under it → flag only if the residual is < 35 dB below the voice
-            # (v2's louder narration pushed AAC noise just over -55 dBFS on loud words; V2CHECK v01).
-            if r > TH["no_music_residual_max"] and (vl < -40 or r > vl - 35):
+            # In silence: absolute floor (a music bed is continuous, so pauses expose it). Under speech,
+            # AAC noise scales with the voice: DMM-020 measured it 28-34 dB under the louder v2 voice,
+            # while a lossless (PCM) render of the same mix left -98 dBFS → the encode, not music.
+            # A music bed sits ~12-20 dB under a voice, so flag speech windows < 25 dB under it.
+            if r > TH["no_music_residual_max"] and (vl < -40 or r > vl - TH.get("music_under_voice_db", 25)):
                 bad += 1
     rec("audio", "no background music", "PASS" if quiet and bad / quiet < 0.05 else "FAIL",
         f"{quiet} SFX-silent 100 ms windows; {bad} contain non-voice energy above {TH['no_music_residual_max']} dBFS", {"windows": quiet, "violations": bad})
@@ -171,6 +172,12 @@ if STT:
         heard = [w for w in r["words"] if w.get("type") == "word"]
         norm = lambda t: re.sub(r"[^a-z0-9']", "", t.lower())
         open(os.path.join(OUT, "stt_transcript.txt"), "w").write(" ".join(w["text"] for w in heard) + "\n")
+        # homophone spellings of names the STT can't know ("Geo" for the brand "Gio"): config stt_aliases
+        _al = {k.lower(): v for k, v in TH.get("stt_aliases", {}).items()}
+        for w in heard:
+            _k = norm(w["text"])
+            if _k in _al:
+                w["text"] = re.sub(re.escape(_k), _al[_k], w["text"], flags=re.I)
         # STT writes spoken numbers as digits ("seven hundred" -> "700", "a hundred twenty
         # thousand" -> "120,000"). Collapse number words in the script to the same digits so a
         # correctly heard number isn't counted as missing words (DMM-005 v06 false WARN).

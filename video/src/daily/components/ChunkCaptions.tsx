@@ -30,6 +30,11 @@ export const buildChunks = (words: TimedWord[], fps: number, offset: number, opt
 			continue;
 		}
 		const w = words[i];
+		if (!/[\p{L}\p{N}]/u.test(w.text)) {
+			// a pause mark the TTS returns as its own "word" ("--", "—", "..."): break there, show nothing
+			if (toks.length) toks[toks.length - 1].brk = true;
+			continue;
+		}
 		toks.push({text: w.text, at: f(w.start), end: f(w.end), brk: /[.,?!—…]$/.test(w.text)});
 	}
 	// 2) chunks of <= max tokens, breaking at punctuation
