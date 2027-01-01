@@ -6,10 +6,10 @@ Median = median plays of the same pull. Update "last pulled" each time.
 | Handle (TikTok) | Niche | Why watch | Typical recent plays | Last pulled |
 |---|---|---|---|---|
 | anissaayla | personal finance / young-adult money | seed creator; first-apartment + renting series | ~13.1K recent median; first-apartment 70–82K, investing clips 6–12K | 2026-12-31 |
-| emandalio | personal finance, ETFs, money habits | seed creator; ETF lists, "hard truths", milestone videos | ~8.8K median; "starting over at 18" 136K, money-apps 44K | 2026-12-27 |
+| emandalio | personal finance, ETFs, money habits | seed creator; ETF lists, "hard truths", milestone videos | ~8.8K organic median; ⚠️ several Dec posts are paid (is_ad); organic 'first $1,000 in 2027' 21.5K / 66 saves/1K | 2027-01-01 |
 | mikeycaloca | home-buying journey / lifestyle money | seed creator; daily-series format, relatable spending | ~13.2K recent median (holiday dip), outliers to 310K | 2026-12-31 |
 
-| humphreytalks | personal finance explainers | timely money-news explainers, would/wouldn't verdicts | ~63K median (Dec 2026) | 2026-12-24 |
+| humphreytalks | personal finance explainers | timely money-news explainers, would/wouldn't verdicts | ~16.2K recent median (Dec 2026) | 2027-01-01 |
 | yourrichbff | personal finance (Vivian Tu) | hidden-money reveals; massive share/save outliers | feed mostly sponsored (median ~4.9K); deprioritize | 2026-12-24 |
 | herfirst100k | personal finance (Tori Dunlap) | low recent reach; deprioritize | ~5K | 2026-12-18 |
 | networthandchill | finance podcast clips | macro/news explainers outperform; low reach, deprioritize | ~400 | 2026-12-20 |

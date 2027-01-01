@@ -28,3 +28,6 @@
 ## 2026-12-31 additions
 - Seed: "2027 money checklist / first-week-of-January setup" as a savable checklist. Anissa's monthly-goals list got 22 saves/1K and Mikey's goals post 11.6/1K. It needs verified 2027 numbers (IRS limits) if any figures are used.
 - Seed: ETF overlap ("you might own Apple 3 times"). Gio's 12-29 post hit 42.5 saves/1K and 15.4 shares/1K on IG, and 121 followers on FB. Strong candidate for Trial #3 as a faceless overlap visual (verify holdings from fund pages).
+
+## 2027-01-01 additions
+- Strongest seed for Trial #3: "If I were starting to invest in 2027 with $X" in a faceless format. It combines the week's top save frame (Eman 66/1K, Humphrey 35/1K) with Gio's own 12-29 overlap post (42.5 saves/1K IG, 121 FB followers). It must avoid picks-as-advice: frame it as "what I'd research" with verified fund facts.

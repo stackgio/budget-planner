@@ -17,3 +17,5 @@ trial,platform,checkin,checked_at,age_hours,views_or_plays,shares,saves,follower
 1,fb,7d (early),2026-12-31T16:21Z,161,33088,28,,158,12.3,,"18.8x median plays (1,756); followers/1K 4.78 (median 2.72, p75 5.69); shares/1K 0.85; replays/play 0.37; 44% watched; comments 9. Plateaued (+1.5K in 3 days). FB win."
 2,ig,24h (early),2026-12-31T16:21Z,16,248,0,0,,5.9,0.733,"Posted 2026-12-31T00:31Z (IG Dhl8b62qc_7). Windsor cache, age unknown. 0.13x median at 16h; skip 0.733 (median 0.573); 1 comment. Early and weak; recheck at 72h before judging."
 2,fb,24h (early),2026-12-31T16:21Z,16,1567,0,,0,6.7,,"Posted 2026-12-31T00:31Z (FB reel 29452973754405717). 0.89x median plays at 16h; 0 followers; replays/play 0.16; 21% watched; 10 reactions. Early; recheck at 72h."
+2,ig,41h interim,2027-01-01T16:21Z,40,288,0,1,,6.2,0.724,"0.15x median (1,895); +40 views in 24h; skip 0.724 (median 0.573); saves/1K 3.5; 1 comment. Whole account is in a New Year dip (Gio's 12-31/01-01 posts at 188–353 views)."
+2,fb,41h interim,2027-01-01T16:21Z,40,1879,0,,0,6.6,,"1.07x median plays (1,756); 0 followers; replays/play 0.16 (median 0.22); 21% watched; 13 reactions. Slow growth (+312 in 24h)."

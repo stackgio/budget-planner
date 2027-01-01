@@ -183,3 +183,20 @@ Medians use Dec 2026 posts by the creator in the same pull (pinned older videos 
 - 12-30 brokerage tier list (87 s): IG 2,324 views, 36 saves (15.5/1K). FB 1,380 plays, 0 followers.
 - 12-28 $10K VOO 2026 rollercoaster (24 s): IG 3,175 views but only 5 saves. FB 16,285 plays.
 - Trial #2 at 16h: IG 248 / skip 0.733, FB 1,567 plays. Gio rewrote both captions (no "VOO is two of these" cover line visible in the caption). Too early to judge.
+
+## 2027-01-01 research pass (Firecrawl scrapecreators TikTok, 2 credits)
+### ⚠️ Correction: three of Eman Dalio's Dec "outliers" are paid promotions
+- scrapecreators marks `is_ad: true` on these, so their play counts include paid reach:
+  - money-apps toolkit (7723762926246546701, now 105,135)
+  - "starting over at 18" credit cards (7722269589089930509, now 191,174)
+  - Schwab index funds (7723017401603771662)
+- Treat the 12-22/12-27 outlier scores for these as **not organic**. Their save ratios (money apps 51/1K, credit cards 43/1K) still show the format is savable, but the reach lesson is void.
+- From now on, check `is_ad` before logging an outlier.
+### emandalio: "How I'd invest my first $1,000 in 2027 if I were completely new" · 2026-12-31 · organic
+- https://www.tiktok.com/@emandalio/video/7725275462301158686 · 21,520 plays in ~1 day (~2.4× her ~8.8K median), **1,428 saves (66/1K)**, 218 shares (10/1K)
+- Lesson: "if I were starting from zero in 2027" plus a concrete dollar amount makes a high-save beginner frame, right on Stack With Gio's niche.
+### humphreytalks (recent median ~16.2K)
+- "If I Started Investing in 2027… This is What I'd Do" (12-29) · https://www.tiktok.com/@humphreytalks/video/7724809379098283278 · 23,720 plays (1.5×), 834 saves (35/1K)
+- The 2027 401(k) limit post (12-23) is now 69,663 (4.3×) and is already logged.
+- His Costco silver-coin post (12-21, 73,524, 4.5×) is outside the niche.
+- **Pattern across Eman, Humphrey and Gio:** "if I were starting investing in 2027" is the highest-save frame of the week. Gio's 12-29 "4 ETFs I'd research first in 2027" hit 42.5 saves/1K on IG.
