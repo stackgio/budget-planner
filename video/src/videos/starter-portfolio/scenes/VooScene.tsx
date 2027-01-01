@@ -51,7 +51,7 @@ export const VooScene: React.FC = () => {
 					return q > 0 ? <line key={i} x1={x + 100} y1={990} x2={x + 100 + 48 * q} y2={990} stroke={C.gHi} strokeWidth={5} strokeLinecap="round" /> : null;
 				})}
 			</svg>
-			<FundCard i={0} amountAt={flip + 0.4} tickFrom={tick} tickTo={c('L3', 'VOO.', 0, 'end')} meter="bar" rotY={rot} back={<div style={{transform: `scale(${s(amt, 'bouncy') * pop(amt + 0.25, 0.12)})`}}><T size={210} weight={900} color={C.gHi} glow={1}>$40</T></div>} />
+			<FundCard i={0} amountAt={flip + 0.4} tickFrom={tick} tickTo={c('L3', 'VOO.', 0, 'end')} meter="bar" rotY={rot} back={t < amt - 0.03 ? <T size={150} weight={900}>Pick <span style={{color: C.gHi}}>#1</span></T> : <div style={{transform: `scale(${s(amt, 'bouncy') * pop(amt + 0.25, 0.12)})`}}><T size={210} weight={900} color={C.gHi} glow={1}>$40</T></div>} />
 			<At y={692} s={s(five, 'bouncy') * pop(c('L4', 'biggest'), 0.05)}><Pill size={42}><span style={{color: C.gHi}}>500</span> Largest U.S. Companies</Pill></At>
 			{names.map((a, i) => {
 				const k = s(like + 0.05 + i * 0.07, 'snappy');

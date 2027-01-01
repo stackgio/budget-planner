@@ -141,7 +141,7 @@ export const FundCard: React.FC<{i: number; amountAt: number; tickFrom: number; 
 						) : (
 							<>
 								<div style={{position: 'absolute', left: 46, top: 46}}><Ticker text={f.ticker} from={tickFrom} to={tickTo} size={f.ticker.length > 3 ? 134 : 168} /></div>
-								{t < tickFrom && <div style={{position: 'absolute', left: 46, top: 74, width: 330, height: 104, borderRadius: 24, background: `rgba(255,255,255,${0.05 + 0.025 * Math.sin(t * 9)})`}} />}
+								<div style={{position: 'absolute', left: 46, top: 72, opacity: 1 - p(tickFrom - 0.12, 0.12), transformOrigin: '0 50%', transform: `scale(${1 - 0.15 * p(tickFrom - 0.12, 0.12)})`}}><T size={104} weight={900}>Pick <span style={{color: C.gHi}}>#{i + 1}</span></T></div>
 								<div style={{position: 'absolute', left: 50, top: 218, opacity: named, transform: `translateX(${(1 - named) * -24}px)`}}><T size={31} color={C.body} weight={600} ls={-0.3}>{f.name}</T></div>
 								<div style={{position: 'absolute', right: 42, top: meter === 'ring' ? 40 : 58, transform: `scale(${s(amountAt, 'bouncy') * pp(amountAt + 0.3, 0.12)})`, transformOrigin: '70% 50%'}}>
 									{meter === 'ring' ? (
@@ -160,7 +160,7 @@ export const FundCard: React.FC<{i: number; amountAt: number; tickFrom: number; 
 									<div style={{flex: 1, height: 22, borderRadius: 11, background: 'rgba(255,255,255,.1)'}}>
 										<div style={{width: `${fill * f.pct}%`, minWidth: fill > 0 ? 22 : 0, height: '100%', borderRadius: 11, background: `linear-gradient(90deg, ${C.gDeep}, ${C.gHi})`, boxShadow: '0 0 24px rgba(16,185,129,.8)'}} />
 									</div>
-									<T size={42} color={C.gHi} weight={900} style={{width: 100, textAlign: 'right'}}>{Math.round(fill * f.pct)}%</T>
+									<T size={42} color={C.gHi} weight={900} style={{width: 100, textAlign: 'right', opacity: fill > 0 ? 1 : 0}}>{Math.round(fill * f.pct)}%</T>
 								</div>
 							</>
 						)}
