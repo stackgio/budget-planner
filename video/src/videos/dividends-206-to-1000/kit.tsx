@@ -87,7 +87,7 @@ export const Finish: React.FC = () => {
 	return (
 		<>
 			<AbsoluteFill style={{background: 'radial-gradient(115% 72% at 50% 46%, transparent 56%, rgba(0,0,0,.6) 100%)'}} />
-			<AbsoluteFill style={{backgroundImage: `url(${staticFile('motion/dividends-206-to-1000/grain.png')})`, backgroundPosition: `${(f * 137) % 360}px ${(f * 211) % 360}px`, opacity: 0.55}} />
+			<AbsoluteFill style={{backgroundImage: `url(${staticFile('motion/dividends-206-to-1000/grain.png')})`, backgroundPosition: `${(f * 137) % 360}px ${(f * 211) % 360}px`, opacity: 0.24}} />
 		</>
 	);
 };

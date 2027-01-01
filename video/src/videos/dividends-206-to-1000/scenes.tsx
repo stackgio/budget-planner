@@ -41,7 +41,7 @@ const Evidence: React.FC<{count: number; lock: number; sweep: number; glow: numb
 				)}
 				{sweep > 0 && sweep < 1 && <div style={{position: 'absolute', top: -300, bottom: -300, width: 190, left: -350 + sweep * (w + 600), transform: 'rotate(20deg)', background: 'linear-gradient(90deg,transparent,rgba(255,255,255,.26),transparent)'}} />}
 			</div>
-			{lock > 0 && <Highlight p={lock} t={t} style={sh ? {left: sh.box.x * k, top: sh.box.y * k, width: sh.box.w * k, height: sh.box.h * k} : {left: 100, right: 100, top: 168, height: 252}} />}
+			{lock > 0 && <Highlight p={lock} t={t} style={sh ? {left: sh.box.x * k, top: sh.box.y * k, width: sh.box.w * k, height: sh.box.h * k} : {left: 66, right: 66, top: 160, height: 268}} />}
 			{sh && lock > 0 && <div style={{position: 'absolute', left: '50%', top: sh.box.y * k - 150, transform: `translateX(-50%) scale(${lock})`, background: C.green, borderRadius: 30, padding: '14px 36px'}}><T size={100} color="#04140E">{usd(count)}</T></div>}
 		</div>
 	);
@@ -184,7 +184,7 @@ const X1 = 300, X2 = 730, BW = 250;
 export const Goal: React.FC = () => {
 	const {t, cue, s} = useT();
 	const k = useCuts();
-	const big = cue('L4', '2027', -0.05);
+	const big = k.goal + 0.04; // lands on "For" so the cut never leaves an empty frame
 	const land = cue('L4', "I'm", -0.05);
 	const ghost = cue('L4', 'big', -0.05);
 	const shoot = cue('L4', '1,000', -0.03);
