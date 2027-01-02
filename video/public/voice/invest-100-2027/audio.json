@@ -1,0 +1,11 @@
+{
+ "durationSec": 43.389,
+ "codec": "mp3",
+ "sampleRate": 44100,
+ "channels": 1,
+ "container": "mp3",
+ "bitRate": "131199",
+ "file": "public/voice/invest-100-2027/voice.mp3",
+ "source": "/root/.claude/uploads/a0ccaf8a-5f64-5566-969f-2564ee5ed438/1000a968-ElevenLabs_2027-01-02T00_51_32_Stack_voice__gen_s50_sim75_v4.mp3",
+ "sha256": "67f05a4fba3197019c89c0070c36d33c4b381bd2959e37e297b3ad169284bb42"
+}

@@ -1,0 +1,591 @@
+{
+ "engine": "elevenlabs:scribe_v1",
+ "text": "How to invest your first 100 dollars in 2027, even if you don't have enough for a single full share. 40 dollars into VOO gives you a piece of 500 major US companies like Apple, Microsoft, and Amazon. 20 dollars into SCHD targets dividend payers, set to auto-reinvest so payouts buy extra shares. 20 dollars into VGT adds extra tech firepower. And the last 20 into VXUS takes you global across thousands of companies outside the US. Worried one share of VOO costs hundreds? Fractional shares let your brokerage buy slices for exact dollar amounts. Save this for your next paycheck and send it to the friend who promised they'd start investing in 2027. Not financial advice.",
+ "words": [
+  {
+   "text": "How",
+   "start": 0.1,
+   "end": 0.2
+  },
+  {
+   "text": "to",
+   "start": 0.24,
+   "end": 0.3
+  },
+  {
+   "text": "invest",
+   "start": 0.34,
+   "end": 0.72
+  },
+  {
+   "text": "your",
+   "start": 0.76,
+   "end": 0.9
+  },
+  {
+   "text": "first",
+   "start": 0.98,
+   "end": 1.2
+  },
+  {
+   "text": "100",
+   "start": 1.38,
+   "end": 1.76
+  },
+  {
+   "text": "dollars",
+   "start": 1.84,
+   "end": 2.18
+  },
+  {
+   "text": "in",
+   "start": 2.26,
+   "end": 2.38
+  },
+  {
+   "text": "2027,",
+   "start": 2.58,
+   "end": 3.32
+  },
+  {
+   "text": "even",
+   "start": 3.7,
+   "end": 3.84
+  },
+  {
+   "text": "if",
+   "start": 3.88,
+   "end": 3.96
+  },
+  {
+   "text": "you",
+   "start": 4.0,
+   "end": 4.059
+  },
+  {
+   "text": "don't",
+   "start": 4.18,
+   "end": 4.36
+  },
+  {
+   "text": "have",
+   "start": 4.42,
+   "end": 4.52
+  },
+  {
+   "text": "enough",
+   "start": 4.56,
+   "end": 4.82
+  },
+  {
+   "text": "for",
+   "start": 4.86,
+   "end": 4.94
+  },
+  {
+   "text": "a",
+   "start": 4.98,
+   "end": 5.08
+  },
+  {
+   "text": "single",
+   "start": 5.22,
+   "end": 5.48
+  },
+  {
+   "text": "full",
+   "start": 5.62,
+   "end": 5.78
+  },
+  {
+   "text": "share.",
+   "start": 5.88,
+   "end": 6.18
+  },
+  {
+   "text": "40",
+   "start": 6.76,
+   "end": 6.96
+  },
+  {
+   "text": "dollars",
+   "start": 7.0,
+   "end": 7.34
+  },
+  {
+   "text": "into",
+   "start": 7.4,
+   "end": 7.58
+  },
+  {
+   "text": "VOO",
+   "start": 7.68,
+   "end": 8.28
+  },
+  {
+   "text": "gives",
+   "start": 8.38,
+   "end": 8.54
+  },
+  {
+   "text": "you",
+   "start": 8.58,
+   "end": 8.62
+  },
+  {
+   "text": "a",
+   "start": 8.66,
+   "end": 8.72
+  },
+  {
+   "text": "piece",
+   "start": 8.76,
+   "end": 8.98
+  },
+  {
+   "text": "of",
+   "start": 9.02,
+   "end": 9.18
+  },
+  {
+   "text": "500",
+   "start": 9.22,
+   "end": 9.78
+  },
+  {
+   "text": "major",
+   "start": 9.88,
+   "end": 10.14
+  },
+  {
+   "text": "US",
+   "start": 10.26,
+   "end": 10.48
+  },
+  {
+   "text": "companies",
+   "start": 10.56,
+   "end": 11.02
+  },
+  {
+   "text": "like",
+   "start": 11.16,
+   "end": 11.36
+  },
+  {
+   "text": "Apple,",
+   "start": 11.44,
+   "end": 11.7
+  },
+  {
+   "text": "Microsoft,",
+   "start": 12.0,
+   "end": 12.58
+  },
+  {
+   "text": "and",
+   "start": 12.68,
+   "end": 12.76
+  },
+  {
+   "text": "Amazon.",
+   "start": 12.84,
+   "end": 13.28
+  },
+  {
+   "text": "20",
+   "start": 13.72,
+   "end": 13.94
+  },
+  {
+   "text": "dollars",
+   "start": 13.98,
+   "end": 14.32
+  },
+  {
+   "text": "into",
+   "start": 14.4,
+   "end": 14.62
+  },
+  {
+   "text": "SCHD",
+   "start": 14.72,
+   "end": 15.4
+  },
+  {
+   "text": "targets",
+   "start": 15.52,
+   "end": 15.84
+  },
+  {
+   "text": "dividend",
+   "start": 15.94,
+   "end": 16.26
+  },
+  {
+   "text": "payers,",
+   "start": 16.34,
+   "end": 16.7
+  },
+  {
+   "text": "set",
+   "start": 16.98,
+   "end": 17.14
+  },
+  {
+   "text": "to",
+   "start": 17.18,
+   "end": 17.3
+  },
+  {
+   "text": "auto-reinvest",
+   "start": 17.36,
+   "end": 18.22
+  },
+  {
+   "text": "so",
+   "start": 18.32,
+   "end": 18.42
+  },
+  {
+   "text": "payouts",
+   "start": 18.54,
+   "end": 18.92
+  },
+  {
+   "text": "buy",
+   "start": 18.96,
+   "end": 19.1
+  },
+  {
+   "text": "extra",
+   "start": 19.16,
+   "end": 19.38
+  },
+  {
+   "text": "shares.",
+   "start": 19.44,
+   "end": 19.82
+  },
+  {
+   "text": "20",
+   "start": 20.28,
+   "end": 20.48
+  },
+  {
+   "text": "dollars",
+   "start": 20.54,
+   "end": 20.86
+  },
+  {
+   "text": "into",
+   "start": 20.94,
+   "end": 21.14
+  },
+  {
+   "text": "VGT",
+   "start": 21.22,
+   "end": 21.9
+  },
+  {
+   "text": "adds",
+   "start": 22.04,
+   "end": 22.3
+  },
+  {
+   "text": "extra",
+   "start": 22.4,
+   "end": 22.64
+  },
+  {
+   "text": "tech",
+   "start": 22.76,
+   "end": 22.94
+  },
+  {
+   "text": "firepower.",
+   "start": 23.02,
+   "end": 23.56
+  },
+  {
+   "text": "And",
+   "start": 23.92,
+   "end": 23.98
+  },
+  {
+   "text": "the",
+   "start": 24.02,
+   "end": 24.08
+  },
+  {
+   "text": "last",
+   "start": 24.14,
+   "end": 24.38
+  },
+  {
+   "text": "20",
+   "start": 24.44,
+   "end": 24.74
+  },
+  {
+   "text": "into",
+   "start": 24.8,
+   "end": 25.0
+  },
+  {
+   "text": "VXUS",
+   "start": 25.08,
+   "end": 25.88
+  },
+  {
+   "text": "takes",
+   "start": 25.98,
+   "end": 26.18
+  },
+  {
+   "text": "you",
+   "start": 26.22,
+   "end": 26.28
+  },
+  {
+   "text": "global",
+   "start": 26.4,
+   "end": 26.78
+  },
+  {
+   "text": "across",
+   "start": 26.96,
+   "end": 27.28
+  },
+  {
+   "text": "thousands",
+   "start": 27.4,
+   "end": 27.8
+  },
+  {
+   "text": "of",
+   "start": 27.84,
+   "end": 27.92
+  },
+  {
+   "text": "companies",
+   "start": 27.98,
+   "end": 28.34
+  },
+  {
+   "text": "outside",
+   "start": 28.46,
+   "end": 28.86
+  },
+  {
+   "text": "the",
+   "start": 28.88,
+   "end": 28.96
+  },
+  {
+   "text": "US.",
+   "start": 29.02,
+   "end": 29.34
+  },
+  {
+   "text": "Worried",
+   "start": 29.86,
+   "end": 30.12
+  },
+  {
+   "text": "one",
+   "start": 30.28,
+   "end": 30.44
+  },
+  {
+   "text": "share",
+   "start": 30.54,
+   "end": 30.76
+  },
+  {
+   "text": "of",
+   "start": 30.8,
+   "end": 30.92
+  },
+  {
+   "text": "VOO",
+   "start": 31.0,
+   "end": 31.48
+  },
+  {
+   "text": "costs",
+   "start": 31.58,
+   "end": 31.88
+  },
+  {
+   "text": "hundreds?",
+   "start": 32.0,
+   "end": 32.46
+  },
+  {
+   "text": "Fractional",
+   "start": 32.92,
+   "end": 33.32
+  },
+  {
+   "text": "shares",
+   "start": 33.4,
+   "end": 33.68
+  },
+  {
+   "text": "let",
+   "start": 33.74,
+   "end": 33.84
+  },
+  {
+   "text": "your",
+   "start": 33.88,
+   "end": 34.0
+  },
+  {
+   "text": "brokerage",
+   "start": 34.02,
+   "end": 34.4
+  },
+  {
+   "text": "buy",
+   "start": 34.48,
+   "end": 34.64
+  },
+  {
+   "text": "slices",
+   "start": 34.72,
+   "end": 35.1
+  },
+  {
+   "text": "for",
+   "start": 35.16,
+   "end": 35.26
+  },
+  {
+   "text": "exact",
+   "start": 35.3,
+   "end": 35.74
+  },
+  {
+   "text": "dollar",
+   "start": 35.78,
+   "end": 36.0
+  },
+  {
+   "text": "amounts.",
+   "start": 36.06,
+   "end": 36.4
+  },
+  {
+   "text": "Save",
+   "start": 36.84,
+   "end": 37.02
+  },
+  {
+   "text": "this",
+   "start": 37.06,
+   "end": 37.18
+  },
+  {
+   "text": "for",
+   "start": 37.22,
+   "end": 37.3
+  },
+  {
+   "text": "your",
+   "start": 37.32,
+   "end": 37.4
+  },
+  {
+   "text": "next",
+   "start": 37.44,
+   "end": 37.64
+  },
+  {
+   "text": "paycheck",
+   "start": 37.68,
+   "end": 38.1
+  },
+  {
+   "text": "and",
+   "start": 38.28,
+   "end": 38.38
+  },
+  {
+   "text": "send",
+   "start": 38.46,
+   "end": 38.58
+  },
+  {
+   "text": "it",
+   "start": 38.62,
+   "end": 38.66
+  },
+  {
+   "text": "to",
+   "start": 38.7,
+   "end": 38.76
+  },
+  {
+   "text": "the",
+   "start": 38.8,
+   "end": 38.88
+  },
+  {
+   "text": "friend",
+   "start": 38.94,
+   "end": 39.14
+  },
+  {
+   "text": "who",
+   "start": 39.16,
+   "end": 39.3
+  },
+  {
+   "text": "promised",
+   "start": 39.38,
+   "end": 39.78
+  },
+  {
+   "text": "they'd",
+   "start": 39.8,
+   "end": 39.96
+  },
+  {
+   "text": "start",
+   "start": 40.0,
+   "end": 40.16
+  },
+  {
+   "text": "investing",
+   "start": 40.2,
+   "end": 40.62
+  },
+  {
+   "text": "in",
+   "start": 40.64,
+   "end": 40.74
+  },
+  {
+   "text": "2027.",
+   "start": 40.9,
+   "end": 41.6
+  },
+  {
+   "text": "Not",
+   "start": 42.06,
+   "end": 42.22
+  },
+  {
+   "text": "financial",
+   "start": 42.3,
+   "end": 42.66
+  },
+  {
+   "text": "advice.",
+   "start": 42.7,
+   "end": 43.12
+  }
+ ]
+}
