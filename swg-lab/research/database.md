@@ -200,3 +200,11 @@ Medians use Dec 2026 posts by the creator in the same pull (pinned older videos 
 - The 2027 401(k) limit post (12-23) is now 69,663 (4.3×) and is already logged.
 - His Costco silver-coin post (12-21, 73,524, 4.5×) is outside the niche.
 - **Pattern across Eman, Humphrey and Gio:** "if I were starting investing in 2027" is the highest-save frame of the week. Gio's 12-29 "4 ETFs I'd research first in 2027" hit 42.5 saves/1K on IG.
+
+## 2027-01-02 pass (Firecrawl: 1 credit spent, 1 refunded)
+- The kurzgesagt TikTok pull returned no videos: the handle is absent or empty on TikTok. Feedback was filed and the credit refunded. Its IG account was logged 12-19 (~246K median); use an IG source for it in future.
+- No new external outliers this pass.
+- **Trial #0 at 14d:** plateaued at IG 2,399 views / 22 shares and FB 2,802 plays. Final read stays "mixed: shares win, saves miss".
+- **Trial #2 at 64h:** plateaued on both platforms. IG 297 views with skip 0.725. FB 1,925 plays with 0 followers. Early classification: miss.
+  - The account-wide New Year dip is a confound: every post made 12-31 to 01-01 is at 188–353 IG views.
+  - The working hypothesis for the miss is that the opener was four spoken category names, which reads like homework. Gio's high-save IG posts open with a personal stake ("I ranked…", "I'd research…").

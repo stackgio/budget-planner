@@ -19,3 +19,7 @@ trial,platform,checkin,checked_at,age_hours,views_or_plays,shares,saves,follower
 2,fb,24h (early),2026-12-31T16:21Z,16,1567,0,,0,6.7,,"Posted 2026-12-31T00:31Z (FB reel 29452973754405717). 0.89x median plays at 16h; 0 followers; replays/play 0.16; 21% watched; 10 reactions. Early; recheck at 72h."
 2,ig,41h interim,2027-01-01T16:21Z,40,288,0,1,,6.2,0.724,"0.15x median (1,895); +40 views in 24h; skip 0.724 (median 0.573); saves/1K 3.5; 1 comment. Whole account is in a New Year dip (Gio's 12-31/01-01 posts at 188–353 views)."
 2,fb,41h interim,2027-01-01T16:21Z,40,1879,0,,0,6.6,,"1.07x median plays (1,756); 0 followers; replays/play 0.16 (median 0.22); 21% watched; 13 reactions. Slow growth (+312 in 24h)."
+0,ig,14d (early),2027-01-02T16:21Z,329,2399,22,23,,9.2,0.557,"1.27x median (1,895); +42 views in 7d (plateaued). shares/1K 9.2 (p75 7.1); saves/1K 9.6 (median 14.7); 1 comment."
+0,fb,14d (early),2027-01-02T16:21Z,329,2802,1,,5,7.9,,"1.6x median plays (1,756); followers/1K 1.8 (median 2.72); replays/play 0.23; +37 plays in 7d (plateaued)."
+2,ig,72h (early),2027-01-02T16:21Z,64,297,0,1,,6.1,0.725,"0.16x median (1,895); +9 views in 24h (plateaued). skip 0.725 (median 0.573); saves/1K 3.4; shares 0; 1 comment. Hypothesis (views >= 1,895, saves >= 26/1K) missed on IG."
+2,fb,72h (early),2027-01-02T16:21Z,64,1925,0,,0,6.8,,"1.10x median plays (1,756); 0 followers (target >= 2.72/1K, missed); replays/play 0.16; 21% watched; +46 plays in 24h (plateaued)."
